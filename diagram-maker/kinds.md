@@ -98,6 +98,17 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Under each phase, the people, systems and agents that start, change or stop, as cards.
 - Arrows only where one phase hands something to the next.
 
+## Ecosystem map
+
+*Who surrounds one person, how close each one is, and what passes between them.* First drawn for a Walmart Marketplace seller.
+
+- A half circle. The person sits at the middle of its base, larger than everyone else.
+- Rings from the inside out: direct contact, main actors, systems. Ring names sit on the baseline.
+- One spoke per phase of the person's work, read left to right over the top, with the phase name at the spoke's end.
+- Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person.
+- People get people's pictures, companies their real logos, tools generic pictures.
+- Later: an "i" mark on an actor links to their profile.
+
 ## Choosing
 
 Ask what the reader wants to know. Who did what over time: swimlane story. What happens and what if: flow. What talks to what: architecture. The exact order of messages: sequence. What changed: before and after. When: rollout. Why each decision was made: problem to decision. If the request does not say, ask.

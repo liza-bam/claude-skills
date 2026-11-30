@@ -12,12 +12,14 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 1. Read `style.md`, `kinds.md`, `building.md`, `lessons.md` and the parts you will use in `components.md`. Read the lessons every time: they are the corrections already made.
 2. Take every fact from its source (the code, the spec, the report, the person), never from memory. For a system, first write an inventory: every part, what it reads, writes and sends. If a fact is missing, ask. Never invent an example value (a name, a price, a number).
 3. Choose the kind of diagram from the question the reader has (`kinds.md`, section Choosing). If its kind has no reference example yet, say so: this is the first of its kind.
+   - **Ecosystem map** (who surrounds one person and what passes between them): a person sits in the centre, never a company. Draw a half circle with the person at the middle of its base. Rings show how close each actor is, from the inside out: direct contact, main actors, systems. Each phase of the person's work is a spoke, read left to right over the top. Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person. Put people's pictures on people, real logos on companies and generic pictures on tools. A company with its own units around it is an architecture map, not an ecosystem map. Before drawing, research how the method is done (service-design sources) and take the phases from the person's real process.
 4. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
 
 ## Drawing
 
 - Build the board as one HTML file from `template.html` with `board.css`: every card, arrow and label is its own absolutely positioned element, so it can be moved by hand. Compute positions with a short script, never by eye. Details in `building.md`.
 - If the session can make a Claude Design canvas, build on the canvas the same way: same elements, same inline values.
+- A decision is its own shape: a diamond with the question inside, and one labelled arrow per answer leaving its corners ("Yes", "No"). Every branch ends in a card; a dead end ends in a "stops here" card with the red cross.
 - Use the pictures in `pictures/` as they are. Never redraw, recolour or crop them. For a real system, use its real logo; never draw a look-alike. If a picture is missing, ask for one.
 - Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
 
