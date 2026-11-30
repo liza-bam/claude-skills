@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Diagram</title>
+<link rel="stylesheet" href="board.css">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+<!-- One board. Every element is absolutely positioned in px inside it.
+     Layer order: frames, plain text, arrows, cards, labels, marks. -->
+<div class="dg-board" id="board" style="width:1200px;height:760px">
+
+  <!-- Lanes (frames) -->
+  <div class="dg-lane dg-lane--people" style="position:absolute;left:40px;top:40px;width:1120px;height:280px">
+    <div class="dg-lane-title" style="position:absolute;left:32px;top:32px">People</div>
+  </div>
+  <div class="dg-lane dg-lane--system" style="position:absolute;left:40px;top:480px;width:1120px;height:200px">
+    <div class="dg-lane-title" style="position:absolute;left:32px;bottom:32px">System</div>
+  </div>
+
+  <!-- Arrow: a person at one end, so blue. One svg per straight segment.
+       The line stops 8px short of the tip; the tip stops 1px short of the card. -->
+  <svg class="dg-arrow dg-arrow--people" role="img" aria-label="Guest to booking site: sends a request"
+       style="position:absolute;left:0;top:0;width:1px;height:1px">
+    <defs><marker id="head-blue" markerWidth="7.5" markerHeight="7.5" refX="4.67" refY="3.33" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L6.67 3.33 L0 6.67 Z" fill="#4a7fd0" stroke="none"/></marker></defs>
+    <path d="M600 304 L600 516" marker-end="url(#head-blue)"/>
+  </svg>
+
+  <!-- Cards -->
+  <div class="dg-card dg-person" style="position:absolute;left:461px;top:120px;width:278px">
+    <img src="pictures/people/guest-booking.svg" alt="">Guest
+  </div>
+  <div class="dg-card dg-system" style="position:absolute;left:400px;top:525px;width:400px">
+    <img src="pictures/things/website.svg" alt="">Takes the booking
+  </div>
+
+  <!-- Label on the arrow, centred, with the colour behind it as background -->
+  <div class="dg-label" style="position:absolute;left:420px;top:386px;width:360px">I'd like to book June 3–7</div>
+
+  <!-- Mark -->
+  <img class="dg-icon" src="pictures/notifications/success.svg" alt="Success" style="position:absolute;left:824px;top:542px">
+</div>
+<!-- Caption under the board, never on top -->
+<p class="dg-caption" style="margin:24px 40px">A guest books a house · 2026</p>
+</body>
+</html>

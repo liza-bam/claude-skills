@@ -1,0 +1,43 @@
+---
+name: diagram-maker
+description: Draws explanatory diagrams (service blueprints, flows, architecture and system maps, problem-to-decision maps, sequences, before and after) in Sandy Tayts's style, with real pictures instead of boxes, and learns from every correction. Use when someone asks for a diagram, a blueprint, a flow or an architecture picture.
+---
+
+# Diagram maker
+
+Draws diagrams a reader can retell without help: people with pictures, systems with logos, AI agents as robots, an arrow for every message with the message written on it, and every choice visible. The style, the parts and the rules are in this folder. The rules grow: each correction becomes a dated rule in `lessons.md`, so the next diagram starts from it.
+
+## Before drawing
+
+1. Read `style.md`, `kinds.md`, `building.md`, `lessons.md` and the parts you will use in `components.md`. Read the lessons every time: they are the corrections already made.
+2. Take every fact from its source (the code, the spec, the report, the person), never from memory. For a system, first write an inventory: every part, what it reads, writes and sends. If a fact is missing, ask. Never invent an example value (a name, a price, a number).
+3. Choose the kind of diagram from the question the reader has (`kinds.md`, section Choosing). If its kind has no reference example yet, say so: this is the first of its kind.
+4. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
+
+## Drawing
+
+- Build the board as one HTML file from `template.html` with `board.css`: every card, arrow and label is its own absolutely positioned element, so it can be moved by hand. Compute positions with a short script, never by eye. Details in `building.md`.
+- If the session can make a Claude Design canvas, build on the canvas the same way: same elements, same inline values.
+- Use the pictures in `pictures/` as they are. Never redraw, recolour or crop them. For a real system, use its real logo; never draw a look-alike. If a picture is missing, ask for one.
+- Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
+
+## Guided generation
+
+- Do exactly what was asked and nothing else: no growing the board, no restyling neighbours, no fixing other things on the way.
+- "A bit wider" means wider, not taller. An example shown on one element applies to all similar elements, evenly.
+- If an instruction runs into a limit (doesn't fit, would overlap), say so and ask instead of solving it another way.
+- When the person has edited the board by hand, read the file again first and keep their edits.
+- When a line or label is unclear to them, reread the source and explain what it means before redrawing. Fix the meaning, not the wording.
+
+## Learning
+
+- **After every correction:** fix it, then add a line to the Log in `lessons.md`: the date, the kind of diagram, the rule in the person's words where possible, and in italics why. If the skill folder can't be written to (as in some apps), give the person the new line to add, or keep `lessons.md` in their project.
+- **After an approval** ("this is good"): add the diagram to Reference examples in `lessons.md`, and its layout to `kinds.md` if it's a new kind. Any new part becomes a component in `components.md`.
+- **When a rule applies to every kind,** move it into `style.md` or the component's guidelines and leave a short pointer in the log.
+- **New pictures** go into the right folder in `pictures/`, cropped tight and plainly named, and get a line in `pictures/README.md`.
+
+## On a page
+
+- The diagram shows; the text explains. Give each diagram a short lead in the text beside it: what it is and why it is there.
+- Don't say anything twice: the caption under the board, a figure title on the page and the text beside it must not repeat each other. If the page already has a figure title, export without the caption.
+- Titles and captions are plain and descriptive. They say what is drawn, for someone who knows nothing about the project. Never a slogan or wordplay.

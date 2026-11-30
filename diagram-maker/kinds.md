@@ -1,0 +1,103 @@
+# Kinds of diagrams
+
+Diagrams differ. "A bad update · 2026" is a swimlane story; other questions need other layouts. The parts stay the same (cards, pictures, arrows with labels, notification icons, legend, caption); the arrangement follows the question the reader has.
+
+## Swimlane story (service blueprint)
+
+*Who did what, and who told whom, over time.* The reference diagram: `examples/swimlane-a-bad-update-2026.webp`.
+
+- Step headings across the top, one per chapter, left to right.
+- People lane, message band, System lane, Legend lane, full board width.
+- People cards in the People lane, system and agent cards in the System lane, under the moment they act.
+- Blue arrows cross the message band; black arrows stay inside the System lane.
+- Notification icons where something breaks, someone is told, a human must act, or it is done.
+
+## Flow (process with choices)
+
+*What happens next, and what if.* For onboarding, a booking, a request from start to finish.
+
+- One row of steps left to right. Wrap to a second row only below the first, never back to the left.
+- Each step is a card: a person, a system or an agent, with its picture.
+- Every decision is a Choice: the question on the arrow, one labelled arrow per outcome, each leading somewhere. A branch that ends ("no, stop") still ends in a card.
+- Lanes are optional. Use them when it matters who does each step.
+
+### Flow level 1, top to bottom (who does each step)
+
+*One pass through a pipeline: the steps, who does each one, what passes between them, what each costs.* First drawn for Pleasant Street: `examples/flow-pleasant-street.webp`.
+
+- Steps are rows, top to bottom, numbered ("1 · Plan"); columns are the actors (the person, Script, AI agents) and, on the right, a cost column. Narrow and dense: card width ~420, gap between columns ~270.
+- The main work goes down one column (the script), one black arrow per step, labelled with what passes on. Inside a row, a pair of arrows (one each way) joins two actors, labels on the line (above: what goes; below: what comes back). The person's arrows are blue.
+- Each step sits on its own grey band (#f2f3f3, radius 10, no border) that is a container: everything in the row is inside it, so dragging the band moves the row. The arrows between steps stay outside, in white gaps. Labels inside a band are grey.
+- The result (the live site) sits below the last step, under the main column.
+- A full legend strip under the diagram, itself a container: the colours with what each actor does ("Script, runs each step"), blue and black arrows ("What Sandy does", "What passes on"), and the three marks.
+- The caption says what the diagram shows, for someone who has never heard of the project: "How Pleasant Street collects homes in one area, such as a town: five steps, who does each one (Sandy, a script or an AI agent) and what each step has cost so far".
+
+## Architecture map
+
+*What is connected to what, and what flows between them.* For a set of systems or an agent network.
+
+- System and agent cards only, grouped in lanes by owner or layer (a lane per team, per company, per layer). People only at the edges, where they use the system.
+- Arrows are black and carry what moves ("ticket", "laptop settings", "crash report"), not a sequence.
+- Agent networks: one robot per job (Agents: collector, researcher, writer, critic, designer, integrator, orchestrator), the orchestrator in the middle.
+- No step headings: an architecture map has no time.
+
+## System map (architecture at a glance)
+
+*How the whole system works, for a reader who is not an engineer, in one look.* First drawn for Pleasant Street: `examples/system-map-pleasant-street.webp`.
+
+- Built from an inventory of the code (every part, what it reads, writes and sends), never from memory. Then cut to the few parts a reader needs.
+- The person on the far left, outside every frame. Their arrows are blue, labelled with one or two verbs (reviews, starts work, approves, unblocks), and end on one console card. The person's card is as tall as the arrows that leave it.
+- The console is one card: what it shows and what it does by itself, in plain words. No buttons listed.
+- What runs: one column, top to bottom, five or six steps, every card the same size, two lines of plain words. AI helpers are a robot picture inside the step they help, not cards of their own.
+- Records: a column of their own in a white dashed frame inside the system's frame, each card the same size: the file name small and grey, a plain name under it ("Status of every area"). Each record sits on the row of the step that writes or reads it, joined by a short labelled arrow. The console reads the records and writes decisions with one pair of arrows to the frame.
+- The outside world (web sites, the live site) in a white dashed frame on the right, one card per row, arrows to the step that uses it.
+- A loop back ("source missed: search again") is a bent arrow beside the column.
+- Arrow labels are short nouns for data and verbs for actions, on the line, in one or two lines so the columns stay close.
+- Frames: the system's ("On Sandy's Mac") tinted grey; frames inside it and outside it white.
+- Margins even everywhere: 24–32 px inside frames, the same gap between every row.
+- Colour by group, pale fills with dark text, the 2.5px ink border kept: people and their console #e3ecf9; script #def2f6; AI agent #ece6f8; record #fff3c4; result #dff2e3; on the web #ffffff. A legend on the left, under the person: the six colours, then the three marks.
+- Marks, 56px, on a card's top-right corner (or beside a label): a green check on a result, a blue question mark where a check happens, a red cross where something gets stuck or fails.
+
+## Problem to decision
+
+*Which problem each decision answers.* Example: `examples/problem-to-decision-pleasant-street.webp`.
+
+- Problems on the left, decisions on the right, lines labelled with what each decision achieved.
+- Each line and its label say exactly what the source says: link a problem to a decision only where the source links them, and check what a number measures before using it.
+- Order the decision rows so no line crosses another.
+- A trade-off that isn't a problem goes on its own full-width card below, with the heads-up icon.
+- No legend.
+
+## Architecture with checks (level 2)
+
+*Where each check sits and where a failure goes.* Example: `examples/architecture-checks-pleasant-street.webp`.
+
+- The parts in run order, top to bottom. Checks are small gates with an icon and a question on the line they guard; failures are coloured return arrows to where the work goes back.
+
+## Sequence
+
+*Who says what to whom, in order*, when the order of many messages is the point.
+
+- Actors across the top as cards (people with pictures, systems with logos), each with a thin ink line straight down.
+- Messages are horizontal arrows between those lines, top to bottom in time order, each with its label. Blue when a person is at either end, black between systems.
+- Notification icons beside the message they belong to.
+
+## Before and after
+
+*What changed.* For example the same incident in 2019 and in 2026.
+
+- Two complete diagrams of the same kind, side by side or one above the other, at the same scale and with the same lanes, so the same actor sits in the same place.
+- Each keeps its own caption ("A bad update · 2019", "A bad update · 2026").
+- One shared legend if the actors are the same; otherwise one each.
+
+## Rollout or timeline
+
+*What happens in which phase.*
+
+- Phases as step headings across the top, left to right, each with its dates or its trigger.
+- Under each phase, the people, systems and agents that start, change or stop, as cards.
+- Arrows only where one phase hands something to the next.
+
+## Choosing
+
+Ask what the reader wants to know. Who did what over time: swimlane story. What happens and what if: flow. What talks to what: architecture. The exact order of messages: sequence. What changed: before and after. When: rollout. Why each decision was made: problem to decision. If the request does not say, ask.
