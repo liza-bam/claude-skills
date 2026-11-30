@@ -20,6 +20,8 @@ The log below starts with Sandy Tayts's own corrections from the first diagrams 
 | Flow, top to bottom | Pleasant Street, one area through five steps, `examples/flow-pleasant-street.webp` | 2026-11-29 |
 | Problem to decision | Pleasant Street, risks of AI agents and the decisions that answer them, `examples/problem-to-decision-pleasant-street.webp` | 2026-11-29 |
 
+Examples approved before 2026-11-30 show decisions on arrows only. For a decision with different paths, draw the diamond (Choice in `components.md`), not the older form.
+
 ## Log
 
 - 2026-11-28 · all · The diagram's name is a caption under the board, never a title on top. *A title on top competes with the story.*
@@ -68,3 +70,4 @@ The log below starts with Sandy Tayts's own corrections from the first diagrams 
 - 2026-11-29 · on a page · Export from the drawing tool at 2x, never a screenshot; large diagrams run full width. *Screenshots of a canvas come out blurry.*
 - 2026-11-30 · flow · A decision is its own shape: a diamond with the question inside, one labelled arrow per answer leaving its corners ("Yes", "No"); every branch ends in a card, a dead end in a "stops here" card with the red cross. *Choices written only on arrows were easy to miss; the shape shows where someone decides.*
 - 2026-11-30 · ecosystem map · A person sits in the centre, never the company. A company with its units around it is an architecture map. Research how the method is done before drawing a new kind, and match the person's example. *The first Walmart map put Walmart in the middle and was not an ecosystem map.*
+- 2026-11-30 · all · Every decision with different paths is a diamond, in every kind of diagram; a question with one answer and no split stays on the arrows. Don't redraw approved diagrams. *A yes/no split must be seen at first glance.*

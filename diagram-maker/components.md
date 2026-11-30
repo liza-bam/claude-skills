@@ -65,10 +65,19 @@ What travels along an arrow, in plain words, sitting on the line itself.
 - A question on one arrow and the answer on the arrow back is how a choice is shown: see Choice.
 
 ## Choice
-A decision in the story: the question on one arrow, the answer on the arrow that comes back, each labelled.
+A decision in the story. Two forms, depending on whether the story splits.
 
-- The question is a LineLabel ending with "?" on the arrow to the person who decides.
-- Each outcome gets its own arrow and its own label ("yes", "no, wait"), and leads to what happens next. Show the branch nobody takes when it matters to the story.
+**Decision with different paths: a diamond.** When "Yes" leads one way and "No" another, the decision is its own shape, so it is seen at first glance. Use it in every kind of diagram.
+
+- A diamond (`dg-decision` in `board.css`) with the question inside, ending with "?", in the card style. About twice as wide as the question and tall enough for its lines plus room above and below; break a long question with `<br>`. Its corners sit at the middle of each edge of its box, so arrows are measured from the box like any card.
+- Markup: `<div class="dg-decision" style="position:absolute;left:…;top:…;width:…;height:…"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="50,0 100,50 50,100 0,50"/></svg><span>Host confirms?</span></div>`
+- One arrow per answer, leaving a corner of the diamond, each labelled with the answer ("Yes", "No", "No, wait").
+- Every branch ends in a card. A dead end ends in a "stops here" card with the red cross (`pictures/notifications/error.svg`) on its top-right corner.
+- The arrow into the diamond comes from what raises the question. In a swimlane the diamond sits in the lane of whoever decides; arrows from a person or to a person are blue.
+- Show the branch nobody takes when it matters to the story.
+
+**Question with one answer: on the arrows.** When someone is asked and the story goes on one way (no split), the question is a LineLabel ending with "?" on the arrow to the person, and the answer is a LineLabel on the arrow back.
+
 - Put the Manual action hand next to the person when a human has to step in.
 - Never hide a decision inside a card's text: if someone chooses, the diagram shows the choice.
 

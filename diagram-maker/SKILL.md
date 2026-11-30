@@ -19,7 +19,7 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 
 - Build the board as one HTML file from `template.html` with `board.css`: every card, arrow and label is its own absolutely positioned element, so it can be moved by hand. Compute positions with a short script, never by eye. Details in `building.md`.
 - If the session can make a Claude Design canvas, build on the canvas the same way: same elements, same inline values.
-- A decision is its own shape: a diamond with the question inside, and one labelled arrow per answer leaving its corners ("Yes", "No"). Every branch ends in a card; a dead end ends in a "stops here" card with the red cross.
+- A decision with different paths ("Yes" leads one way, "No" another) is always its own shape, in every kind of diagram: a diamond with the question inside, and one labelled arrow per answer leaving its corners. Every branch ends in a card; a dead end ends in a "stops here" card with the red cross. In a swimlane the diamond sits in the lane of whoever decides. A question with one answer and no split stays on the arrows: the question on one, the answer on the arrow back. See Choice in `components.md`.
 - Use the pictures in `pictures/` as they are. Never redraw, recolour or crop them. For a real system, use its real logo; never draw a look-alike. If a picture is missing, ask for one.
 - Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
 

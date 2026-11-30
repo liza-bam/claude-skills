@@ -44,7 +44,7 @@ For a web page, save the PNG as WebP about 2400px wide. On a Claude Design canva
 - [ ] The kind of diagram fits the question; the story reads in the right order.
 - [ ] Every person has a picture, every system its logo, every agent the robot with its owner's logo.
 - [ ] Every arrow has a label, starts on one card's edge and ends 1px from another's; blue with a person at an end, black between systems.
-- [ ] Every choice shows the question and each answer; manual steps carry the hand.
+- [ ] Every decision with different paths is a diamond, each answer a labelled arrow, every branch ending in a card; a question with one answer sits on the arrows. Manual steps carry the hand.
 - [ ] Nothing overlaps, nothing touches; cards in a row share height and top; columns line up.
 - [ ] Sentence case on cards and labels; uppercase only for lane titles, step titles and LEGEND:.
 - [ ] No dark text on a coloured fill; no beige; no arrow symbols in text.
