@@ -61,7 +61,7 @@ What travels along an arrow, in plain words, sitting on the line itself.
 - Style `line-label` (Inter 400, 32/40), colour `label` #5f6468, centred, `padding:4px 0`.
 - Background: `board` #ffffff in the message band, `lane-system` #f2f3f3 inside a lane, so the line disappears behind the words.
 - Write the message itself, as the person would read it: "Software Update is the reason. OK to pause it?", "Fixed! We will push update shortly." Sentence case.
-- Centre the label on its arrow, both ways. Never let it touch a card or another label (at least 24px, `space-row`).
+- Centre the label across its arrow, so the line runs through its middle. Along the arrow: in the message band of a swimlane, put labels just under the People lane, all on one line, with any notification icon on the arrow below them (as in the reference board); elsewhere, centre it on the arrow. Never let it touch a card or another label (at least 24px, `space-row`), and leave the line showing at both ends.
 - A question on one arrow and the answer on the arrow back is how a choice is shown: see Choice.
 
 ## Choice
@@ -102,5 +102,5 @@ The key at the bottom of the board: every actor with what it does, both arrow ki
 The diagram's name, written as a caption under the board, never as a title on top of the diagram.
 
 - Style `caption` (Inter 32/40), colour `label`.
-- Form: what happened · year, e.g. "A bad update · 2026". Sentence case.
+- Say what is drawn, for someone who knows nothing about it: what, who, how many steps. "How a guest books a house on the host's website: the website emails the host, the host confirms, and the guest gets a confirmation email". Never a short tag ("Booking · 2026"). Sentence case.
 - When two diagrams sit together (2019 and 2026), each keeps its own caption.

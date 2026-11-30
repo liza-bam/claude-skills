@@ -49,9 +49,9 @@ Three families, all in one hand-drawn line style with ink outlines and an orange
 
 - **People**: 30 illustrations of people at a moment (Peter with a crash, Peter fixed, the engineer approving, everyone else, guests, a courier, a technician…).
 - **Agents**: the cropped robot `agent.svg` for any AI agent, plus seven robots with jobs for agent networks.
-- **Things and places**: 22 objects (laptop with error, ticket, update, website, phone, house, warehouse…).
+- **Things and places**: 26 objects (laptop with error, ticket, update, website, phone, house, warehouse…).
 
-Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle and success checkbox. Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. Every file is listed in `pictures/README.md`. Logos of real systems are not included: use each system's own logo.
+Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. Every file is listed in `pictures/README.md`. Logos of real systems are not included: use each system's own logo.
 
 ## Building one
 

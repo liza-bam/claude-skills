@@ -4,38 +4,40 @@ Every picture in this skill, by folder. All drawn for Sandy Tayts's diagrams in 
 
 ## People (`pictures/people/`)
 
+Peter, Maya and Linda are characters who come back in several pictures: Peter as an office worker, Maya as a host with her own house website, Linda as an engineer or support person. The name in a file is only the picture's name. On the board, use the name or role from the request ("Host", "Guest", "Engineer").
+
 | File | What |
 | --- | --- |
-| assistant.svg | assistant |
-| client.svg | client |
-| courier.svg | courier |
-| everyone-else.svg | everyone else |
-| guest-booking.svg | guest booking |
-| guest-browsing.svg | guest browsing |
-| linda-approving.svg | linda approving |
-| linda-reviewing.svg | linda reviewing |
-| manager-approving.svg | manager approving |
-| maya-editing.svg | maya editing |
-| maya-emailing.svg | maya emailing |
-| maya-happy.svg | maya happy |
-| meeting-room.svg | meeting room |
-| peter-asking.svg | peter asking |
-| peter-client-file.svg | peter client file |
-| peter-crash.svg | peter crash |
-| peter-fixed.svg | peter fixed |
-| peter-hotel.svg | peter hotel |
-| peter-locked-out.svg | peter locked out |
-| peter-meeting-room.svg | peter meeting room |
-| peter-rating.svg | peter rating |
-| peter-reading.svg | peter reading |
-| peter-unboxing.svg | peter unboxing |
-| peter-workaround.svg | peter workaround |
-| peter-working.svg | peter working |
-| peter-worried.svg | peter worried |
-| reviewer.svg | reviewer |
-| security-analyst.svg | security analyst |
-| team-lead.svg | team lead |
-| technician.svg | technician |
+| assistant.svg | a woman at a laptop with a calendar on screen (books meetings, schedules) |
+| client.svg | a man in a suit at a laptop, sending a file (a client uploading something) |
+| courier.svg | a courier carrying a parcel |
+| everyone-else.svg | a crowd of people at laptops (all the other users) |
+| guest-booking.svg | a traveller in a sun hat booking dates on a laptop calendar |
+| guest-browsing.svg | a traveller in a sun hat looking at a home on a phone (also: gets a message on the phone) |
+| linda-approving.svg | a woman with a headset giving a thumbs up (an engineer or support person approving) |
+| linda-reviewing.svg | a woman with a headset checking something on a monitor |
+| manager-approving.svg | an older woman approving on her phone, thumbs up (a manager or owner says yes) |
+| maya-editing.svg | a woman editing a page with a house on her laptop (a host working on her listing or website) |
+| maya-emailing.svg | a woman with an email open on her laptop (a host reading or sending email) |
+| maya-happy.svg | a woman, pleased, with her house website behind her (a host whose site is live) |
+| meeting-room.svg | a video call in a meeting room |
+| peter-asking.svg | a man at a laptop with an empty speech bubble (asks a question) |
+| peter-client-file.svg | a man puzzled by a document on screen (a client's file) |
+| peter-crash.svg | a man frustrated by an error on his laptop |
+| peter-fixed.svg | a man, pleased, his laptop shows a check (it works again) |
+| peter-hotel.svg | a man working on a laptop in a hotel room |
+| peter-locked-out.svg | a man puzzled by a lock on his laptop (locked out) |
+| peter-meeting-room.svg | a man in a meeting with others, a screen on the wall |
+| peter-rating.svg | a man giving a star rating on his phone |
+| peter-reading.svg | a man reading an email on his laptop |
+| peter-unboxing.svg | a man unboxing a new laptop |
+| peter-workaround.svg | a man working inside a browser window (using a workaround) |
+| peter-working.svg | a man working at his laptop |
+| peter-worried.svg | a man worried at his desk |
+| reviewer.svg | a woman with a headset pressing a button on a monitor (reviews and approves) |
+| security-analyst.svg | a man at a monitor with a shield and a lock (security) |
+| team-lead.svg | a small team gathered at one laptop |
+| technician.svg | a woman with a headset at a laptop showing settings (a technician) |
 
 ## Agents (`pictures/agents/`)
 

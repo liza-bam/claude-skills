@@ -26,7 +26,7 @@ Text widths change the layout. Compute positions with a short script, measure te
 
 ## Export
 
-Open the board in a headless browser at 2x and screenshot the board element. With Playwright:
+Open the board in a headless browser at 2x and screenshot the board element. With Playwright (`pip install playwright`, then `playwright install chromium`; or pass `executable_path` to an installed Chrome):
 
 ```python
 from playwright.sync_api import sync_playwright
