@@ -32,12 +32,44 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `pictures/` | People, AI agents, things and places, notification icons |
 | `examples/` | Diagrams drawn with the skill |
 
-## Install
+## How to use it
 
-- **Claude app:** download `diagram-maker.zip` from this repository. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. Code execution must be on in Settings > Capabilities.
-- **Claude Code:** copy the `diagram-maker` folder into `~/.claude/skills/`.
+### 1. Install
 
-Then ask for a diagram, for example: "Draw a service blueprint of how a guest books a house: the guest, the website, the host, and the emails between them."
+- **Claude app (web, desktop):** code execution must be on in Settings > Capabilities. Download `diagram-maker.zip` from this repository (open the file, then Download raw file). In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. If you already have a skill called diagram-maker, turn it off first so the two don't mix.
+- **Claude Code:** copy the `diagram-maker` folder into `~/.claude/skills/` (for all projects) or into `.claude/skills/` inside one project.
+
+### 2. Ask for a diagram
+
+Open a new chat and describe what the diagram should show, in plain words. Give the facts: who takes part, which systems, what passes between them, where the choices are. For example:
+
+"Draw a service blueprint of how a guest books a house: the guest books on the host's website, the website emails the host, the host confirms, and the guest gets a confirmation email."
+
+You can also point Claude at a source instead: a spec, a report, a repository. Claude takes the facts from it and asks when one is missing; it never makes up names, prices or numbers.
+
+### 3. What happens
+
+1. Claude reads the skill's rules and the corrections already made.
+2. It picks the kind of diagram that answers your question and tells you in a line or two what it will show and the caption.
+3. It builds the board as an HTML file (or on a Claude Design canvas, if your session has one) and exports a PNG at double size.
+4. It checks the PNG against the skill's checklist before handing it to you.
+
+### 4. Correct it
+
+Say what's wrong, the way you'd tell a colleague: "the confirmation comes before the email", "make the host column wider". Claude changes only that, then writes your correction down as a dated rule in `lessons.md`, so the next diagram starts from it.
+
+- **Claude Code:** the rule is saved in the skill folder by itself.
+- **Claude app:** an uploaded skill can't be changed from a chat, so Claude gives you the new line instead. To keep it, add the line to the end of `lessons.md` in your copy of the folder, zip the folder again and upload it in place of the old one.
+
+When you like a diagram, say so. Claude adds it to the reference examples in `lessons.md`, and later diagrams of that kind follow it.
+
+### 5. Add your own pictures
+
+Put new pictures (SVG or PNG, cropped tight, plainly named) into the right folder in `pictures/` and add a line for each to `pictures/README.md`.
+
+### Update to a newer version
+
+Download the new ZIP and install it the same way. Your own `lessons.md` is replaced, so copy your added lines into the new one first.
 
 ## Examples
 
