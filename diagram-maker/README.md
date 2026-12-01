@@ -12,8 +12,19 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 
 - **Pictures, not boxes.** People get an illustration, systems their logo, AI agents a robot with their owner's logo as a badge.
 - **Arrows that say something.** Each arrow carries its message, written on the line. Blue when a person is at either end, black between systems.
-- **Visible choices.** A decision is a question on one arrow and an answer on each arrow back. A hand marks the steps a person does by hand.
+- **Visible choices.** A decision with different paths is a diamond, with a labelled arrow for each answer. A hand marks the steps a person does by hand.
 - **Dense and aligned.** Cards in a row share height and top edge, columns line up, and nothing overlaps.
+
+## Styles and icon sets
+
+- **Four diagram styles:** the default, Blueprint (a technical drawing), Neo-brutalism (thick outlines, hard shadows) and Sketch (drawn by hand). See `styles/README.md`.
+- **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`.
+
+Ask for them in plain words: "draw it in the blueprint style with the red-blue icons".
+
+## Gallery
+
+`examples/diagram-gallery-2026-11-30.pdf` shows one diagram of each of 42 kinds drawn with this skill: swimlanes, service blueprints, journey maps, sequences, state diagrams, org charts, decision trees, timelines, Gantt charts, matrices, Venn diagrams, mind maps, Sankey diagrams, heatmaps, storyboards, exploded views and more.
 
 ## How it learns
 
@@ -32,7 +43,9 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |
 | `template.html` | A starting board |
 | `pictures/` | People, AI agents, things and places, notification icons |
-| `examples/` | Diagrams drawn with the skill |
+| `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
+| `icon-styles/` | Three more icon sets: lilac-ink, red-blue, textured-print |
+| `examples/` | Diagrams drawn with the skill, and the gallery of 42 kinds (PDF) |
 
 ## How to use it
 

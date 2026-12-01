@@ -23,6 +23,10 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 - Use the pictures in `pictures/` as they are. Never redraw, recolour or crop them. For a real system, use its real logo; never draw a look-alike. If a picture is missing, ask for one.
 - Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
 
+## Styles
+
+The default look is `board.css` with `style.md`. When the person asks for another look, use one of the styles in `styles/` (blueprint, brutalist, sketch) and follow `styles/README.md`. When they ask for another icon set, take the pictures from `icon-styles/<set>/` (lilac-ink, red-blue, textured-print) instead of `pictures/`, and follow `icon-styles/README.md`. A style changes how the diagram looks, never the rules in this skill.
+
 ## Guided generation
 
 - Do exactly what was asked and nothing else: no growing the board, no restyling neighbours, no fixing other things on the way.

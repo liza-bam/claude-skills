@@ -1,0 +1,29 @@
+/* Neo-brutalism: thick black outlines, hard offset shadows, flat colour, bold type. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+:root{
+  --board:#ffffff;
+  --ink:#111111;
+  --card:#ffffff;
+  --label:#111111;
+  --people-blue:#3b6fd4;
+  --people-blue-deep:#111111;
+  --lane-people:#dfe8f3;
+  --lane-system:#eceff3;
+  --lane-system-border:#111111;
+  --radius-card:6px;
+  --stroke-card:3.5px;
+  --font-heading:"Space Grotesk",sans-serif;
+  --font-body:"Space Grotesk",sans-serif;
+}
+.dg-card{font-weight:700;box-shadow:7px 7px 0 var(--ink)}
+.dg-person--many{box-shadow:7px 7px 0 var(--ink)}
+.dg-lane--people,.dg-lane--system{border-style:solid;border-width:3.5px;box-shadow:9px 9px 0 var(--ink)}
+.dg-lane--legend{background:#ffffff;border:3.5px solid var(--ink);box-shadow:9px 9px 0 var(--ink)}
+.dg-lane-title{font-weight:700}
+.dg-label{font-weight:500}
+.dg-arrow{stroke-width:5px}
+.dg-arrow--people marker path{fill:var(--people-blue)}
+.dg-arrow--system marker path{fill:var(--ink)}
+.dg-decision>svg{filter:drop-shadow(7px 7px 0 var(--ink))}
+.dg-decision polygon{stroke-width:3.5px}
+.dg-decision>span{font-weight:700}

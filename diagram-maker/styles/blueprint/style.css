@@ -1,0 +1,27 @@
+/* Blueprint: a technical drawing. Grid paper, thin precise lines, dotted links between systems. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+:root{
+  --board:#f5f8fd;
+  --ink:#0b2545;
+  --card:#ffffff;
+  --label:#33527d;
+  --people-blue:#1e5fd8;
+  --people-blue-deep:#1e5fd8;
+  --lane-people:#eaf1fc;
+  --lane-system:#edf1f6;
+  --lane-system-border:#6f8db8;
+  --radius-card:3px;
+  --stroke-card:2px;
+  --font-heading:"IBM Plex Mono",monospace;
+  --font-body:"IBM Plex Sans",sans-serif;
+}
+.dg-board{background-color:var(--board);background-image:linear-gradient(#dde6f3 1px,transparent 1px),linear-gradient(90deg,#dde6f3 1px,transparent 1px);background-size:40px 40px}
+.dg-card{font-family:"IBM Plex Sans",sans-serif;font-weight:600}
+.dg-lane--people,.dg-lane--system{border-style:dashed;border-width:2px}
+.dg-lane-title{font-weight:700;letter-spacing:.08em}
+.dg-step b{font-weight:700;letter-spacing:.04em}
+.dg-arrow{stroke-width:3px}
+.dg-arrow--people marker path{fill:var(--people-blue)}
+.dg-arrow--system{stroke-dasharray:0.1 11}
+.dg-arrow--system marker path{fill:var(--ink)}
+.dg-decision polygon{stroke-width:2px}
