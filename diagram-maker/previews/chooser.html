@@ -37,13 +37,11 @@ const CFG={
 .dmw button#go{-webkit-appearance:none;appearance:none;margin:0;width:100%;height:42px;border:none;border-radius:10px;background:var(--fill-primary);color:var(--on-primary);font:inherit;font-size:15px;cursor:pointer}
 .dmw button#go:hover{background:var(--fill-primary-hover)}
 .dmw .aa{font-size:26px;line-height:1.1;color:var(--text-primary)}
-.dmw label.cl{display:flex;align-items:center;gap:10px;min-height:40px;padding:7px 12px;border-radius:10px;border:0.5px solid var(--border-strong);background:var(--surface-2);font-size:15px;cursor:pointer}
+.dmw label.cl{position:relative;display:flex;align-items:center;gap:10px;min-height:40px;padding:7px 12px;border-radius:10px;border:0.5px solid var(--border-strong);background:var(--surface-2);font-size:15px;cursor:pointer}
 .dmw label.cl:hover{border-color:var(--border-stronger)}
 .dmw label.cl:focus-within{box-shadow:var(--focus-shadow)}
-.dmw input[type=color]{-webkit-appearance:none;appearance:none;width:30px;height:30px;padding:0;border:0.5px solid var(--border-strong);border-radius:50%;background:none;cursor:pointer;flex:none}
-.dmw input[type=color]::-webkit-color-swatch-wrapper{padding:0}
-.dmw input[type=color]::-webkit-color-swatch{border:none;border-radius:50%}
-.dmw input[type=color]::-moz-color-swatch{border:none;border-radius:50%}
+.dmw .sw{display:block;width:30px;height:30px;border-radius:50%;border:0.5px solid var(--border-strong);flex:none}
+.dmw label.cl input{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;opacity:0!important;cursor:pointer}
 .dmw .hex{display:block;font-size:13px;line-height:1.2;color:var(--text-muted)}
 .dmw .cn{line-height:1.25}
 .dmw .pal{display:flex;gap:4px;flex:none}
@@ -77,8 +75,8 @@ const CFG={
 </div>
 <p class="lab">Colours</p>
 <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:0">
-<label class="cl"><input type="color" id="c1" value="#4a7fd0" aria-label="Primary colour"><span class="cn">Primary<span class="hex" id="h1"></span></span></label>
-<label class="cl"><input type="color" id="c2" value="#7a8088" aria-label="Secondary colour"><span class="cn">Secondary<span class="hex" id="h2"></span></span></label>
+<label class="cl"><span class="sw" id="s1"></span><input type="color" id="c1" value="#4a7fd0" aria-label="Primary colour"><span class="cn">Primary<span class="hex" id="h1"></span></span></label>
+<label class="cl"><span class="sw" id="s2"></span><input type="color" id="c2" value="#7a8088" aria-label="Secondary colour"><span class="cn">Secondary<span class="hex" id="h2"></span></span></label>
 </div>
 </div>
 <div class="pv"><div class="card">
@@ -117,6 +115,7 @@ function upd(){
   document.getElementById('pic').style.backgroundPosition=(-(look.icons.v-1)*48)+'px -78px';
   document.getElementById('picn').textContent=look.icons.n+' icons';
   document.getElementById('h1').textContent=c1.value;document.getElementById('h2').textContent=c2.value;
+  document.getElementById('s1').style.background=c1.value;document.getElementById('s2').style.background=c2.value;
   document.getElementById('pal').innerHTML=[c1.value,tint(c1.value,.1),c2.value,tint(c2.value,.08)].map(c=>'<i style="background:'+c+'"></i>').join('');
   document.getElementById('paln').textContent=look.font.n+' type';
   const many=CFG.questions.filter(q=>q.type==='many').flatMap(q=>ans[q.id]);
