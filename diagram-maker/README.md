@@ -24,7 +24,7 @@ Before it draws, Claude shows a panel in the chat with the questions your diagra
 
 ## Gallery
 
-`examples/diagram-gallery-2026-11-30.pdf` shows one diagram of each of 42 kinds drawn with this skill: swimlanes, service blueprints, journey maps, sequences, state diagrams, org charts, decision trees, timelines, Gantt charts, matrices, Venn diagrams, mind maps, Sankey diagrams, heatmaps, storyboards, exploded views and more.
+The gallery (https://github.com/liza-bam/claude-skills/blob/main/gallery/diagram-gallery-2026-11-30.pdf) shows one diagram of each of 42 kinds drawn with this skill: swimlanes, service blueprints, journey maps, sequences, state diagrams, org charts, decision trees, timelines, Gantt charts, matrices, Venn diagrams, mind maps, Sankey diagrams, heatmaps, storyboards, exploded views and more.
 
 ## How it learns
 
@@ -46,7 +46,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
 | `previews/` | The choice panel (`chooser.html`), its preview image, and the two pictures used where a panel can't be shown |
 | `icon-styles/` | Three more icon sets (lilac-ink, red-blue, textured-print), each one sheet image with an index |
-| `examples/` | Diagrams drawn with the skill, and the gallery of 42 kinds (PDF) |
+| `examples/` | Diagrams drawn with the skill |
 
 ## How to use it
 

@@ -12,7 +12,6 @@ The approved board for each kind. When building that kind, open it and match it.
 | System map | "Pleasant Street at a glance · 2026", `examples/system-map-pleasant-street.webp` | 2026-11-28 |
 | Flow, top to bottom | Pleasant Street, one area through five steps, `examples/flow-pleasant-street.webp` | 2026-11-29 |
 | Problem to decision | Pleasant Street, risks of AI agents and the decisions that answer them, `examples/problem-to-decision-pleasant-street.webp` | 2026-11-29 |
-| 42 kinds | One diagram of each kind, `examples/diagram-gallery-2026-11-30.pdf` | 2026-11-30 |
 
 Examples approved before 2026-11-30 show decisions on arrows only. For a decision with different paths, draw the diamond (Choice in `components.md`).
 

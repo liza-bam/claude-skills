@@ -13,6 +13,10 @@ Skills I made for Claude, by Sandy Tayts: https://sandy.tayts.com
 
 How to use each skill, step by step, is in its own README, for example [Diagram maker: How to use it](diagram-maker/README.md#how-to-use-it).
 
+## Gallery
+
+`gallery/` holds a PDF with one diagram of each of 42 kinds drawn with Diagram maker: https://github.com/liza-bam/claude-skills/blob/main/gallery/diagram-gallery-2026-11-30.pdf. It stays out of the skill ZIP.
+
 ## Icon library
 
 `icon-library/` holds the full-size PNG originals of the extra icon sets (lilac-ink, red-blue, textured-print), 92 icons each. They stay out of the skill ZIPs, which carry smaller copies.
