@@ -47,7 +47,7 @@
 .dmw #go{-webkit-appearance:none;appearance:none;margin:0;width:100%;height:36px;border:none;border-radius:8px;background:var(--fill-primary);color:var(--on-primary);font:inherit;font-size:15px;cursor:pointer}
 .dmw #go:hover{background:var(--fill-primary-hover)}
 .dmw #err{font-size:13px;color:var(--text-danger);margin:4px 0 0}
-.dmw #err:empty,.dmw [hidden]{display:none!important}
+.dmw #err:empty{display:none!important}
 @media (max-width:560px){.dmw{grid-template-columns:1fr}}`;
   document.head.appendChild(css);
 
@@ -59,8 +59,8 @@
 <p class="lab">Style</p>
 <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:6px" data-g="look">${LOOKS.map((l, i) =>
     `<button class="b s" aria-pressed="${i === 0}" data-v="${l.v}"><span class="sp st" style="background-position:${lookAt(l.v)}"></span>${l.n}</button>`).join('')}</div>
-<button id="adj" aria-expanded="false" aria-controls="adjust">Adjust icons, font and colours</button>
-<div id="adjust" hidden>
+<button id="adj" type="button" aria-expanded="false" aria-controls="adjust">Adjust icons, font and colours</button>
+<div id="adjust" style="display:none">
 <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr))" data-g="icons">${Object.entries(ICONS).map(([v, n]) =>
     `<button class="b" aria-pressed="false" aria-label="${n} icons" data-v="${v}">${icons(+v)}</button>`).join('')}</div>
 <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:0">
@@ -120,7 +120,14 @@
   root.querySelectorAll('[data-g="icons"] button').forEach((b) => b.addEventListener('click', () => { cur.icons = b.dataset.v; press('icons', cur.icons); upd(); }));
   root.querySelectorAll('[data-g="font"] button').forEach((b) => b.addEventListener('click', () => { cur.font = b.dataset.v; press('font', cur.font); upd(); }));
   [c1, c2].forEach((c) => c.addEventListener('input', upd));
-  $('adj').addEventListener('click', () => { const open = $('adjust').hidden; $('adjust').hidden = !open; $('adj').setAttribute('aria-expanded', String(open)); });
+  $('adj').addEventListener('click', (e) => {  // shown and hidden by its own display, so no host style can keep it shut
+    e.preventDefault();
+    const open = $('adjust').style.display === 'none';
+    $('adjust').style.display = open ? 'block' : 'none';
+    $('adj').setAttribute('aria-expanded', String(open));
+    $('adj').textContent = open ? 'Hide icons, font and colours' : 'Adjust icons, font and colours';
+    window.dispatchEvent(new Event('resize'));
+  });
   $('go').addEventListener('click', () => {
     const empty = CFG.questions.find((q) => !ans[q.id].length);
     if (empty) { $('err').textContent = 'Pick at least one: ' + empty.label.toLowerCase(); return; }
