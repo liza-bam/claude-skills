@@ -13,12 +13,11 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 2. Take every fact from its source (the code, the spec, the report, the person), never from memory. For a system, first write an inventory: every part, what it reads, writes and sends. If a fact is missing, ask. Never invent an example value (a name, a price, a number).
 3. Choose the kind of diagram from the question the reader has (`kinds.md`, section Choosing). If its kind has no reference example yet, say so: this is the first of its kind.
    - **Ecosystem map** (who surrounds one person and what passes between them): a person sits in the centre, never a company. Draw a half circle with the person at the middle of its base. Rings show how close each actor is, from the inside out: direct contact, main actors, systems. Each phase of the person's work is a spoke, read left to right over the top. Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person. Put people's pictures on people, real logos on companies and generic pictures on tools. A company with its own units around it is an architecture map, not an ecosystem map. Before drawing, research how the method is done (service-design sources) and take the phases from the person's real process.
-4. Choose the look with the person, unless they already named it or chose it earlier in this chat:
-   - In one message, show both pictures in the chat: `previews/styles.png` (four diagram styles, numbered 1–4) and `previews/icons.png` (four icon sets, numbered 1–4). In the Claude app, copy them to the outputs folder and present them so they appear in the chat.
-   - Ask one question: which style and which icons, for example "2 and 3". If the app offers clickable answers, use them.
-   - "Up to you", or no answer: style 1 and icons 1.
-   - Keep the choice for the rest of the chat. Ask again only when the person wants a change.
-   - Where pictures can't be shown (a terminal), list the four styles and the four icon sets in one line each, and point to the two files in `previews/`.
+4. Before drawing, ask in one panel everything you still need: the diagram's own questions and its look. Skip what the person has already said or chosen earlier in this chat.
+   - **Panel, where the chat can show an interactive widget** (in Claude, the visual widget tool): show `previews/chooser.html`. Change only the `CFG` block at its top: the topic, and at most three questions this diagram needs, each with "one" (pick one) or "many" (pick any), and sensible defaults in `selected`. Keep the style and icon sections and the summary card as they are. The panel sends the answers back as a message; draw from that message.
+   - **Pictures, where there is no widget:** show `previews/styles.png` and `previews/icons.png` in one message (in the Claude app, copy them to the outputs folder and present them), and ask the diagram's questions as a short numbered list. The person answers with numbers, for example "2 and 3".
+   - **Words, where pictures can't be shown** (a terminal): list the four styles and four icon sets in one line each and point to the two files in `previews/`.
+   - "Up to you", or no answer: style 1 and icons 1, and the defaults for the other questions. Keep the choice for the rest of the chat.
 5. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
 
 ## Drawing

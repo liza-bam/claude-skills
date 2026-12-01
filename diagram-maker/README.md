@@ -20,7 +20,7 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 - **Four diagram styles:** the default, Blueprint (a technical drawing), Neo-brutalism (thick outlines, hard shadows) and Sketch (drawn by hand). See `styles/README.md`.
 - **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
 
-Claude asks which ones you want before it draws, and shows the choices as two pictures in the chat (`previews/styles.png` and `previews/icons.png`). Answer with two numbers ("2 and 3"), or name them in your first message: "draw it in the blueprint style with the red-blue icons".
+Before it draws, Claude shows a panel in the chat with the questions your diagram needs, the four styles and the four icon sets, and a card that shows your choice; press "Draw it". Where the chat can't show a panel, it shows two pictures and you answer with numbers ("2 and 3"). You can also name them in your first message: "draw it in the blueprint style with the red-blue icons".
 
 ## Gallery
 
@@ -44,7 +44,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `template.html` | A starting board |
 | `pictures/` | People, AI agents, things and places, notification icons |
 | `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
-| `previews/` | The two pictures Claude shows when you choose a style and icons |
+| `previews/` | The choice panel (`chooser.html`), its preview image, and the two pictures used where a panel can't be shown |
 | `icon-styles/` | Three more icon sets: lilac-ink, red-blue, textured-print |
 | `examples/` | Diagrams drawn with the skill, and the gallery of 42 kinds (PDF) |
 
