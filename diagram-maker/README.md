@@ -2,7 +2,7 @@
 
 A Claude skill that draws explanatory diagrams in my style and learns from every correction. By Sandy Tayts, UX, product and service designer: https://sandy.tayts.com
 
-**Download the skill:** https://github.com/liza-bam/clause-skills/raw/main/diagram-maker.zip
+**Download the skill:** https://github.com/liza-bam/claude-skills/raw/main/diagram-maker.zip
 
 ![A bad update · 2026: a swimlane story drawn with this skill](examples/swimlane-a-bad-update-2026.webp)
 
@@ -52,7 +52,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 
 ### 1. Install
 
-- **Claude app (web, desktop):** code execution must be on in Settings > Capabilities. Download `diagram-maker.zip`: https://github.com/liza-bam/clause-skills/raw/main/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. If you already have a skill called diagram-maker, turn it off first so the two don't mix.
+- **Claude app (web, desktop):** code execution must be on in Settings > Capabilities. Download `diagram-maker.zip`: https://github.com/liza-bam/claude-skills/raw/main/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. If you already have a skill called diagram-maker, turn it off first so the two don't mix.
 - **Claude Code:** copy the `diagram-maker` folder into `~/.claude/skills/` (for all projects) or into `.claude/skills/` inside one project.
 
 ### 2. Ask for a diagram
