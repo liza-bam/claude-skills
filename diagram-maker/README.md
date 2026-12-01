@@ -66,8 +66,8 @@ You can also point Claude at a source instead: a spec, a report, a repository. C
 
 1. Claude asks first, in a panel: what the diagram should show, and which style and icons.
 2. It reads the skill's rules, picks the kind of diagram that answers your question and tells you in a line or two what it will show and the caption.
-3. It builds the board as an HTML file (or on a Claude Design canvas, if your session has one) and exports a PNG at double size.
-4. It checks the PNG against the skill's checklist before handing it to you.
+3. It builds the board as an HTML file (or on a Claude Design canvas, if your session has one).
+4. It checks the board in code and against the skill's checklist, then hands it over as an editable PPTX, an SVG, a transparent PNG and a PDF. The script for all four files is being rewritten; for now you get the PNG and the PDF.
 
 ### 4. Correct it
 

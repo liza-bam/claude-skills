@@ -29,12 +29,18 @@ How to use a style: `styles/README.md`. How to cut the icons out of a set's shee
 ## 2. Get the facts
 
 - Take every fact from its source (the code, the spec, the report, the person, an official site), never from memory. Never invent an example value (a name, a price, a number).
+- Use real data where it exists and name the source in the caption. Invent numbers only when the person allows it for an exercise, and say so in the caption.
+- Real companies get their real logos wherever they help (`style.md`, Iconography).
 - For a system, first write an inventory from its code and docs: every part, what it reads, writes and sends, every button with its exact label. Draw only from the inventory.
 - If a fact is missing, ask.
 
 ## 3. Choose the kind
 
-Pick the kind from the question the reader has (`kinds.md`, Choosing). If the kind has no reference example in `lessons.md`, say so: this is the first of its kind.
+Pick the kind from the question the reader has (`kinds.md`, Choosing); colour comes last.
+
+- Research the kind first: look up its conventions and best practices and note what defines it (a decision tree uses squares for choices, circles for chance, triangles for results). `kinds.md` has the rules for each kind drawn so far.
+- Pick an example that can be drawn well. If the subject needs a picture the icon sets can't give (a smart lock, a machine), choose a subject made of simple, recognisable shapes. Never ship a drawing that doesn't read.
+- If the kind has no reference example in `lessons.md`, say so: this is the first of its kind.
 
 ## 4. Draw
 
@@ -42,7 +48,7 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing). If the ki
 2. Say in one or two lines what the diagram will show and its caption.
 3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet), every element absolutely positioned, positions computed by a script (`building.md`). If the session can make a Claude Design canvas, build there the same way.
 4. Use the pictures as they are: never redraw, recolour or crop them. A real system gets its real logo. If the chosen set has no picture for something, take the closest and say which you used; if nothing is close, ask.
-5. Export a PNG at 2x, look at it, and run the checklist in `building.md` before handing it over.
+5. Run the checks in code and the checklist in `building.md`, look at the PNG, then hand over the export kit (`building.md`, Export).
 
 ## 5. Correct
 
@@ -64,3 +70,4 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing). If the ki
 - The diagram shows; the text beside it explains. Give each diagram a short lead: what it is and why it is there.
 - The caption, a figure title and the text never repeat each other. If the page has a figure title, export without the caption.
 - Titles and captions are plain and descriptive, never a slogan or wordplay.
+- In a set or a gallery, every board gets a title on top: the kind in bold, the topic after a dot ("Funnel · From free trial to paying"). The caption under the board still says what is drawn. A single diagram on a page keeps the caption only.

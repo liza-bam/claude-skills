@@ -7,14 +7,16 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 ## What a diagram must do
 
 - **Explain, not decorate.** Every card is someone or something doing one thing. Every arrow carries a message, written on it.
-- **Pictures, not boxes.** People get their illustration, systems their logo, AI agents the robot with their owner's logo. Never a row of tidy, uniform text cards: that is the style to avoid.
+- **Pictures, not boxes.** People get their illustration, systems their logo, AI agents the robot with their owner's logo. Never a row of tidy, uniform text cards: that is the style to avoid. A list of notes becomes text with a coloured stripe, a picture or a number; one item is emphasised, the rest stay quiet.
+- **Draw what happens, not only describe it.** A loss is a faded tail on its bar; a removed step stays in its column, crossed out, with what replaced it.
 - **Show the choices.** A decision with different paths is a diamond with a labelled arrow per answer; a question with one answer sits on the arrows (component Choice). Where a human must step in, the Manual action hand says so.
 - **Tell it in order.** In the order things really happened, taken from the source, split into numbered steps (StepHeading).
 - **Say what each thing is.** Every card says what someone does or what something is ("Listing sites: tourism boards and managers"), never a vague name. Group cards by where they live (on a laptop, on the web).
 - **Nothing leads nowhere.** Every card and record is joined to what writes, reads or uses it.
-- **Dense and readable.** Type as large as possible, columns close, arrow labels on two lines rather than wide gaps. A diagram that grows too wide turns top to bottom.
+- **Dense and readable.** Type as large as possible: the smallest text at least 1/100 of the board's width. Columns close, no empty fields, arrow labels on two lines rather than wide gaps. A diagram that grows too wide turns top to bottom. Start a scale from the part that matters (a funnel starts at the trials when visitors would flatten every bar).
+- **Beautiful, not only correct.** Everything aligned and evenly spaced.
 - **The thing itself.** No comparisons with competitors, and no before and after unless there really was a before.
-- **Name it underneath.** The diagram's name is a caption under the board, never a title on top.
+- **Name it underneath.** The diagram's name is a caption under the board, never a title on top (except boards in a set: `SKILL.md`, On a page).
 
 ## Content fundamentals
 
@@ -29,13 +31,17 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 
 **Colour.** White board (`board`), near-white cards (`card` #f9fafa) with an ink border (`ink` #333638). Two lane tints: blue-grey for people (`lane-people` #edf2f8), light grey for systems and the legend (`lane-system` #f2f3f3). Arrows are blue between people and systems (`people-blue` #4a7fd0) and black between systems (`ink`); no grey arrows. Colour beyond that comes only from the pictures (`picture-accent` orange) and the notification icons (`alert`, `heads-up`, `success`, `information`). Text is always `ink` or `label` on a light ground: never dark text on a coloured or dark fill, never beige. A notification colour never matches a brand colour in the same diagram (the heads-up yellow is not a company's yellow).
 
+**Colour coding.** When colour marks categories (lanes by actor, kinds of node, themes), use the full set: one hue per category, in this order: blue #257de0, orange #f47230, aqua #00b894, yellow #f2a600, magenta #ee7fac, green #008a17, violet #6a4ce2, red #ec4647. The order is checked for colour blindness; the first three are safe in any mix. The strong hue for stripes and dots; the same hue darkened to 3:1 for borders and thin lines; light tints for lanes and cards. Strength of tint can carry a second meaning (confidence, importance). Amounts use one hue, light to dark. Status (fix first, fix soon, keep; best, watch out) uses its icon and a word as well as its colour.
+
+**Accessibility.** WCAG 2 AA: text 4.5:1 against what is behind it; lines, borders, icons and swatches 3:1. Colour is never alone: every colour has a word, a shape or an icon. White text only on fills dark enough for 4.5:1.
+
 **Type.** Inter Tight for cards and titles, Inter for everything you read along a line (Google Fonts). Card text 32/40 semibold (`card`); line labels, legend words and the caption 32/40 regular in `label` grey; step titles 44/56 extra-bold uppercase; step text 34/48; lane titles 46 bold uppercase with 0.04em tracking.
 
 **Lines.** Cards: 2.5px solid ink border, radius 10px. Lanes: 2.5px dashed border, radius 10px. Arrows: 4px, round caps, a small filled head (component Arrow for the exact marker).
 
-**Space.** Board margin 40px. People lane on top, the message band (about 324px) below it, then the System lane, then the Legend. Cards in one row share one height and one top edge. Nothing touches or overlaps: at least 24px (`space-row`) between any two things.
+**Space.** Board margin 40px. Margins inside every box the same on all sides, at least 20px across; only a badge meant to overhang (a check, a question mark) may cross the edge. People lane on top, the message band (about 324px) below it, then the System lane, then the Legend. Cards in one row share one height and one top edge. Nothing touches or overlaps: at least 24px (`space-row`) between any two things.
 
-**Alignment.** Everything is on a line with something else. Story columns line up from step heading to person to system. An arrow leaves the middle of a card's edge, or lines up with the card it points to, and runs straight across or straight down. Parallel arrows keep even gaps. Labels sit centred on their arrow.
+**Alignment.** Everything is on a line with something else. Story columns line up from step heading to person to system. An arrow leaves the middle of a card's edge, or lines up with the card it points to. A line runs from node to node and never passes through another node or through text; labels never cover an arrowhead, a cell or another label. Draw an axis only in the gaps between the parts it joins. Parallel arrows keep even gaps. Labels sit centred on their arrow; on a short arrow, above the line.
 
 ## Cards at a glance
 
@@ -56,7 +62,7 @@ Three families, all in one hand-drawn line style with ink outlines and an orange
 - **Agents**: the cropped robot `agents/agent` for any AI agent, plus seven robots with jobs for agent networks.
 - **Things and places**: 26 objects (laptop with error, ticket, update, website, phone, house, warehouse…).
 
-Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. This is the default icon set, `icon-styles/default.webp`; how to cut icons out of it is in `icon-styles/README.md`. Logos of real systems are not included: use each system's own logo. Three more icon sets in other looks are in the same folder.
+Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. This is the default icon set, `icon-styles/default.webp`; how to cut icons out of it is in `icon-styles/README.md`. Logos of real systems and companies are not included: use each one's real logo wherever it helps, from its brand kit, else its App Store icon (check that the seller is the company itself). Inside small shapes use the compact mark (app icon or monogram), never a tiny wordmark. Three more icon sets in other looks are in the same folder.
 
 ## Building one
 

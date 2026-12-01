@@ -51,9 +51,9 @@ A straight line with a filled arrowhead that says who tells whom. Blue between p
 - Stroke 4px (`stroke-arrow`), round caps and joins.
 - Arrowhead marker: `markerWidth="7.5" markerHeight="7.5" refX="4.67" refY="3.33"`, path `M0 0 L6.67 3.33 L0 6.67 Z` filled with the line colour. The marker's path goes inside `<defs>` first; the line `<path>` comes last.
 - The line stops 8px (`stroke-gap`, twice the stroke) short of where the tip ends; the tip stops 1px short of the target card's edge. The tail starts on the source card's edge.
-- One `<svg>` per straight segment. A bent arrow is plain segments (`aria-hidden`, no marker) and one last segment with the head. Corners meet exactly.
+- Arrow style is one setting per diagram: straight (across or down, never diagonal), rounded corners, or curved. Each arrow is one path with all its bends and the head at the end.
 - Every arrow starts and ends on a card. A person's card is as tall as all the arrows that leave it.
-- Arrows run straight across or straight down, never diagonal; parallel arrows keep even spacing.
+- Parallel arrows keep even spacing.
 - Never cross a card or a label. If two arrows would cross, move a card.
 
 ## LineLabel
@@ -104,6 +104,7 @@ A small signal placed on the diagram where something happens: an alert, a notice
 The key at the bottom of the board: every actor with what it does, both arrow kinds, and every notification icon used.
 
 - Lives in the Legend lane, full board width, under the System lane.
+- A grid: every sample centred in a cell of the same size, columns lined up, the same padding all round; a lone long item spans the row. Samples are drawn shapes, never empty boxes; pale swatches get a frame (the legend is grey).
 - Actor rows: legend cards, height 100px (`card-legend-height`), logo or robot 64px (`logo-legend`), badge 46px (`badge-legend`). Two lines: the name, then what it does ("ServiceNow AI agent / finds and fixes problems"). All legend cards the same width, in a grid.
 - Arrow samples: a short blue arrow "between system and users", a short black arrow "between systems".
 - Notification row: 56px icons, each followed by its word: Alert, Notification, Information, Manual action, Success. Only the icons the diagram uses.

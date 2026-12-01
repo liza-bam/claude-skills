@@ -19,4 +19,4 @@ Examples approved before 2026-11-30 show decisions on arrows only. For a decisio
 
 New corrections go here, one line each: date · kind · the rule, in the person's words where possible · *why, in italics*. When a rule holds for every diagram, move it into `style.md`, `components.md`, `kinds.md` or `building.md` and delete it here.
 
-The 53 corrections made from 2026-11-28 to 2026-12-01 are already folded into those files.
+The 53 corrections made from 2026-11-28 to 2026-12-01, and the rules from drawing the 42 kinds on 2026-11-30, are already folded into those files.

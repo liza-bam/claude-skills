@@ -86,6 +86,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Actors across the top as cards (people with pictures, systems with logos), each with a thin ink line straight down.
 - Messages are horizontal arrows between those lines, top to bottom in time order, each with its label. Blue when a person is at either end, black between systems.
 - Notification icons beside the message they belong to.
+- A busy bar on the lifeline while an actor works; replies dashed; labels above the line; options in an "alt" frame.
 
 ## Before and after
 
@@ -94,6 +95,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Two complete diagrams of the same kind, side by side or one above the other, at the same scale and with the same lanes, so the same actor sits in the same place.
 - Each keeps its own caption ("A bad update · 2019", "A bad update · 2026").
 - One shared legend if the actors are the same; otherwise one each.
+- Or one board: the same layout, step under step; gone steps stay faint and crossed out with what replaced them; the difference counted at the row's end.
 
 ## Rollout or timeline
 
@@ -102,6 +104,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Phases as step headings across the top, left to right, each with its dates or its trigger.
 - Under each phase, the people, systems and agents that start, change or stop, as cards.
 - Arrows only where one phase hands something to the next.
+- A timeline keeps spacing true to time: eras as bands, events above and below on two levels, ten at most.
 
 ## Ecosystem map
 
@@ -115,6 +118,42 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - A company with its own units around it is an architecture map, not an ecosystem map.
 - Before drawing, find out how the method is done (service-design sources) and take the phases from the person's real process.
 - Later: an "i" mark on an actor links to their profile.
+
+## More kinds
+
+Rules for the other kinds drawn so far (the gallery of 42 in the repository shows one of each). Charts, funnels, Sankey diagrams, heatmaps and tile maps: read the dataviz rules first.
+
+- **Service blueprint (classic):** lanes evidence, customer, frontstage, backstage, support; the three lines named between lanes; one column per step.
+- **Journey map:** the lens on top (who, scenario, expectations); rows doing, thinking (quotes), feeling (one line through the phases), pain points, ideas.
+- **State machine:** rounded states, black start dot, ringed end dot; arrows say the event that moves it on.
+- **User flow:** screens as simple wireframes, the tapped button in blue, the action on the arrow.
+- **Information architecture:** utility, global and local navigation, search and filters, content types with tags and the links between them.
+- **Org chart:** solid = reports to, dashed = works with; teams as stacked cards in bands by place.
+- **Decision tree:** squares for choices, circles for chance (each branch with its %), triangles for results; each node's worth under the line coming in; best path thick; numbers computed in code.
+- **ER diagram:** fields listed, PK and FK marked, crow's foot ends entering at the FK row.
+- **Treemap:** squarified, nested in group bands with totals; each tile name, $ and %.
+- **Network graph:** nodes on a circle in groups, sized by links; ties bundled toward their group; colour = kind of tie; white casing on every line.
+- **Data flow (Gane and Sarson):** outside entities square, processes rounded and numbered, stores open-ended with a code; data never goes straight between a store and an outside entity.
+- **Gantt:** dates and critical path computed in code; critical path coloured; today line; milestones as diamonds; only the critical chain drawn as arrows; a "waits for" column for the other dependencies.
+- **Roadmap (Now, Next, Later):** columns by confidence, rows by theme in its colour; items are problems with evidence; border style shows confidence.
+- **2×2:** the question first, then the axes; each quarter an action named in its corner with who acts; items as chips with pictures.
+- **Comparison table:** products as columns, questions as rows in groups; mark only differences (best framed green with a check and a word, the one to watch yellow); badges at the bottom of the cell so values line up.
+- **Venn:** two or three sets; fill the middle first; show every region, an empty one labelled; see-through fills.
+- **Positioning map:** axes customers choose by, both ends named; brands as logo tiles coloured by type; one gap in a dashed box; no tile on an axis.
+- **Mind map:** one picture in the centre, one colour per branch, curved branches that thin out, short words on the leaves.
+- **Affinity map:** themes in people's words, notes coloured by kind (said, did, noticed), dots counting people; a picture on every theme.
+- **Empathy map:** the person in the middle; Says, Thinks, Does, Feels; pains and gains below; faces showing feelings, logos for tools.
+- **Fishbone:** the problem with its size in the head; six coloured bones with a picture each; every cause with its reason under it.
+- **Opportunity solution tree:** outcome as a number on top, opportunities in the customer's words, the chosen one heavier, solutions and tests below; branches not being worked on dashed and grey.
+- **Charts (bar, line, dots):** ranked bars with the value at the tip; lines labelled at their ends; one emphasised point instead of more colours.
+- **Funnel:** bars from one left edge with a faded tail for each loss and the reason after it.
+- **Sankey:** bands coloured by who receives, ordered to avoid crossings.
+- **Heatmap:** one hue, no numbers in cells, notes above the grid.
+- **Tile map:** every state one tile, real data, white text on the dark steps.
+- **Infographic:** the finding as the headline; count with pictures (one drop = one gallon); big numbers with a picture each; one practical tip.
+- **Storyboard:** who and the scenario on top; the same person in every frame; a stage band per frame; a speech bubble with a small face of who speaks; one or two lines of caption.
+- **Exploded view:** the parts in assembly order on one axis, spaced so none hides another, each at its real size; leader lines from each part to its label; what each part does.
+- **Annotated screenshot:** numbers outside the screen, level with the fault; the fault outlined in the note's colour; notes beside the screen in the same order; include what works.
 
 ## Choosing
 
