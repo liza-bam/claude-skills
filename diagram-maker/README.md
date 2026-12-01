@@ -18,7 +18,7 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 ## Styles and icon sets
 
 - **Four diagram styles:** the default, Blueprint (a technical drawing), Neo-brutalism (thick outlines, hard shadows) and Sketch (drawn by hand). See `styles/README.md`.
-- **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
+- **Four icon sets:** the default set (73 icons: people, AI agents, things and places, notification icons) plus lilac-ink, red-blue and textured-print (92 icons each with the same names). See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
 
 Before it draws, Claude shows a panel in the chat with the questions your diagram needs, the four styles and the four icon sets, and a card that shows your choice; press "Draw it". Where the chat can't show a panel, it shows two pictures and you answer with numbers ("2 and 3"). You can also name them in your first message: "draw it in the blueprint style with the red-blue icons".
 
@@ -42,10 +42,9 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `lessons.md` | Reference examples and the log of corrections |
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |
 | `template.html` | A starting board |
-| `pictures/` | People, AI agents, things and places, notification icons |
 | `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
 | `previews/` | The choice panel (`chooser.html`), its preview image, and the two pictures used where a panel can't be shown |
-| `icon-styles/` | Three more icon sets (lilac-ink, red-blue, textured-print), each one sheet image with an index |
+| `icon-styles/` | The four icon sets (default, lilac-ink, red-blue, textured-print), each one sheet image with an index |
 | `examples/` | Diagrams drawn with the skill |
 
 ## How to use it
@@ -79,9 +78,9 @@ Say what's wrong, the way you'd tell a colleague: "the confirmation comes before
 
 When you like a diagram, say so. Claude adds it to the reference examples in `lessons.md`, and later diagrams of that kind follow it.
 
-### 5. Add your own pictures
+### 5. Add your own icons
 
-Put new pictures (SVG or PNG, cropped tight, plainly named) into the right folder in `pictures/` and add a line for each to `pictures/README.md`.
+Put the new icon (SVG or PNG, cropped tight, plainly named) into its set's folder in `icon-library/`, then rebuild that set's sheet and index in `icon-styles/`.
 
 ### Update to a newer version
 

@@ -1,8 +1,8 @@
-# Pictures
+# Default icon set
 
-Every picture in this skill, by folder. All drawn for Sandy Tayts's diagrams in one hand-drawn style: ink outlines #151515, an orange accent #f8774a, skin #f9d4c6, white fills. Use them as they are: never redraw, recolour or crop. Sizes: people 118px in a person card, things 72–96px, the agent robot 84px, notifications 96px on the board and 56px in the legend.
+The originals of the diagram-maker skill's default icon set, by folder. The skill carries them as one sheet, `diagram-maker/icon-styles/default.webp`. All drawn for Sandy Tayts's diagrams in one hand-drawn style: ink outlines #151515, an orange accent #f8774a, skin #f9d4c6, white fills. Use them as they are: never redraw, recolour or crop. Sizes: people 118px in a person card, things 72–96px, the agent robot 84px, notifications 96px on the board and 56px in the legend.
 
-## People (`pictures/people/`)
+## People (`people/`)
 
 Peter, Maya and Linda are characters who come back in several pictures: Peter as an office worker, Maya as a host with her own house website, Linda as an engineer or support person. The name in a file is only the picture's name. On the board, use the name or role from the request ("Host", "Guest", "Engineer").
 
@@ -39,7 +39,7 @@ Peter, Maya and Linda are characters who come back in several pictures: Peter as
 | team-lead.svg | a small team gathered at one laptop |
 | technician.svg | a woman with a headset at a laptop showing settings (a technician) |
 
-## Agents (`pictures/agents/`)
+## Agents (`agents/`)
 
 | File | What |
 | --- | --- |
@@ -52,7 +52,7 @@ Peter, Maya and Linda are characters who come back in several pictures: Peter as
 | agent-researcher.svg | agent researcher |
 | agent-writer.svg | agent writer |
 
-## Things and places (`pictures/things/`)
+## Things and places (`things/`)
 
 | File | What |
 | --- | --- |
@@ -83,7 +83,7 @@ Peter, Maya and Linda are characters who come back in several pictures: Peter as
 | warehouse.svg | warehouse |
 | website.svg | website |
 
-## Notifications (`pictures/notifications/`)
+## Notifications (`notifications/`)
 
 | File | What |
 | --- | --- |

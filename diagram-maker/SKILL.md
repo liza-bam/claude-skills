@@ -19,12 +19,12 @@ Skip asking only for what the person has already said or chosen in this chat, or
 
 | | Style | Icons |
 |---|---|---|
-| 1 | default: `board.css` with `style.md` | `pictures/` |
+| 1 | default: `board.css` with `style.md` | `icon-styles/default.webp` |
 | 2 | `styles/blueprint/` | `icon-styles/lilac-ink.webp` |
 | 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
 | 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
 
-How to use a style: `styles/README.md`. How to cut icons from a set's sheet: `icon-styles/README.md`.
+How to use a style: `styles/README.md`. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
 
 ## 2. Get the facts
 
@@ -57,7 +57,7 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing). If the ki
 - After every correction, add a line to the Log in `lessons.md`: date, kind, the rule in the person's words, and in italics why. If the folder can't be written to (as in the Claude app), give the person the line to add.
 - When a rule holds for every diagram, move it into `style.md`, `components.md`, `kinds.md` or `building.md` and take it out of the log, so each rule lives in one place.
 - After an approval ("this is good"), add the diagram to Reference examples in `lessons.md`, its layout to `kinds.md` if the kind is new, and any new part to `components.md`.
-- New pictures go into `pictures/`, cropped tight and plainly named, with a line in `pictures/README.md`. Keep the skill under 200 files and 30 MB: a set of many pictures is one sheet with an index (as in `icon-styles/`).
+- New icons: add the original to `icon-library/<set>/` in the repository, then rebuild that set's sheet and index in `icon-styles/`. Keep the skill under 200 files and 30 MB.
 
 ## On a page
 

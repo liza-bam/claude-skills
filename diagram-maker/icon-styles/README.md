@@ -1,14 +1,15 @@
 # Icon styles
 
-Three extra icon sets, each in its own look. Every set has the same 92 icons with the same names, so a diagram can switch sets by changing only the set's name.
+Four icon sets, each in its own look. `default` is the skill's own set; the other three have the same 92 icons with the same names, so a diagram can switch between them by changing only the set's name.
 
 | Set | Looks like |
 |---|---|
+| `default` | Hand-drawn ink line with an orange accent: people, AI agents, things and places, notification icons |
 | `lilac-ink` | Black ink line with soft lilac fills |
 | `red-blue` | Bold outline with flat red and blue |
 | `textured-print` | Warm printed look with grain, teal and terracotta |
 
-The default pictures, in `pictures/`, stay the main set. Use an icon set when the person asks for it or picks it in the panel.
+Use `default` unless the person asks for another set or picks one in the panel. The robot (`agents/agent`) and the notification icons come from `default` whatever the set.
 
 ## How the sets are stored
 
@@ -26,9 +27,19 @@ for name in ["technology/server", "people/barista"]:
     sheet.crop((col * c, row * c, (col + 1) * c, (row + 1) * c)).save(name.replace("/", "-") + ".png")
 ```
 
-**Size:** show them up to 128 px on the board, so the export at double size stays sharp. The full-size PNG originals are in `icon-library/` at the top of the repository.
+**Size:** show them up to 128 px on the board, so the export at double size stays sharp. The originals are in `icon-library/` at the top of the repository: SVGs for `default`, full-size PNGs for the others.
 
-## Icons in every set
+## Icons in the default set
+
+**people** (30): assistant, client, courier, everyone else, guest booking, guest browsing, linda approving, linda reviewing, manager approving, maya editing, maya emailing, maya happy, meeting room, peter asking, peter client file, peter crash, peter fixed, peter hotel, peter locked out, peter meeting room, peter rating, peter reading, peter unboxing, peter workaround, peter working, peter worried, reviewer, security analyst, team lead, technician
+
+**agents** (8): agent collector, agent critic, agent designer, agent integrator, agent orchestrator, agent researcher, agent writer, agent
+
+**things** (26): budget, calendar mail, chat channel, code, delivery truck, hotel wifi, house, install, intake form, knowledge base, laptop error, laptop new, listings, locked file, lost laptop, map pins, monitor, phone, record, scam email, stars, ticket, town, update, warehouse, website
+
+**notifications** (9): alert, error, heads up, information, manual action, notification bell, question, success checkbox, success
+
+## Icons in the other three sets
 
 **commerce** (12): card terminal, coffee cup, contract, credit card, megaphone, parcel, pickup shelf, price tag, receipt, shopping bag, shopping cart, tablet pos
 

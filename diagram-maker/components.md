@@ -40,7 +40,7 @@ Canvas style: the PersonCard style with `padding:0 14px 0 10px; display:flex; al
 An AI agent: the robot with a small logo of the system it belongs to, then what it does.
 
 - Same card as SystemCard (height 130px), but the logo is replaced by a 114 × 84 box: robot 84 × 84 (`robot-agent`), owner's logo 60 × 60 (`badge-agent`) at `right:0; bottom:-10px`.
-- Always use the cropped robot `pictures/agents/agent.svg`; never the uncropped one, it leaves wide margins. Every logo and robot in one kind of card is the same size.
+- Always use the cropped robot `agents/agent` from the default icon set; never the uncropped one, it leaves wide margins. Every logo and robot in one kind of card is the same size.
 - Keep the agent and its system apart: the ServiceNow agent "Finds the cause" and ServiceNow itself "Closes ticket" are two cards.
 - The other robots in Agents (collector, critic, designer…) are for diagrams of agent networks, where each agent has a job.
 
@@ -74,7 +74,7 @@ A decision in the story. Two forms, depending on whether the story splits.
 - A diamond (`dg-decision` in `board.css`) with the question inside, ending with "?", in the card style. About twice as wide as the question and tall enough for its lines plus room above and below; break a long question with `<br>`. Its corners sit at the middle of each edge of its box, so arrows are measured from the box like any card.
 - Markup: `<div class="dg-decision" style="position:absolute;left:…;top:…;width:…;height:…"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="50,0 100,50 50,100 0,50"/></svg><span>Host confirms?</span></div>`
 - One arrow per answer, leaving a corner of the diamond, each labelled with the answer ("Yes", "No", "No, wait").
-- Every branch ends in a card. A dead end ends in a "stops here" card with the red cross (`pictures/notifications/error.svg`) on its top-right corner.
+- Every branch ends in a card. A dead end ends in a "stops here" card with the red cross (`notifications/error`) on its top-right corner.
 - The arrow into the diamond comes from what raises the question. In a swimlane the diamond sits in the lane of whoever decides; arrows from a person or to a person are blue.
 - Show the branch nobody takes when it matters to the story.
 
@@ -98,7 +98,7 @@ A small signal placed on the diagram where something happens: an alert, a notice
 - Alert (red triangle): something broke, someone must act. Heads up (yellow triangle): worth knowing, nothing to do yet. Notification (bell): someone is told. Information (blue "i"): a plain update. Manual action (hand): a person must do something by hand. Success (green check circle; checkbox for a finished task): done.
 - Place the icon next to the card or the arrow it is about, aligned to it, never covering a line or text. Same distance every time.
 - Every icon used on the diagram appears in the legend row with its word. The words are: Alert, Notification, Information, Manual action, Success.
-- Also in `pictures/notifications/`: question (blue "?", a check happens here) and error (red cross, something fails or is stuck), placed at 56px on a card's top-right corner in system maps.
+- Also in the default set's notifications: question (blue "?", a check happens here) and error (red cross, something fails or is stuck), placed at 56px on a card's top-right corner in system maps.
 
 ## Legend
 The key at the bottom of the board: every actor with what it does, both arrow kinds, and every notification icon used.

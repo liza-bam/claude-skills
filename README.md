@@ -19,4 +19,4 @@ How to use each skill, step by step, is in its own README, for example [Diagram 
 
 ## Icon library
 
-`icon-library/` holds the full-size PNG originals of the extra icon sets (lilac-ink, red-blue, textured-print), 92 icons each. They stay out of the skill ZIPs, which carry smaller copies.
+`icon-library/` holds the originals of the four icon sets: the default set as SVGs with a description of each picture, and lilac-ink, red-blue and textured-print as full-size PNGs, 92 icons each. They stay out of the skill ZIPs, which carry each set as one sheet.

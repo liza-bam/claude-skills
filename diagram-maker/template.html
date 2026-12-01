@@ -8,7 +8,8 @@
 </head>
 <body>
 <!-- One board. Every element is absolutely positioned in px inside it.
-     Layer order: frames, plain text, arrows, cards, labels, marks. -->
+     Layer order: frames, plain text, arrows, cards, labels, marks.
+     The icons are cut out of the chosen set's sheet (icon-styles/README.md). -->
 <div class="dg-board" id="board" style="width:1200px;height:760px">
 
   <!-- Lanes (frames) -->
@@ -30,17 +31,17 @@
 
   <!-- Cards -->
   <div class="dg-card dg-person" style="position:absolute;left:461px;top:120px;width:278px">
-    <img src="pictures/people/guest-booking.svg" alt="">Guest
+    <img src="people-guest-booking.png" alt="">Guest
   </div>
   <div class="dg-card dg-system" style="position:absolute;left:400px;top:525px;width:400px">
-    <img src="pictures/things/website.svg" alt="">Takes the booking
+    <img src="things-website.png" alt="">Takes the booking
   </div>
 
   <!-- Label on the arrow, centred, with the colour behind it as background -->
   <div class="dg-label" style="position:absolute;left:420px;top:386px;width:360px">I'd like to book this house</div>
 
   <!-- Mark -->
-  <img class="dg-icon" src="pictures/notifications/success.svg" alt="Success" style="position:absolute;left:824px;top:542px">
+  <img class="dg-icon" src="notifications-success.png" alt="Success" style="position:absolute;left:824px;top:542px">
 </div>
 <!-- Caption under the board, never on top -->
 <p class="dg-caption" style="margin:24px 40px">How a guest books a house on the host's website</p>

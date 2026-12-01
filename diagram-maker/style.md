@@ -53,10 +53,10 @@ Each component's guidelines give the exact inline style to copy onto a canvas.
 Three families, all in one hand-drawn line style with ink outlines and an orange accent:
 
 - **People**: 30 illustrations of people at a moment (Peter with a crash, Peter fixed, the engineer approving, everyone else, guests, a courier, a technician…).
-- **Agents**: the cropped robot `agent.svg` for any AI agent, plus seven robots with jobs for agent networks.
+- **Agents**: the cropped robot `agents/agent` for any AI agent, plus seven robots with jobs for agent networks.
 - **Things and places**: 26 objects (laptop with error, ticket, update, website, phone, house, warehouse…).
 
-Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. Every file is listed in `pictures/README.md`. Logos of real systems are not included: use each system's own logo. Three more icon sets in other looks are in `icon-styles/`.
+Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. This is the default icon set, `icon-styles/default.webp`; how to cut icons out of it is in `icon-styles/README.md`. Logos of real systems are not included: use each system's own logo. Three more icon sets in other looks are in the same folder.
 
 ## Building one
 
