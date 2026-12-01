@@ -39,6 +39,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `kinds.md` | Which layout answers which question |
 | `components.md` | Every part with its exact sizes and styles |
 | `building.md` | How to build, export and check a board |
+| `export.py` | Writes a board as PPTX, SVG, PNG and PDF |
 | `lessons.md` | Reference examples and the log of corrections |
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |
 | `template.html` | A starting board |
@@ -67,7 +68,7 @@ You can also point Claude at a source instead: a spec, a report, a repository. C
 1. Claude asks first, in a panel: what the diagram should show, and which style and icons.
 2. It reads the skill's rules, picks the kind of diagram that answers your question and tells you in a line or two what it will show and the caption.
 3. It builds the board as an HTML file (or on a Claude Design canvas, if your session has one).
-4. It checks the board in code and against the skill's checklist, then hands it over as an editable PPTX, an SVG, a transparent PNG and a PDF. The script for all four files is being rewritten; for now you get the PNG and the PDF.
+4. It checks the board in code and against the skill's checklist, then hands it over as an editable PPTX (opens in Google Slides too), an SVG, a transparent PNG and a PDF, all written by `export.py`.
 
 ### 4. Correct it
 

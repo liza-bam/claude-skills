@@ -37,29 +37,19 @@ Before showing a board, run these checks in code on the whole board (size the br
 
 ## Export
 
-Every board ships as four files:
+Every board ships as four files, written by `export.py` in one run:
 
-- an editable PPTX, one 16:9 slide 13.33 in wide, that also opens in Google Slides: each card a group of frame, picture and text, text live, one line per arrow, the diamond a real shape;
-- an SVG: arrowheads drawn as triangles, not markers (Illustrator drops the line), fonts named by their PostScript name (InterTight-SemiBold);
-- a transparent PNG at 2x;
-- a PDF, with text kept as text.
-
-No dark variant: the PNG stays transparent. The script that writes all four files is being rewritten; until it is in this folder, hand over the PNG and the PDF (below) and say which files are missing.
-
-The PDF and the PNG: open the board in a headless browser at 2x, print it to one page, then screenshot the board element without its background. With Playwright (`pip install playwright`, then `playwright install chromium`; or pass `executable_path` to an installed Chrome):
-
-```python
-from playwright.sync_api import sync_playwright
-with sync_playwright() as p:
-    b = p.chromium.launch()
-    pg = b.new_page(device_scale_factor=2)
-    pg.goto("file:///path/to/board.html"); pg.wait_for_timeout(500)  # fonts
-    w, h = pg.evaluate("[board.offsetWidth, board.offsetHeight]")
-    pg.add_style_tag(content=f"@page{{size:{w}px {h}px;margin:0}} html,body{{margin:0;height:{h}px;overflow:hidden}}")
-    pg.pdf(path="board.pdf", print_background=True, prefer_css_page_size=True)  # one page, text stays text
-    pg.add_style_tag(content="html,body,#board{background:transparent!important}")
-    pg.locator("#board").screenshot(path="board.png", omit_background=True)  # transparent PNG
 ```
+pip install playwright python-pptx pillow    # once; then `playwright install chromium`, or set CHROME to an installed Chrome
+python3 export.py board.html out             # out/board.pptx, .svg, .png, .pdf
+```
+
+- **PPTX:** one 16:9 slide, 13.33 × 7.5 in, the board fitted and centred, so it pastes into any deck and opens in Google Slides. Each card is a group (frame, picture, text), text stays live, each arrow is one line with its head, the diamond is a real shape.
+- **SVG:** every part is a vector; arrowheads are drawn triangles, not markers (Illustrator drops the line); fonts are named by their PostScript name (InterTight-SemiBold); pictures are embedded.
+- **PNG:** transparent, at 2x. No dark variant.
+- **PDF:** one page, text kept as text.
+
+The PPTX and SVG show the right type only where the board's fonts are installed (Inter and Inter Tight; Kalam and Patrick Hand for Sketch); Google Slides has them all. The Sketch style's wobble is a browser filter, so in the PPTX and SVG its outlines are straight. The script reads the board as the browser draws it, so build the board first and check it (above).
 
 For a web page, save the PNG as WebP about 2400px wide. On a Claude Design canvas, use the canvas's own export, never a screenshot of the screen.
 
