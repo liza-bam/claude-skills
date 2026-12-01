@@ -9,9 +9,9 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 
 ## 1. Ask first, always
 
-Your first reply to a diagram request is the question, never the diagram. Do not draw, plan or research before the person has answered.
+Your first reply to a diagram request is the question, never the diagram. Do not draw, plan or research before the person has answered, and read no other file of this skill before the panel is shown: it should appear within seconds.
 
-- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`. Change only its `CFG` block: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel also asks for the style, the icons, the font (sans or serif) and two colours (primary and secondary), and sends all the answers back as a message.
+- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`, a few lines that load the panel from jsDelivr; copy them as they are and change only the `CFG` line: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel also asks for the style, the icons, the font (sans or serif) and two colours (primary and secondary), and sends all the answers back as a message.
 - **Pictures** (no widget): show `previews/styles.png` and `previews/icons.png` (in the Claude app, copy them to the outputs folder and present them) and ask the questions as a short numbered list.
 - **Words** (a terminal): list the four styles and four icon sets in one line each, then ask for sans or serif and for a primary and a secondary colour.
 
