@@ -121,7 +121,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 
 ## More kinds
 
-Rules for the other kinds drawn so far (the gallery of 42 in the repository shows one of each). Charts, funnels, Sankey diagrams, heatmaps and tile maps: read the dataviz rules first.
+Rules for the other kinds drawn so far. Each has an approved board in `examples/kinds/`, named by number and kind: open it and match it. Charts, funnels, Sankey diagrams, heatmaps and tile maps: read the dataviz rules first.
 
 - **Service blueprint (classic):** lanes evidence, customer, frontstage, backstage, support; the three lines named between lanes; one column per step.
 - **Journey map:** the lens on top (who, scenario, expectations); rows doing, thinking (quotes), feeling (one line through the phases), pain points, ideas.
