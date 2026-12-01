@@ -5,7 +5,7 @@ How to build a diagram from this folder so it comes out like the examples in `ex
 ## Set up
 
 1. Write the story out before drawing: who, what, in which order, which choices.
-2. Copy `template.html` next to `board.css`. The board is one `div.dg-board` with `position:relative`, a fixed width (the reference board is 2380 × 2100) and a white background.
+2. Copy `template.html` next to `board.css` and `board.js`. The board is one `div.dg-board` with `position:relative`, a fixed width (the reference board is 2380 × 2100) and a white background.
 3. Cut the icons the diagram needs out of the chosen set's sheet into the same folder (`icon-styles/README.md`). Use them as they are.
 
 ## Place
@@ -13,8 +13,8 @@ How to build a diagram from this folder so it comes out like the examples in `ex
 - Every element is absolutely positioned (`left`, `top`, `width`, `height` in px) inside the board, or inside a frame (lane, step band, legend). Inside a frame, positions are local: absolute position = frame position + local position.
 - Frames first, at the board margin (40px) and the full width.
 - Cards next, with the classes in `board.css` (or the inline styles in `components.md`). Cards in a row share height and top edge; story columns share a left edge or a centre.
-- Arrows after the cards, measured from the cards' real edges: one `<svg>` per arrow, `overflow:visible`, one `<path>` with all its bends, marker in `<defs>` first and the path last. The line stops 8px short of the tip, and the tip stops 1px short of the target card. Give each arrow `role="img"` and an `aria-label` saying from whom to whom and what.
-- Labels on the arrows, centred, with the background of whatever is under them.
+- Arrows are declared, not drawn: `<i class="dg-link" data-from="guest" data-to="site" data-label="…"></i>`, placed after the frames and before the cards. `board.js` draws each one from the cards' real edges once the fonts have loaded: one path with all its bends, the tip 1px short of the card, the line 8px short of the tip, blue when a person is at either end, the label centred on the longest segment (above the line on a short one). Options are listed at the top of `board.js`: the route (straight, across then down, down then across), a fixed line position for parallel arrows, the label's width and place, a dashed line.
+- Labels take the background of whatever is under them: add `data-label-class="dg-label--in-lane"` inside a grey lane.
 - Notification icons beside what they mark. Then the legend. Then the caption under the board.
 - Layer order in the file: frames, plain text, arrows, cards, labels, marks.
 - When a group must move together (a step's row, the legend), make it a container with its content inside and coordinates relative to it. Arrows that join two groups stay outside.
@@ -33,7 +33,7 @@ The person may move things on the board or on a canvas. Build so that their edit
 
 ## Checks in code
 
-Before showing a board, run these checks in code on the whole board (size the browser to the full board, not a corner): overlaps; cards closer than 24px; elements outside their lane or past the board edge; a label wider than its box or over an arrowhead; text on a line; a line through a node; margins inside boxes; text contrast 4.5:1; shape contrast 3:1. A screen shown for review may keep its own faults (mark it as a specimen). Then look at the PNG.
+Before showing a board, run `python3 check.py board.html`. It checks the whole board, not a corner, and lists every problem: overlaps; cards closer than 24px; elements outside their lane or past the board edge; a label wider than its box or over an arrowhead; text on a line; a line through a node; margins inside boxes; text contrast 4.5:1; shape contrast 3:1. A screen shown for review may keep its own faults (mark it as a specimen). Fix each one, run it again until it prints none, then look at the PNG.
 
 ## Export
 

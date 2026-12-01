@@ -39,6 +39,8 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `kinds.md` | Which layout answers which question |
 | `components.md` | Every part with its exact sizes and styles |
 | `building.md` | How to build, export and check a board |
+| `board.js` | Draws a board's arrows from their two ends and checks the board |
+| `check.py` | Lists a board's problems before it is shown |
 | `export.py` | Writes a board as PPTX, SVG, PNG and PDF |
 | `lessons.md` | Reference examples and the log of corrections |
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |

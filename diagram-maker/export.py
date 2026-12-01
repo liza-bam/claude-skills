@@ -307,6 +307,10 @@ def main(src, out):
         br = p.chromium.launch(executable_path=os.environ.get("CHROME") or None)
         pg = br.new_page(device_scale_factor=2, viewport={"width": 1200, "height": 800})
         pg.goto(url); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
+        try:  # board.js has drawn the arrows
+            pg.wait_for_function("!document.querySelector('#board .dg-link')", timeout=10000)
+        except Exception:
+            sys.exit('The arrows were not drawn: put <script src="board.js"></script> before </body>, next to board.css.')
         w, h = pg.evaluate("[board.offsetWidth, board.offsetHeight]")
         pg.set_viewport_size({"width": w + 200, "height": h + 200}); pg.wait_for_timeout(300)
         board = pg.evaluate(COLLECT)

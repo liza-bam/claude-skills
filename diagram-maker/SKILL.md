@@ -46,9 +46,9 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 
 1. Read `style.md`, `building.md`, `lessons.md` and the parts you will use in `components.md` and `kinds.md`.
 2. Say in one or two lines what the diagram will show and its caption.
-3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet), every element absolutely positioned, positions computed by a script (`building.md`). If the session can make a Claude Design canvas, build there the same way.
+3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet) and `board.js`: cards absolutely positioned, arrows declared by their two ends (`building.md`). If the session can make a Claude Design canvas, build there the same way.
 4. Use the pictures as they are: never redraw, recolour or crop them. A real system gets its real logo. If the chosen set has no picture for something, take the closest and say which you used; if nothing is close, ask.
-5. Run the checks in code and the checklist in `building.md`, look at the PNG, then hand over the export kit (`building.md`, Export).
+5. Run `check.py` until it finds nothing, go through the checklist in `building.md`, look at the PNG, then hand over the four files from `export.py`.
 
 ## 5. Correct
 
