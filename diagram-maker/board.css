@@ -71,8 +71,8 @@
 .dg-step span{font-size:34px;line-height:48px}
 .dg-legend-text,.dg-caption{font-family:var(--font-body);font-weight:400;font-size:32px;line-height:40px;color:var(--label)}
 .dg-arrow{overflow:visible;fill:none;stroke-width:var(--stroke-arrow);stroke-linecap:round;stroke-linejoin:round}
-.dg-arrow--people{stroke:var(--people-blue)}
-.dg-arrow--system{stroke:var(--ink)}
+.dg-arrow--people{stroke:var(--arrow-people,var(--people-blue))}
+.dg-arrow--system{stroke:var(--arrow-system,var(--ink))}
 .dg-icon{width:var(--icon-notification);height:var(--icon-notification)}
 .dg-icon--legend{width:var(--icon-legend);height:var(--icon-legend)}
 .dg-decision{position:relative;box-sizing:border-box}

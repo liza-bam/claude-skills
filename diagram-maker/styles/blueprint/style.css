@@ -1,27 +1,34 @@
-/* Blueprint: a technical drawing. Grid paper, thin precise lines, dotted links between systems. */
+/* Blueprint: an engineer's drawing on blue paper. White lines and words on a blue grid,
+   light cards with rounded corners, arrows with rounded bends. */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
 :root{
-  --board:#f5f8fd;
-  --ink:#0b2545;
-  --card:#ffffff;
-  --label:#33527d;
-  --people-blue:#1e5fd8;
-  --people-blue-deep:#1e5fd8;
-  --lane-people:#eaf1fc;
-  --lane-system:#edf1f6;
-  --lane-system-border:#6f8db8;
-  --radius-card:3px;
-  --stroke-card:2px;
+  --board:#1b4c88;
+  --ink:#0d2a4f;
+  --card:#eef5ff;
+  --label:#ffffff;
+  --people-blue:#9fdcff;
+  --people-blue-deep:#ffffff;
+  --lane-people:#20599b;
+  --lane-system:#1e5394;
+  --lane-system-border:#a9c9ef;
+  --arrow-people:#9fdcff;
+  --arrow-system:#ffffff;
+  --arrow-radius:24px;
+  --radius-card:18px;
+  --stroke-card:2.5px;
   --font-heading:"IBM Plex Mono",monospace;
   --font-body:"IBM Plex Sans",sans-serif;
 }
-.dg-board{background-color:var(--board);background-image:linear-gradient(#dde6f3 1px,transparent 1px),linear-gradient(90deg,#dde6f3 1px,transparent 1px);background-size:40px 40px}
-.dg-card{font-family:"IBM Plex Sans",sans-serif;font-weight:600}
-.dg-lane--people,.dg-lane--system{border-style:dashed;border-width:2px}
-.dg-lane-title{font-weight:700;letter-spacing:.08em}
+.dg-board{background-color:var(--board);background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:200px 200px,200px 200px,40px 40px,40px 40px}
+.dg-card{border-color:#ffffff;font-family:"IBM Plex Sans",sans-serif;font-weight:600}
+.dg-lane--people{border:2px dashed var(--lane-system-border)}
+.dg-lane--system{border:2px dashed var(--lane-system-border)}
+.dg-lane--legend{background:var(--lane-system);border:2px solid var(--lane-system)}
+.dg-lane-title,.dg-lane--people .dg-lane-title,.dg-legend-title{color:#ffffff;font-weight:700;letter-spacing:.08em}
+.dg-board .dg-step,.dg-board .dg-legend-text,.dg-board .dg-caption{color:#ffffff}
 .dg-step b{font-weight:700;letter-spacing:.04em}
-.dg-arrow{stroke-width:3px}
-.dg-arrow--people marker path{fill:var(--people-blue)}
-.dg-arrow--system{stroke-dasharray:0.1 11}
-.dg-arrow--system marker path{fill:var(--ink)}
-.dg-decision polygon{stroke-width:2px}
+.dg-label{color:var(--label);background:var(--board)}
+.dg-label--in-lane{background:var(--lane-system)}
+.dg-arrow{stroke-width:3.5px}
+.dg-decision polygon{fill:var(--card);stroke:#ffffff;stroke-width:2.5px}
+.dg-icon{box-sizing:border-box;padding:10px;border-radius:50%;background:var(--card)}

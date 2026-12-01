@@ -49,7 +49,7 @@ python3 export.py board.html out             # out/board.pptx, .svg, .png, .pdf
 - **PNG:** transparent, at 2x. No dark variant.
 - **PDF:** one page, text kept as text.
 
-The PPTX and SVG show the right type only where the board's fonts are installed (Inter and Inter Tight; Kalam and Patrick Hand for Sketch); Google Slides has them all. The Sketch style's wobble is a browser filter, so in the PPTX and SVG its outlines are straight. The script reads the board as the browser draws it, so build the board first and check it (above).
+The PPTX and SVG show the right type only where the board's fonts are installed (Inter and Inter Tight, IBM Plex for Blueprint, Space Grotesk for Neo-brutalism, Source Serif 4 for serif type); Google Slides has them all. Blueprint's grid shows in the PNG and PDF; the PPTX and SVG keep its blue paper without the grid. The script reads the board as the browser draws it, so build the board first and check it (above).
 
 For a web page, save the PNG as WebP about 2400px wide. On a Claude Design canvas, use the canvas's own export, never a screenshot of the screen.
 

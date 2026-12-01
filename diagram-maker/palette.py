@@ -10,7 +10,6 @@ and its border. The eight category colours (style.md, Colour coding) start with 
 secondary and go on with the fixed order, skipping hues too close to them. Every colour is
 darkened where needed to pass WCAG AA: text 4.5:1, lines 3:1.
 --font sans keeps the style's own type; --font serif sets Source Serif 4 for every word on the board.
-Sketch keeps its handwriting: leave --font out there.
 """
 import argparse, colorsys, sys
 

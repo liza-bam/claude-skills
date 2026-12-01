@@ -45,17 +45,28 @@
     return {a, z, p, line};
   }
 
+  function path(q) {  // straight segments; with --arrow-radius, the bends are rounded
+    const r0 = parseFloat(getComputedStyle(B()).getPropertyValue('--arrow-radius')) || 0, f = (p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1);
+    let d = 'M' + f(q[0]);
+    for (let i = 1; i < q.length - 1; i++) {
+      const [a, b, c] = [q[i - 1], q[i], q[i + 1]], l1 = Math.hypot(b[0] - a[0], b[1] - a[1]), l2 = Math.hypot(c[0] - b[0], c[1] - b[1]), r = Math.min(r0, l1 / 2, l2 / 2);
+      if (!r) { d += ' L' + f(b); continue; }
+      d += ' L' + f([b[0] - (b[0] - a[0]) * r / l1, b[1] - (b[1] - a[1]) * r / l1]) + ' Q' + f(b) + ' ' + f([b[0] + (c[0] - b[0]) * r / l2, b[1] + (c[1] - b[1]) * r / l2]);
+    }
+    return d + ' L' + f(q[q.length - 1]);
+  }
+
   function draw(link) {
     const {a, z, p, line} = route(link);
     const kind = link.dataset.kind || (a.classList.contains('dg-person') || z.classList.contains('dg-person') ? 'people' : 'system');
-    const colour = kind === 'people' ? 'var(--people-blue)' : 'var(--ink)', id = 'dg-head-' + (++n);
+    const colour = kind === 'people' ? 'var(--arrow-people, var(--people-blue))' : 'var(--arrow-system, var(--ink))', id = 'dg-head-' + (++n);
     const svg = document.createElementNS(SVG, 'svg');
     svg.setAttribute('class', 'dg-arrow dg-arrow--' + kind);
     svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', (a.textContent.trim() + ' to ' + z.textContent.trim() + ': ' + (link.dataset.label || '')).replace(/\s+/g, ' '));
     svg.setAttribute('style', 'position:absolute;left:0;top:0;width:1px;height:1px');
     svg.innerHTML = `<defs><marker id="${id}" markerWidth="7.5" markerHeight="7.5" refX="4.67" refY="3.33" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6.67 3.33 L0 6.67 Z" style="fill:${colour}" stroke="none"/></marker></defs>` +
-      `<path d="M${line.map(([x, y]) => x.toFixed(1) + ' ' + y.toFixed(1)).join(' L')}" marker-end="url(#${id})"${link.hasAttribute('data-dash') ? ' stroke-dasharray="12 8"' : ''}/>`;
+      `<path d="${path(line)}" marker-end="url(#${id})"${link.hasAttribute('data-dash') ? ' stroke-dasharray="12 8"' : ''}/>`;
     svg.dgEnds = [a, z]; svg.dgPoints = p;
     link.replaceWith(svg);
     if (!link.dataset.label) return;
@@ -121,7 +132,7 @@
     }
     for (const e of b.querySelectorAll('*')) {
       if (![...e.childNodes].some((c) => c.nodeType === 3 && c.textContent.trim())) continue;
-      const s = getComputedStyle(e), bg = solid(s.backgroundColor) ? s.backgroundColor : behind(e), k = ratio(s.color, bg);
+      const s = getComputedStyle(e), dia = e.closest('.dg-decision'), bg = solid(s.backgroundColor) ? s.backgroundColor : dia ? getComputedStyle(dia.querySelector('polygon')).fill : behind(e), k = ratio(s.color, bg);
       if (k < 4.5) out.push(`Text contrast ${k.toFixed(1)}:1, needs 4.5: ` + name(e));
     }
     for (const e of nodes) {

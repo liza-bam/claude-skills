@@ -13,7 +13,7 @@ Your first reply to a diagram request is the question, never the diagram. Do not
 
 - **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`, a few lines that load the panel from jsDelivr; copy them as they are and change only the `CFG` line: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel also asks for the style, the icons, the font (sans or serif) and two colours (primary and secondary), and sends all the answers back as a message.
 - **Pictures** (no widget): show `previews/styles.png` and `previews/icons.png` (in the Claude app, copy them to the outputs folder and present them) and ask the questions as a short numbered list.
-- **Words** (a terminal): list the four styles and four icon sets in one line each, then ask for sans or serif and for a primary and a secondary colour.
+- **Words** (a terminal): list the three styles and four icon sets in one line each, then ask for sans or serif and for a primary and a secondary colour.
 
 Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means style 1, icons 1, sans and the default colours. Keep the choice for the rest of the chat.
 
@@ -22,9 +22,9 @@ Skip asking only for what the person has already said or chosen in this chat, or
 | 1 | default: `board.css` with `style.md` | `icon-styles/default.webp` |
 | 2 | `styles/blueprint/` | `icon-styles/lilac-ink.webp` |
 | 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
-| 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
+| 4 | | `icon-styles/textured-print.webp` |
 
-How to use a style: `styles/README.md`. Font and colours: unless they are sans and the defaults (primary #4a7fd0, secondary #7a8088), run `python3 palette.py --primary … --secondary … [--font serif]` in the board's folder and link the `look.css` it writes after the style. It derives the rest of the palette from the two colours and checks every contrast. Sketch keeps its handwriting whatever the font. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
+How to use a style: `styles/README.md`. Font and colours: unless they are sans and the defaults (primary #4a7fd0, secondary #7a8088), run `python3 palette.py --primary … --secondary … [--font serif]` in the board's folder and link the `look.css` it writes after the style. It derives the rest of the palette from the two colours and checks every contrast. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
 
 ## 2. Get the facts
 

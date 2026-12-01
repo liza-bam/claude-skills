@@ -105,6 +105,8 @@ function walk(e) {
   }
   for (const k of e.children) walk(k);
 }
+const bs = getComputedStyle(B), bg = rgba(bs.backgroundColor);
+if (bg && !(bg[0] === 255 && bg[1] === 255 && bg[2] === 255) || bs.backgroundImage !== 'none') out.push({t: 'box', g: null, x: 0, y: 0, w: B.offsetWidth, h: B.offsetHeight, r: 0, fill: bg || [255, 255, 255, 1], stroke: null, sw: 0, dash: null, op: 1, sh: []});
 walk(B);
 return {w: B.offsetWidth, h: B.offsetHeight, items: out};
 }"""
@@ -322,7 +324,8 @@ def main(src, out):
                 q.wait_for_timeout(200); RASTER[i["src"]] = q.locator("#i").screenshot(omit_background=True); q.close()
         pg.add_style_tag(content=f"@page{{size:{w}px {h}px;margin:0}} html,body{{margin:0;height:{h}px;overflow:hidden}}")
         pg.pdf(path=f"{out}/{name}.pdf", print_background=True, prefer_css_page_size=True)
-        pg.add_style_tag(content="html,body,#board{background:transparent!important}")
+        white = pg.evaluate("(() => { const s = getComputedStyle(board); return s.backgroundImage === 'none' && /^rgba?\\(255, 255, 255|rgba\\(0, 0, 0, 0\\)/.test(s.backgroundColor); })()")
+        pg.add_style_tag(content="html,body" + (",#board" if white else "") + "{background:transparent!important}")  # transparent unless the style colours the board
         pg.locator("#board").screenshot(path=f"{out}/{name}.png", omit_background=True)
         br.close()
     open(f"{out}/{name}.svg", "w").write(to_svg(board))
