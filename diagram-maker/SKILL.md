@@ -11,11 +11,11 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 
 Your first reply to a diagram request is the question, never the diagram. Do not draw, plan or research before the person has answered.
 
-- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`. Change only its `CFG` block: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel sends the answers back as a message.
+- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`. Change only its `CFG` block: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel also asks for the style, the icons, the font (sans or serif) and two colours (primary and secondary), and sends all the answers back as a message.
 - **Pictures** (no widget): show `previews/styles.png` and `previews/icons.png` (in the Claude app, copy them to the outputs folder and present them) and ask the questions as a short numbered list.
-- **Words** (a terminal): list the four styles and four icon sets in one line each.
+- **Words** (a terminal): list the four styles and four icon sets in one line each, then ask for sans or serif and for a primary and a secondary colour.
 
-Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means style 1, icons 1 and the defaults. Keep the choice for the rest of the chat.
+Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means style 1, icons 1, sans and the default colours. Keep the choice for the rest of the chat.
 
 | | Style | Icons |
 |---|---|---|
@@ -24,7 +24,7 @@ Skip asking only for what the person has already said or chosen in this chat, or
 | 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
 | 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
 
-A client's brand instead: run `brand.py` with their site, or with their colours and fonts; it writes a style with every contrast checked (`styles/README.md`). How to use a style: `styles/README.md`. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
+How to use a style: `styles/README.md`. Font and colours: unless they are sans and the defaults (primary #4a7fd0, secondary #7a8088), run `python3 palette.py --primary … --secondary … [--font serif]` in the board's folder and link the `look.css` it writes after the style. It derives the rest of the palette from the two colours and checks every contrast. Sketch keeps its handwriting whatever the font. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
 
 ## 2. Get the facts
 
