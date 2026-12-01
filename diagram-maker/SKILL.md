@@ -13,7 +13,13 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 2. Take every fact from its source (the code, the spec, the report, the person), never from memory. For a system, first write an inventory: every part, what it reads, writes and sends. If a fact is missing, ask. Never invent an example value (a name, a price, a number).
 3. Choose the kind of diagram from the question the reader has (`kinds.md`, section Choosing). If its kind has no reference example yet, say so: this is the first of its kind.
    - **Ecosystem map** (who surrounds one person and what passes between them): a person sits in the centre, never a company. Draw a half circle with the person at the middle of its base. Rings show how close each actor is, from the inside out: direct contact, main actors, systems. Each phase of the person's work is a spoke, read left to right over the top. Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person. Put people's pictures on people, real logos on companies and generic pictures on tools. A company with its own units around it is an architecture map, not an ecosystem map. Before drawing, research how the method is done (service-design sources) and take the phases from the person's real process.
-4. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
+4. Choose the look with the person, unless they already named it or chose it earlier in this chat:
+   - In one message, show both pictures in the chat: `previews/styles.png` (four diagram styles, numbered 1–4) and `previews/icons.png` (four icon sets, numbered 1–4). In the Claude app, copy them to the outputs folder and present them so they appear in the chat.
+   - Ask one question: which style and which icons, for example "2 and 3". If the app offers clickable answers, use them.
+   - "Up to you", or no answer: style 1 and icons 1.
+   - Keep the choice for the rest of the chat. Ask again only when the person wants a change.
+   - Where pictures can't be shown (a terminal), list the four styles and the four icon sets in one line each, and point to the two files in `previews/`.
+5. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
 
 ## Drawing
 
@@ -24,6 +30,15 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 - Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
 
 ## Styles
+
+The numbers in the previews:
+
+| | Style | Icons |
+|---|---|---|
+| 1 | default: `board.css` with `style.md` | `pictures/` |
+| 2 | `styles/blueprint/` | `icon-styles/lilac-ink/` |
+| 3 | `styles/brutalist/` | `icon-styles/red-blue/` |
+| 4 | `styles/sketch/` | `icon-styles/textured-print/` |
 
 The default look is `board.css` with `style.md`. When the person asks for another look, use one of the styles in `styles/` (blueprint, brutalist, sketch) and follow `styles/README.md`. When they ask for another icon set, take the pictures from `icon-styles/<set>/` (lilac-ink, red-blue, textured-print) instead of `pictures/`, and follow `icon-styles/README.md`. A style changes how the diagram looks, never the rules in this skill.
 

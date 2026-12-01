@@ -20,7 +20,7 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 - **Four diagram styles:** the default, Blueprint (a technical drawing), Neo-brutalism (thick outlines, hard shadows) and Sketch (drawn by hand). See `styles/README.md`.
 - **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
 
-Ask for them in plain words: "draw it in the blueprint style with the red-blue icons".
+Claude asks which ones you want before it draws, and shows the choices as two pictures in the chat (`previews/styles.png` and `previews/icons.png`). Answer with two numbers ("2 and 3"), or name them in your first message: "draw it in the blueprint style with the red-blue icons".
 
 ## Gallery
 
@@ -44,6 +44,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `template.html` | A starting board |
 | `pictures/` | People, AI agents, things and places, notification icons |
 | `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
+| `previews/` | The two pictures Claude shows when you choose a style and icons |
 | `icon-styles/` | Three more icon sets: lilac-ink, red-blue, textured-print |
 | `examples/` | Diagrams drawn with the skill, and the gallery of 42 kinds (PDF) |
 
