@@ -28,7 +28,7 @@ Before it draws, Claude shows a panel in the chat with the questions your diagra
 
 ## How it learns
 
-The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claude fixes it and adds a dated rule: what was wrong, the rule, and why. The next diagram starts from that rule. When you approve one, it becomes the reference example for its kind. The log starts with the 44 corrections I made while the first diagrams were drawn.
+The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claude fixes it and adds a dated rule: what was wrong, the rule, and why. The next diagram starts from that rule. When you approve one, it becomes the reference example for its kind. A rule that holds for every diagram moves into the style and parts files, so each rule lives in one place; the 53 corrections I made while the first diagrams were drawn are already folded in.
 
 ## What's inside
 
@@ -65,8 +65,8 @@ You can also point Claude at a source instead: a spec, a report, a repository. C
 
 ### 3. What happens
 
-1. Claude reads the skill's rules and the corrections already made.
-2. It picks the kind of diagram that answers your question and tells you in a line or two what it will show and the caption.
+1. Claude asks first, in a panel: what the diagram should show, and which style and icons.
+2. It reads the skill's rules, picks the kind of diagram that answers your question and tells you in a line or two what it will show and the caption.
 3. It builds the board as an HTML file (or on a Claude Design canvas, if your session has one) and exports a PNG at double size.
 4. It checks the PNG against the skill's checklist before handing it to you.
 

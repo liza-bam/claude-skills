@@ -40,7 +40,7 @@ Canvas style: the PersonCard style with `padding:0 14px 0 10px; display:flex; al
 An AI agent: the robot with a small logo of the system it belongs to, then what it does.
 
 - Same card as SystemCard (height 130px), but the logo is replaced by a 114 × 84 box: robot 84 × 84 (`robot-agent`), owner's logo 60 × 60 (`badge-agent`) at `right:0; bottom:-10px`.
-- Always use the cropped robot `pictures/agents/agent.svg`; never the uncropped one, it leaves wide margins.
+- Always use the cropped robot `pictures/agents/agent.svg`; never the uncropped one, it leaves wide margins. Every logo and robot in one kind of card is the same size.
 - Keep the agent and its system apart: the ServiceNow agent "Finds the cause" and ServiceNow itself "Closes ticket" are two cards.
 - The other robots in Agents (collector, critic, designer…) are for diagrams of agent networks, where each agent has a job.
 
@@ -52,6 +52,7 @@ A straight line with a filled arrowhead that says who tells whom. Blue between p
 - Arrowhead marker: `markerWidth="7.5" markerHeight="7.5" refX="4.67" refY="3.33"`, path `M0 0 L6.67 3.33 L0 6.67 Z` filled with the line colour. The marker's path goes inside `<defs>` first; the line `<path>` comes last.
 - The line stops 8px (`stroke-gap`, twice the stroke) short of where the tip ends; the tip stops 1px short of the target card's edge. The tail starts on the source card's edge.
 - One `<svg>` per straight segment. A bent arrow is plain segments (`aria-hidden`, no marker) and one last segment with the head. Corners meet exactly.
+- Every arrow starts and ends on a card. A person's card is as tall as all the arrows that leave it.
 - Arrows run straight across or straight down, never diagonal; parallel arrows keep even spacing.
 - Never cross a card or a label. If two arrows would cross, move a card.
 
@@ -60,6 +61,7 @@ What travels along an arrow, in plain words, sitting on the line itself.
 
 - Style `line-label` (Inter 400, 32/40), colour `label` #5f6468, centred, `padding:4px 0`.
 - Background: `board` #ffffff in the message band, `lane-system` #f2f3f3 inside a lane, so the line disappears behind the words.
+- A label may take two lines; that keeps columns close. Let the text wrap (`white-space: normal`) so its width can be set by dragging.
 - Write the message itself, as the person would read it: "Software Update is the reason. OK to pause it?", "Fixed! We will push update shortly." Sentence case.
 - Centre the label across its arrow, so the line runs through its middle. Along the arrow: in the message band of a swimlane, put labels just under the People lane, all on one line, with any notification icon on the arrow below them (as in the reference board); elsewhere, centre it on the arrow. Never let it touch a card or another label (at least 24px, `space-row`), and leave the line showing at both ends.
 - A question on one arrow and the answer on the arrow back is how a choice is shown: see Choice.
@@ -105,7 +107,7 @@ The key at the bottom of the board: every actor with what it does, both arrow ki
 - Actor rows: legend cards, height 100px (`card-legend-height`), logo or robot 64px (`logo-legend`), badge 46px (`badge-legend`). Two lines: the name, then what it does ("ServiceNow AI agent / finds and fixes problems"). All legend cards the same width, in a grid.
 - Arrow samples: a short blue arrow "between system and users", a short black arrow "between systems".
 - Notification row: 56px icons, each followed by its word: Alert, Notification, Information, Manual action, Success. Only the icons the diagram uses.
-- Every logo, robot, arrow kind and icon on the board appears here; nothing appears here that is not on the board.
+- Every logo, robot, arrow kind and icon on the board appears here; nothing appears here that is not on the board. Never give a picture a role the diagram doesn't show.
 
 ## Caption
 The diagram's name, written as a caption under the board, never as a title on top of the diagram.

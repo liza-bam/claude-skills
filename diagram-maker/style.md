@@ -8,8 +8,12 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 
 - **Explain, not decorate.** Every card is someone or something doing one thing. Every arrow carries a message, written on it.
 - **Pictures, not boxes.** People get their illustration, systems their logo, AI agents the robot with their owner's logo. Never a row of tidy, uniform text cards: that is the style to avoid.
-- **Show the choices.** Where someone decides, the question and each answer are labelled arrows (component Choice). Where a human must step in, the Manual action hand says so.
-- **Tell it in order.** Left to right, in the order things happen, split into numbered steps (StepHeading).
+- **Show the choices.** A decision with different paths is a diamond with a labelled arrow per answer; a question with one answer sits on the arrows (component Choice). Where a human must step in, the Manual action hand says so.
+- **Tell it in order.** In the order things really happened, taken from the source, split into numbered steps (StepHeading).
+- **Say what each thing is.** Every card says what someone does or what something is ("Listing sites: tourism boards and managers"), never a vague name. Group cards by where they live (on a laptop, on the web).
+- **Nothing leads nowhere.** Every card and record is joined to what writes, reads or uses it.
+- **Dense and readable.** Type as large as possible, columns close, arrow labels on two lines rather than wide gaps. A diagram that grows too wide turns top to bottom.
+- **The thing itself.** No comparisons with competitors, and no before and after unless there really was a before.
 - **Name it underneath.** The diagram's name is a caption under the board, never a title on top.
 
 ## Content fundamentals
@@ -19,10 +23,11 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 - Line labels are the message itself, as the person would read it: "We know about it and working. Use Visio in the browser for now", "Software Update is the reason. OK to pause it?", "Fixed! We will push update shortly."
 - The legend says what each actor does in a few words: "Nexthink: watches every laptop", "Microsoft Intune: changes laptop settings".
 - Plain words. No invented labels, no jargon, no arrow symbols inside text or links.
+- One thing, one name: when something is renamed, the new name reaches its card, the step text, every label about it, the legend and the caption.
 
 ## Visual foundations
 
-**Colour.** White board (`board`), near-white cards (`card` #f9fafa) with an ink border (`ink` #333638). Two lane tints: blue-grey for people (`lane-people` #edf2f8), light grey for systems and the legend (`lane-system` #f2f3f3). Arrows are blue between people and systems (`people-blue` #4a7fd0) and black between systems (`ink`); no grey arrows. Colour beyond that comes only from the pictures (`picture-accent` orange) and the notification icons (`alert`, `heads-up`, `success`, `information`). Text is always `ink` or `label` on a light ground: never dark text on a coloured or dark fill, never beige.
+**Colour.** White board (`board`), near-white cards (`card` #f9fafa) with an ink border (`ink` #333638). Two lane tints: blue-grey for people (`lane-people` #edf2f8), light grey for systems and the legend (`lane-system` #f2f3f3). Arrows are blue between people and systems (`people-blue` #4a7fd0) and black between systems (`ink`); no grey arrows. Colour beyond that comes only from the pictures (`picture-accent` orange) and the notification icons (`alert`, `heads-up`, `success`, `information`). Text is always `ink` or `label` on a light ground: never dark text on a coloured or dark fill, never beige. A notification colour never matches a brand colour in the same diagram (the heads-up yellow is not a company's yellow).
 
 **Type.** Inter Tight for cards and titles, Inter for everything you read along a line (Google Fonts). Card text 32/40 semibold (`card`); line labels, legend words and the caption 32/40 regular in `label` grey; step titles 44/56 extra-bold uppercase; step text 34/48; lane titles 46 bold uppercase with 0.04em tracking.
 
@@ -51,8 +56,8 @@ Three families, all in one hand-drawn line style with ink outlines and an orange
 - **Agents**: the cropped robot `agent.svg` for any AI agent, plus seven robots with jobs for agent networks.
 - **Things and places**: 26 objects (laptop with error, ticket, update, website, phone, house, warehouse…).
 
-Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. Every file is listed in `pictures/README.md`. Logos of real systems are not included: use each system's own logo.
+Plus **Notifications**: alert, heads up, bell, information, manual action (a white-filled raised hand), success circle, success checkbox, question (a check happens here) and error (something fails). Use these pictures as they are: never redraw, recolour or crop them. Need a picture that is not here? Ask for one rather than inventing a look-alike. Every file is listed in `pictures/README.md`. Logos of real systems are not included: use each system's own logo. Three more icon sets in other looks are in `icon-styles/`.
 
 ## Building one
 
-See `building.md`. Before building, read `lessons.md`: every correction made so far, kept as rules. Before handing a diagram over, run the checklist in `building.md`. After a correction, add it to `lessons.md`; after an approval, add the diagram to Reference examples there.
+See `building.md`, and its checklist before handing a diagram over.

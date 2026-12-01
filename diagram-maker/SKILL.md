@@ -1,36 +1,21 @@
 ---
 name: diagram-maker
-description: Draws explanatory diagrams (service blueprints, flows, architecture and system maps, problem-to-decision maps, sequences, before and after) in Sandy Tayts's style, with real pictures instead of boxes, and learns from every correction. Use when someone asks for a diagram, a blueprint, a flow or an architecture picture.
+description: Draws explanatory diagrams (service blueprints, flows, architecture and system maps, problem-to-decision maps, sequences, before and after) in Sandy Tayts's style, with real pictures instead of boxes, and learns from every correction. Before drawing it always asks first, in a panel in the chat, what the diagram should show and which style and icons to use. Use when someone asks for a diagram, a blueprint, a flow, a chart or an architecture picture.
 ---
 
 # Diagram maker
 
-Draws diagrams a reader can retell without help: people with pictures, systems with logos, AI agents as robots, an arrow for every message with the message written on it, and every choice visible. The style, the parts and the rules are in this folder. The rules grow: each correction becomes a dated rule in `lessons.md`, so the next diagram starts from it.
+Draws diagrams a reader can retell without help: people with pictures, systems with logos, AI agents as robots, an arrow for every message with the message written on it, and every choice visible. Each correction becomes a rule in this folder, so the next diagram starts from it.
 
-## Before drawing
+## 1. Ask first, always
 
-1. Read `style.md`, `kinds.md`, `building.md`, `lessons.md` and the parts you will use in `components.md`. Read the lessons every time: they are the corrections already made.
-2. Take every fact from its source (the code, the spec, the report, the person), never from memory. For a system, first write an inventory: every part, what it reads, writes and sends. If a fact is missing, ask. Never invent an example value (a name, a price, a number).
-3. Choose the kind of diagram from the question the reader has (`kinds.md`, section Choosing). If its kind has no reference example yet, say so: this is the first of its kind.
-   - **Ecosystem map** (who surrounds one person and what passes between them): a person sits in the centre, never a company. Draw a half circle with the person at the middle of its base. Rings show how close each actor is, from the inside out: direct contact, main actors, systems. Each phase of the person's work is a spoke, read left to right over the top. Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person. Put people's pictures on people, real logos on companies and generic pictures on tools. A company with its own units around it is an architecture map, not an ecosystem map. Before drawing, research how the method is done (service-design sources) and take the phases from the person's real process.
-4. Before drawing, ask in one panel everything you still need: the diagram's own questions and its look. Skip what the person has already said or chosen earlier in this chat.
-   - **Panel, where the chat can show an interactive widget** (in Claude, the visual widget tool): show `previews/chooser.html`. Change only the `CFG` block at its top: the topic, and at most three questions this diagram needs, each with "one" (pick one) or "many" (pick any), and sensible defaults in `selected`. Keep the style and icon sections and the summary card as they are. The panel sends the answers back as a message; draw from that message.
-   - **Pictures, where there is no widget:** show `previews/styles.png` and `previews/icons.png` in one message (in the Claude app, copy them to the outputs folder and present them), and ask the diagram's questions as a short numbered list. The person answers with numbers, for example "2 and 3".
-   - **Words, where pictures can't be shown** (a terminal): list the four styles and four icon sets in one line each and point to the two files in `previews/`.
-   - "Up to you", or no answer: style 1 and icons 1, and the defaults for the other questions. Keep the choice for the rest of the chat.
-5. Say in one or two lines what the diagram will show, its parts and its caption. Then draw.
+Your first reply to a diagram request is the question, never the diagram. Do not draw, plan or research before the person has answered.
 
-## Drawing
+- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`. Change only its `CFG` block: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel sends the answers back as a message.
+- **Pictures** (no widget): show `previews/styles.png` and `previews/icons.png` (in the Claude app, copy them to the outputs folder and present them) and ask the questions as a short numbered list.
+- **Words** (a terminal): list the four styles and four icon sets in one line each.
 
-- Build the board as one HTML file from `template.html` with `board.css`: every card, arrow and label is its own absolutely positioned element, so it can be moved by hand. Compute positions with a short script, never by eye. Details in `building.md`.
-- If the session can make a Claude Design canvas, build on the canvas the same way: same elements, same inline values.
-- A decision with different paths ("Yes" leads one way, "No" another) is always its own shape, in every kind of diagram: a diamond with the question inside, and one labelled arrow per answer leaving its corners. Every branch ends in a card; a dead end ends in a "stops here" card with the red cross. In a swimlane the diamond sits in the lane of whoever decides. A question with one answer and no split stays on the arrows: the question on one, the answer on the arrow back. See Choice in `components.md`.
-- Use the pictures in `pictures/` as they are. Never redraw, recolour or crop them. For a real system, use its real logo; never draw a look-alike. If a picture is missing, ask for one.
-- Export a PNG with a headless browser at 2x (see `building.md`). Look at the PNG before handing it over, then run the checklist in `building.md`.
-
-## Styles
-
-The numbers in the previews:
+Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means style 1, icons 1 and the defaults. Keep the choice for the rest of the chat.
 
 | | Style | Icons |
 |---|---|---|
@@ -39,25 +24,43 @@ The numbers in the previews:
 | 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
 | 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
 
-The default look is `board.css` with `style.md`. When the person asks for another look, use one of the styles in `styles/` (blueprint, brutalist, sketch) and follow `styles/README.md`. When they ask for another icon set, cut the icons you need from that set's sheet, `icon-styles/<set>.webp` (lilac-ink, red-blue, textured-print), using its index `<set>.json`, instead of taking them from `pictures/`. `icon-styles/README.md` shows how. A style changes how the diagram looks, never the rules in this skill.
+How to use a style: `styles/README.md`. How to cut icons from a set's sheet: `icon-styles/README.md`.
 
-## Guided generation
+## 2. Get the facts
+
+- Take every fact from its source (the code, the spec, the report, the person, an official site), never from memory. Never invent an example value (a name, a price, a number).
+- For a system, first write an inventory from its code and docs: every part, what it reads, writes and sends, every button with its exact label. Draw only from the inventory.
+- If a fact is missing, ask.
+
+## 3. Choose the kind
+
+Pick the kind from the question the reader has (`kinds.md`, Choosing). If the kind has no reference example in `lessons.md`, say so: this is the first of its kind.
+
+## 4. Draw
+
+1. Read `style.md`, `building.md`, `lessons.md` and the parts you will use in `components.md` and `kinds.md`.
+2. Say in one or two lines what the diagram will show and its caption.
+3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet), every element absolutely positioned, positions computed by a script (`building.md`). If the session can make a Claude Design canvas, build there the same way.
+4. Use the pictures as they are: never redraw, recolour or crop them. A real system gets its real logo. If the chosen set has no picture for something, take the closest and say which you used; if nothing is close, ask.
+5. Export a PNG at 2x, look at it, and run the checklist in `building.md` before handing it over.
+
+## 5. Correct
 
 - Do exactly what was asked and nothing else: no growing the board, no restyling neighbours, no fixing other things on the way.
 - "A bit wider" means wider, not taller. An example shown on one element applies to all similar elements, evenly.
-- If an instruction runs into a limit (doesn't fit, would overlap), say so and ask instead of solving it another way.
-- When the person has edited the board by hand, read the file again first and keep their edits.
-- When a line or label is unclear to them, reread the source and explain what it means before redrawing. Fix the meaning, not the wording.
+- If a change runs into a limit (doesn't fit, would overlap), say so and ask.
+- If the person edited the board by hand, read the file again first and keep their edits.
+- If a line is unclear to them, reread the source and explain what it means before redrawing. Fix the meaning, not the wording.
 
-## Learning
+## 6. Learn
 
-- **After every correction:** fix it, then add a line to the Log in `lessons.md`: the date, the kind of diagram, the rule in the person's words where possible, and in italics why. If the skill folder can't be written to (as in some apps), give the person the new line to add, or keep `lessons.md` in their project.
-- **After an approval** ("this is good"): add the diagram to Reference examples in `lessons.md`, and its layout to `kinds.md` if it's a new kind. Any new part becomes a component in `components.md`.
-- **When a rule applies to every kind,** move it into `style.md` or the component's guidelines and leave a short pointer in the log.
-- **New pictures** go into the right folder in `pictures/`, cropped tight and plainly named, and get a line in `pictures/README.md`.
+- After every correction, add a line to the Log in `lessons.md`: date, kind, the rule in the person's words, and in italics why. If the folder can't be written to (as in the Claude app), give the person the line to add.
+- When a rule holds for every diagram, move it into `style.md`, `components.md`, `kinds.md` or `building.md` and take it out of the log, so each rule lives in one place.
+- After an approval ("this is good"), add the diagram to Reference examples in `lessons.md`, its layout to `kinds.md` if the kind is new, and any new part to `components.md`.
+- New pictures go into `pictures/`, cropped tight and plainly named, with a line in `pictures/README.md`. Keep the skill under 200 files and 30 MB: a set of many pictures is one sheet with an index (as in `icon-styles/`).
 
 ## On a page
 
-- The diagram shows; the text explains. Give each diagram a short lead in the text beside it: what it is and why it is there.
-- Don't say anything twice: the caption under the board, a figure title on the page and the text beside it must not repeat each other. If the page already has a figure title, export without the caption.
-- Titles and captions are plain and descriptive. They say what is drawn, for someone who knows nothing about the project. Never a slogan or wordplay.
+- The diagram shows; the text beside it explains. Give each diagram a short lead: what it is and why it is there.
+- The caption, a figure title and the text never repeat each other. If the page has a figure title, export without the caption.
+- Titles and captions are plain and descriptive, never a slogan or wordplay.

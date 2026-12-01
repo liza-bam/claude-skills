@@ -18,7 +18,8 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 
 - One row of steps left to right. Wrap to a second row only below the first, never back to the left.
 - Each step is a card: a person, a system or an agent, with its picture.
-- Every decision is a Choice: the question on the arrow, one labelled arrow per outcome, each leading somewhere. A branch that ends ("no, stop") still ends in a card.
+- Every decision with different paths is a diamond (Choice), one labelled arrow per outcome, each leading to a card; a branch that ends ("no, stop") ends in a "stops here" card.
+- A flow too wide to read in one look turns top to bottom (below).
 - Lanes are optional. Use them when it matters who does each step.
 
 ### Flow level 1, top to bottom (who does each step)
@@ -40,6 +41,10 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Arrows are black and carry what moves ("ticket", "laptop settings", "crash report"), not a sequence.
 - Agent networks: one robot per job (Agents: collector, researcher, writer, critic, designer, integrator, orchestrator), the orchestrator in the middle.
 - No step headings: an architecture map has no time.
+- Even level 1 shows the real system: its named parts, what passes between them and the records each part writes, from the inventory.
+- A pipeline: three columns. People and sources on the left, what runs in the middle from top to bottom, records in a grey lane on the right; no line crosses.
+- Keep three things apart. A person's action is a blue arrow labelled with a verb, ending on the real button. What a screen shows is a list inside its card, never an arrow at the person. Data that moves is a black arrow labelled with a noun, and where it is kept is a record card.
+- A human in the loop: draw exactly what reaches the person and what goes back, from the source, and close the loop with their answer. Never imply an approval that doesn't exist.
 
 ## System map (architecture at a glance)
 
@@ -64,7 +69,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 
 - Problems on the left, decisions on the right, lines labelled with what each decision achieved.
 - Each line and its label say exactly what the source says: link a problem to a decision only where the source links them, and check what a number measures before using it.
-- Order the decision rows so no line crosses another.
+- Order the decision rows so no line crosses another; a second line from one problem bends down into an empty row.
 - A trade-off that isn't a problem goes on its own full-width card below, with the heads-up icon.
 - No legend.
 
@@ -107,6 +112,8 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - One spoke per phase of the person's work, read left to right over the top, with the phase name at the spoke's end.
 - Each actor is a round picture on its phase's spoke, inside its ring, with its name and one grey line saying what passes between it and the person.
 - People get people's pictures, companies their real logos, tools generic pictures.
+- A company with its own units around it is an architecture map, not an ecosystem map.
+- Before drawing, find out how the method is done (service-design sources) and take the phases from the person's real process.
 - Later: an "i" mark on an actor links to their profile.
 
 ## Choosing

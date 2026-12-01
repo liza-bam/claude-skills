@@ -4,10 +4,9 @@ How to build a diagram from this folder so it comes out like the examples in `ex
 
 ## Set up
 
-1. Read `style.md`, `kinds.md`, this file, `lessons.md` and the guidelines of every component you'll use (`components.md`).
-2. Settle the kind of diagram and the story: who, what, in which order, which choices. Write it out before drawing.
-3. Copy `template.html` next to `board.css` and `pictures/`. The board is one `div.dg-board` with `position:relative`, a fixed width (the reference board is 2380 × 2100) and a white background.
-4. Pick the pictures from `pictures/README.md`. Use them by path, as they are.
+1. Write the story out before drawing: who, what, in which order, which choices.
+2. Copy `template.html` next to `board.css` and `pictures/`. The board is one `div.dg-board` with `position:relative`, a fixed width (the reference board is 2380 × 2100) and a white background.
+3. Pick the pictures from `pictures/README.md`. Use them by path, as they are.
 
 ## Place
 
@@ -22,7 +21,15 @@ How to build a diagram from this folder so it comes out like the examples in `ex
 
 ## Measure, don't guess
 
-Text widths change the layout. Compute positions with a short script, measure text in the real fonts before setting card and label widths, give cards `white-space:nowrap` and break lines yourself with `<br>`. After any change to a card, recheck every arrow that touches it.
+Text widths change the layout. Compute positions with a short script, measure text in the real fonts (after `document.fonts.ready`, or lines land on top of text) before setting card and label widths, give cards `white-space:nowrap` and break lines yourself with `<br>`. After any change to a card, recheck every arrow that touches it.
+
+## Editing by hand
+
+The person may move things on the board or on a canvas. Build so that their edits hold.
+
+- Frames (lanes, bands, the legend block) are svg shapes whose rect fills the box (width and height 100%), so they can be selected and resized; a div frame takes in any label dropped on it and puts it under the arrows.
+- Layer order in the file: frames, plain text, arrows, cards, labels, marks, all direct children of the board. After the person's edits, lift labels out of frames, keeping their place, and put them last.
+- A group that must move together (a step's row, the legend) is a container with its content inside, layer order kept inside it. Arrows that join two groups stay outside.
 
 ## Export
 
@@ -50,5 +57,6 @@ For a web page, save the PNG as WebP about 2400px wide. On a Claude Design canva
 - [ ] No dark text on a coloured fill; no beige; no arrow symbols in text.
 - [ ] The legend lists every actor, both arrow kinds and every icon used, and nothing else.
 - [ ] The caption is under the board.
-- [ ] Every value is traceable to its source.
+- [ ] Every value, label and link says exactly what the source says; every card is joined to something.
+- [ ] One thing, one name, everywhere it appears.
 - [ ] Looked at as a picture (the exported PNG), not only as code.
