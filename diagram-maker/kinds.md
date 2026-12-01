@@ -119,6 +119,18 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - Before drawing, find out how the method is done (service-design sources) and take the phases from the person's real process.
 - Later: an "i" mark on an actor links to their profile.
 
+## Route map (transit diagram)
+
+*Which lines run where, and where they meet.* First drawn for Amtrak: `examples/route-map-amtrak.webp`.
+
+- Built from the operator's own route list, every route on it, each stop named as the source names it. Show the main stops and the places where lines split; leave out smaller stops to make room for names.
+- Lines run at 0, 45 or 90 degrees. Keep each city roughly where it is on the map, but give crowded regions more room. Say in the caption that it is not to scale.
+- Colour by kind of service (primary and secondary), not one colour per line. Each line's name is written once beside it, in a darker shade of its line colour, where it runs alone or on the outside of a bundle. Use two lines for long names in tight spots.
+- Lines that share track run side by side in a bundle. Order them by where they go next, so they don't cross where the bundle splits.
+- Stops are white circles with an ink outline. Where several lines stop together, the circle stretches across the whole bundle. Hub names are bold.
+- Station names never touch a line, a stop or another name. Check this in code, not by eye.
+- Legend: one line sample for each kind of service, a single stop and a shared stop. The caption gives the date, the route counts, what is not shown, and the source.
+
 ## More kinds
 
 Rules for the other kinds drawn so far. Each has an approved board in `examples/kinds/`, named by number and kind: open it and match it. Charts, funnels, Sankey diagrams, heatmaps and tile maps: read the dataviz rules first.

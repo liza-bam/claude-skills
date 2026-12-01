@@ -307,13 +307,18 @@ def main(src, out):
     url = "file://" + urllib.parse.quote(os.path.abspath(src))
     with sync_playwright() as p:
         br = p.chromium.launch(executable_path=os.environ.get("CHROME") or None)
-        pg = br.new_page(device_scale_factor=2, viewport={"width": 1200, "height": 800})
-        pg.goto(url); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
-        try:  # board.js has drawn the arrows
-            pg.wait_for_function("!document.querySelector('#board .dg-link')", timeout=10000)
-        except Exception:
-            sys.exit('The arrows were not drawn: put <script src="board.js"></script> before </body>, next to board.css.')
+        def open_board(scale):
+            pg = br.new_page(device_scale_factor=scale, viewport={"width": 1200, "height": 800})
+            pg.goto(url); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(500)
+            try:  # board.js has drawn the arrows
+                pg.wait_for_function("!document.querySelector('#board .dg-link')", timeout=10000)
+            except Exception:
+                sys.exit('The arrows were not drawn: put <script src="board.js"></script> before </body>, next to board.css.')
+            return pg
+        pg = open_board(2)
         w, h = pg.evaluate("[board.offsetWidth, board.offsetHeight]")
+        if w * 2 > 8000:  # the PNG stays at most 8000 px wide, so the chat accepts it
+            pg.close(); pg = open_board(8000 / w)
         pg.set_viewport_size({"width": w + 200, "height": h + 200}); pg.wait_for_timeout(300)
         board = pg.evaluate(COLLECT)
         for i in board["items"]:  # vector pictures become sharp PNGs for PowerPoint, 4x their size on the board

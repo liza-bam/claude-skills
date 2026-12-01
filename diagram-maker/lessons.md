@@ -12,6 +12,7 @@ The approved board for each kind. When building that kind, open it and match it.
 | System map | "Pleasant Street at a glance · 2026", `examples/system-map-pleasant-street.webp` | 2026-11-28 |
 | Flow, top to bottom | Pleasant Street, one area through five steps, `examples/flow-pleasant-street.webp` | 2026-11-29 |
 | Problem to decision | Pleasant Street, risks of AI agents and the decisions that answer them, `examples/problem-to-decision-pleasant-street.webp` | 2026-11-29 |
+| Route map | "Amtrak routes · December 2026", `examples/route-map-amtrak.webp` | 2026-12-01 |
 | Every other kind | One board of each of the 42 kinds in the gallery, `examples/kinds/`, named by number and kind (`22-gantt-chart.webp`, `36-sankey-diagram.webp`) | 2026-11-30 |
 
 Examples approved before 2026-11-30 show decisions on arrows only. For a decision with different paths, draw the diamond (Choice in `components.md`).

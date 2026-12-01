@@ -46,7 +46,7 @@ python3 export.py board.html out             # out/board.pptx, .svg, .png, .pdf
 
 - **PPTX:** one 16:9 slide, 13.33 × 7.5 in, the board fitted and centred, so it pastes into any deck and opens in Google Slides. Each card is a group (frame, picture, text), text stays live, each arrow is one line with its head, the diamond is a real shape.
 - **SVG:** every part is a vector; arrowheads are drawn triangles, not markers (Illustrator drops the line); fonts are named by their PostScript name (InterTight-SemiBold); pictures are embedded.
-- **PNG:** transparent, at 2x. No dark variant.
+- **PNG:** transparent, at 2x, at most 8000 px wide so the chat accepts it (a wider board comes out at a smaller scale). No dark variant.
 - **PDF:** one page, text kept as text.
 
 The PPTX and SVG show the right type only where the board's fonts are installed (Inter and Inter Tight, IBM Plex for Blueprint, Space Grotesk for Neo-brutalism, Source Serif 4 for serif type); Google Slides has them all. Blueprint's grid shows in the PNG and PDF; the PPTX and SVG keep its blue paper without the grid. The script reads the board as the browser draws it, so build the board first and check it (above).

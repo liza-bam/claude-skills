@@ -1,7 +1,7 @@
 /* Diagram maker: the panel shown in the chat before drawing. Loaded from jsDelivr by previews/chooser.html,
    which sets window.CFG (the topic and the questions) and holds <div id="dm"></div>.
-   Layout as approved: questions, then the look (style, icons, font and colours together) with a folded
-   Adjust row; a summary card on the right. Dense. */
+   Layout as approved: questions, then the look (style, icons, font and colours together) and the Adjust
+   rows under it, always open; a summary card on the right. Dense. */
 (function () {
   const CFG = window.CFG, root = document.getElementById('dm');
   const SPRITE = document.currentScript.src.replace(/[^/]*$/, '') + 'chooser.webp';  // 1920 x 436: four look previews 480 x 364, then 12 icons 72 px
@@ -24,7 +24,7 @@
 .dmw .row{display:grid;gap:6px;margin:0 0 11px}
 .dmw button.b,.dmw label.cl{-webkit-appearance:none;appearance:none;margin:0;box-sizing:border-box;position:relative;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:34px;padding:4px 6px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface-2);color:var(--text-primary);font:inherit;font-size:15px;line-height:1.2;text-align:center;cursor:pointer}
 .dmw button.b:hover,.dmw label.cl:hover{border-color:var(--border-stronger)}
-.dmw button.b:focus-visible,.dmw label.cl:focus-within,.dmw #go:focus-visible,.dmw #adj:focus-visible{outline:none;box-shadow:var(--focus-shadow)}
+.dmw button.b:focus-visible,.dmw label.cl:focus-within,.dmw #go:focus-visible{outline:none;box-shadow:var(--focus-shadow)}
 .dmw button.b[aria-pressed=true]{border-color:var(--border-accent);background:var(--bg-accent);color:var(--text-accent);box-shadow:0 0 0 1px var(--border-accent)}
 .dmw button.s{flex-direction:column;padding:4px 4px 5px;gap:3px;font-size:14px}
 .dmw .sp{display:block;background-image:url(${SPRITE});background-repeat:no-repeat}
@@ -34,7 +34,6 @@
 .dmw .sw{width:20px;height:20px;border-radius:50%;border:0.5px solid var(--border-strong);flex:none}
 .dmw label.cl{justify-content:flex-start;gap:5px;padding:4px 6px;font-size:13px;overflow:hidden;white-space:nowrap}
 .dmw label.cl input{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;opacity:0!important;cursor:pointer}
-.dmw #adj{-webkit-appearance:none;appearance:none;margin:0 0 9px;padding:0;border:none;background:none;font:inherit;font-size:13px;color:var(--text-accent);cursor:pointer}
 .dmw .pv{background:var(--bg-neutral);border-radius:12px;padding:8px}
 .dmw .card{background:var(--surface-2);border:0.5px solid var(--border);border-radius:10px;overflow:hidden}
 .dmw .big{width:100%;aspect-ratio:480/364;background-size:400% auto}
@@ -57,10 +56,10 @@
 <div class="dmw"><div>
 <div id="qs"></div>
 <p class="lab">Style</p>
-<div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:6px" data-g="look">${LOOKS.map((l, i) =>
+<div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr))" data-g="look">${LOOKS.map((l, i) =>
     `<button class="b s" aria-pressed="${i === 0}" data-v="${l.v}"><span class="sp st" style="background-position:${lookAt(l.v)}"></span>${l.n}</button>`).join('')}</div>
-<button id="adj" type="button" aria-expanded="false" aria-controls="adjust">Adjust icons, font and colours</button>
-<div id="adjust" style="display:none">
+<p class="lab">Adjust</p>
+<div id="adjust">
 <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr))" data-g="icons">${Object.entries(ICONS).map(([v, n]) =>
     `<button class="b" aria-pressed="false" aria-label="${n} icons" data-v="${v}">${icons(+v)}</button>`).join('')}</div>
 <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:0">
@@ -120,14 +119,6 @@
   root.querySelectorAll('[data-g="icons"] button').forEach((b) => b.addEventListener('click', () => { cur.icons = b.dataset.v; press('icons', cur.icons); upd(); }));
   root.querySelectorAll('[data-g="font"] button').forEach((b) => b.addEventListener('click', () => { cur.font = b.dataset.v; press('font', cur.font); upd(); }));
   [c1, c2].forEach((c) => c.addEventListener('input', upd));
-  $('adj').addEventListener('click', (e) => {  // shown and hidden by its own display, so no host style can keep it shut
-    e.preventDefault();
-    const open = $('adjust').style.display === 'none';
-    $('adjust').style.display = open ? 'block' : 'none';
-    $('adj').setAttribute('aria-expanded', String(open));
-    $('adj').textContent = open ? 'Hide icons, font and colours' : 'Adjust icons, font and colours';
-    window.dispatchEvent(new Event('resize'));
-  });
   $('go').addEventListener('click', () => {
     const empty = CFG.questions.find((q) => !ans[q.id].length);
     if (empty) { $('err').textContent = 'Pick at least one: ' + empty.label.toLowerCase(); return; }
