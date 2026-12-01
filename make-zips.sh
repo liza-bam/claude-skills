@@ -3,5 +3,5 @@
 cd "$(dirname "$0")"
 for d in */; do
   d=${d%/}
-  if [ -f "$d/SKILL.md" ]; then rm -f "$d.zip" && zip -qr "$d.zip" "$d" -x '*.DS_Store'; fi
+  if [ -f "$d/SKILL.md" ]; then rm -f "$d.zip" && zip -qrD "$d.zip" "$d" -x '*.DS_Store'; fi
 done

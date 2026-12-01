@@ -76,3 +76,4 @@ Examples approved before 2026-11-30 show decisions on arrows only. For a decisio
 - 2026-12-01 · panel · The panel's pictures come from one small image (`previews/chooser.webp`), never one file per picture. *Twenty separate files loaded slowly and one failed to load.*
 - 2026-12-01 · all · Draw connector lines only after the fonts have loaded (measure after `document.fonts.ready`). *Lines measured earlier ran through card text.*
 - 2026-12-01 · all · When the chosen icon set has no picture for a thing, take the closest one and say which you substituted. *The red-blue set has no courthouse; the magnifier stood in for the courts.*
+- 2026-12-01 · all · The skill ZIP must stay under 200 files and 30 MB, or Claude refuses the upload. Pack a set of many pictures into one sheet image with an index, never one file per picture. *The first ZIP with the icon sets had 379 files and was refused.*

@@ -35,11 +35,11 @@ The numbers in the previews:
 | | Style | Icons |
 |---|---|---|
 | 1 | default: `board.css` with `style.md` | `pictures/` |
-| 2 | `styles/blueprint/` | `icon-styles/lilac-ink/` |
-| 3 | `styles/brutalist/` | `icon-styles/red-blue/` |
-| 4 | `styles/sketch/` | `icon-styles/textured-print/` |
+| 2 | `styles/blueprint/` | `icon-styles/lilac-ink.webp` |
+| 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
+| 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
 
-The default look is `board.css` with `style.md`. When the person asks for another look, use one of the styles in `styles/` (blueprint, brutalist, sketch) and follow `styles/README.md`. When they ask for another icon set, take the pictures from `icon-styles/<set>/` (lilac-ink, red-blue, textured-print) instead of `pictures/`, and follow `icon-styles/README.md`. A style changes how the diagram looks, never the rules in this skill.
+The default look is `board.css` with `style.md`. When the person asks for another look, use one of the styles in `styles/` (blueprint, brutalist, sketch) and follow `styles/README.md`. When they ask for another icon set, cut the icons you need from that set's sheet, `icon-styles/<set>.webp` (lilac-ink, red-blue, textured-print), using its index `<set>.json`, instead of taking them from `pictures/`. `icon-styles/README.md` shows how. A style changes how the diagram looks, never the rules in this skill.
 
 ## Guided generation
 

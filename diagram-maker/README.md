@@ -45,7 +45,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `pictures/` | People, AI agents, things and places, notification icons |
 | `styles/` | Three more diagram styles: blueprint, brutalist, sketch |
 | `previews/` | The choice panel (`chooser.html`), its preview image, and the two pictures used where a panel can't be shown |
-| `icon-styles/` | Three more icon sets: lilac-ink, red-blue, textured-print |
+| `icon-styles/` | Three more icon sets (lilac-ink, red-blue, textured-print), each one sheet image with an index |
 | `examples/` | Diagrams drawn with the skill, and the gallery of 42 kinds (PDF) |
 
 ## How to use it

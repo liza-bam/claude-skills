@@ -1,6 +1,6 @@
 # Icon styles
 
-Three extra icon sets, each in its own look. Every set has the same 92 icons, with the same groups and file names, so a diagram can switch sets by changing only the folder name: `icon-styles/red-blue/technology/server.webp` and `icon-styles/lilac-ink/technology/server.webp` show the same object.
+Three extra icon sets, each in its own look. Every set has the same 92 icons with the same names, so a diagram can switch sets by changing only the set's name.
 
 | Set | Looks like |
 |---|---|
@@ -8,9 +8,25 @@ Three extra icon sets, each in its own look. Every set has the same 92 icons, wi
 | `red-blue` | Bold outline with flat red and blue |
 | `textured-print` | Warm printed look with grain, teal and terracotta |
 
-The default pictures, in `pictures/`, stay the main set. Use an icon set when the person asks for it or picks it in the gallery.
+The default pictures, in `pictures/`, stay the main set. Use an icon set when the person asks for it or picks it in the panel.
 
-**Size:** these are WebP copies, at most 256 px on their longest side, so the skill stays under Claude's upload limit. Show them up to 128 px on the board: the export at double size then stays sharp. The full-size PNG originals are in `icon-library/` at the top of the repository.
+## How the sets are stored
+
+Each set is one sheet image, `<set>.webp`, with an index, `<set>.json`. Claude only accepts skills of up to 200 files, so the icons can't be separate files here. In the sheet every icon sits in a 256 × 256 cell; the index gives each icon's column and row by its name, for example `"technology/server": [6, 7]`.
+
+Cut out the icons a diagram needs into the board's folder, then use them like any picture:
+
+```python
+import json
+from PIL import Image
+s = "red-blue"
+ix = json.load(open(f"icon-styles/{s}.json")); sheet = Image.open(f"icon-styles/{s}.webp"); c = ix["cell"]
+for name in ["technology/server", "people/barista"]:
+    col, row = ix["icons"][name]
+    sheet.crop((col * c, row * c, (col + 1) * c, (row + 1) * c)).save(name.replace("/", "-") + ".png")
+```
+
+**Size:** show them up to 128 px on the board, so the export at double size stays sharp. The full-size PNG originals are in `icon-library/` at the top of the repository.
 
 ## Icons in every set
 
