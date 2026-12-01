@@ -18,7 +18,7 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 ## Styles and icon sets
 
 - **Four diagram styles:** the default, Blueprint (a technical drawing), Neo-brutalism (thick outlines, hard shadows) and Sketch (drawn by hand). See `styles/README.md`.
-- **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`.
+- **Four icon sets:** the default pictures plus lilac-ink, red-blue and textured-print, 92 icons each with the same names. See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
 
 Ask for them in plain words: "draw it in the blueprint style with the red-blue icons".
 

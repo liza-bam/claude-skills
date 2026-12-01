@@ -12,3 +12,7 @@ Skills I made for Claude, by Sandy Tayts: https://sandy.tayts.com
 - **Claude Code:** copy the skill's folder into `~/.claude/skills/`.
 
 How to use each skill, step by step, is in its own README, for example [Diagram maker: How to use it](diagram-maker/README.md#how-to-use-it).
+
+## Icon library
+
+`icon-library/` holds the full-size PNG originals of the extra icon sets (lilac-ink, red-blue, textured-print), 92 icons each. They stay out of the skill ZIPs, which carry smaller copies.

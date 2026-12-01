@@ -1,6 +1,6 @@
 # Icon styles
 
-Three extra icon sets, each in its own look. Every set has the same 92 icons, with the same groups and file names, so a diagram can switch sets by changing only the folder name: `icon-styles/red-blue/technology/server.png` and `icon-styles/lilac-ink/technology/server.png` show the same object.
+Three extra icon sets, each in its own look. Every set has the same 92 icons, with the same groups and file names, so a diagram can switch sets by changing only the folder name: `icon-styles/red-blue/technology/server.webp` and `icon-styles/lilac-ink/technology/server.webp` show the same object.
 
 | Set | Looks like |
 |---|---|
@@ -10,7 +10,7 @@ Three extra icon sets, each in its own look. Every set has the same 92 icons, wi
 
 The default pictures, in `pictures/`, stay the main set. Use an icon set when the person asks for it or picks it in the gallery.
 
-**Size:** these icons are 96 × 96 PNG. Show them no larger than 96 px on the board, or they blur.
+**Size:** these are WebP copies, at most 256 px on their longest side, so the skill stays under Claude's upload limit. Show them up to 128 px on the board: the export at double size then stays sharp. The full-size PNG originals are in `icon-library/` at the top of the repository.
 
 ## Icons in every set
 
