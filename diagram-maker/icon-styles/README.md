@@ -1,33 +1,30 @@
 # Icon styles
 
-Four icon sets, each in its own look. `default` is the skill's own set; the other three have the same 92 icons with the same names, so a diagram can switch between them by changing only the set's name.
+Four icon sets, each in its own look. Each look in the panel comes with one; the person can change it under Adjust.
 
-| Set | Looks like |
-|---|---|
-| `default` | Hand-drawn ink line with an orange accent: people, AI agents, things and places, notification icons |
-| `lilac-ink` | Black ink line with soft lilac fills |
-| `red-blue` | Bold outline with flat red and blue |
-| `textured-print` | Warm printed look with grain, teal and terracotta |
+| Set | Looks like | Comes with |
+|---|---|---|
+| `default` | Hand-drawn ink line with an orange accent: people, AI agents, things and places, notification icons | Default |
+| `simple` | Plain outline icons, one colour: Material Symbols, 3,945 icons | Blueprint |
+| `red-blue` | Bold outline with flat red and blue | Neo-brutalism |
+| `textured-print` | Warm printed look with grain, teal and terracotta | Print |
 
-Use `default` unless the person asks for another set or picks one in the panel. The robot (`agents/agent`) and the notification icons come from `default` whatever the set.
+The robot (`agents/agent`) and the notification icons come from `default` whatever the set.
 
-## How the sets are stored
+## Getting icons
 
-Each set is one sheet image, `<set>.webp`, with an index, `<set>.json`. Claude only accepts skills of up to 200 files, so the icons can't be separate files here. In the sheet every icon sits in a 256 × 256 cell; the index gives each icon's column and row by its name, for example `"technology/server": [6, 7]`.
+Run `icons.py` in the board's folder; it writes each icon there, then use it like any picture:
 
-Cut out the icons a diagram needs into the board's folder, then use them like any picture:
-
-```python
-import json
-from PIL import Image
-s = "red-blue"
-ix = json.load(open(f"icon-styles/{s}.json")); sheet = Image.open(f"icon-styles/{s}.webp"); c = ix["cell"]
-for name in ["technology/server", "people/barista"]:
-    col, row = ix["icons"][name]
-    sheet.crop((col * c, row * c, (col + 1) * c, (row + 1) * c)).save(name.replace("/", "-") + ".png")
+```
+python3 icons.py default people/guest-booking things/website     # PNG
+python3 icons.py red-blue people/barista technology/server       # PNG
+python3 icons.py simple person storefront mobile_3               # SVG in the ink colour; --color "#hex" for another
+python3 icons.py simple --find phone                             # names that contain a word
 ```
 
-**Size:** show them up to 128 px on the board, so the export at double size stays sharp. The originals are in `icon-library/` at the top of the repository: SVGs for `default`, full-size PNGs for the others.
+`default`, `red-blue` and `textured-print` are each one sheet image (`<set>.webp`, 256 px cells) with an index (`<set>.json`): Claude accepts skills of up to 200 files, so the icons can't be separate files. `red-blue` and `textured-print` have the same 92 icons under the same names. `simple` is `simple.json`: the SVG outline of every Material Symbols icon (outlined, weight 400) by its Material name. Material Symbols are by Google, under the Apache License 2.0 (`LICENSE-material-symbols.txt`).
+
+**Size:** show the sheet icons up to 128 px on the board, so the export at double size stays sharp; `simple` icons are vectors and stay sharp at any size. The originals of the sheet sets are in `icon-library/` at the top of the repository.
 
 ## Icons in the default set
 
@@ -39,7 +36,7 @@ for name in ["technology/server", "people/barista"]:
 
 **notifications** (9): alert, error, heads up, information, manual action, notification bell, question, success checkbox, success
 
-## Icons in the other three sets
+## Icons in red-blue and textured-print
 
 **commerce** (12): card terminal, coffee cup, contract, credit card, megaphone, parcel, pickup shelf, price tag, receipt, shopping bag, shopping cart, tablet pos
 

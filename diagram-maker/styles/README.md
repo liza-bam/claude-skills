@@ -6,6 +6,7 @@ The default style is in `board.css` and `style.md`. Each folder here is another 
 |---|---|---|
 | default | Clean cards, soft blue-grey lanes, Inter type | Most diagrams |
 | `blueprint` | An engineer's drawing on blue paper: a white grid, white lines and words, light cards with rounded corners, arrows with rounded bends, mono headings | Architecture, systems, engineering audiences |
+| `print` | The default board in warm print colours, teal and terracotta, with serif type | Reports, essays, editorial pages |
 | `brutalist` | Thick black outlines, hard offset shadows, light blue-grey lanes, Space Grotesk | Presentations and posts that must stand out |
 
 ## Using a style

@@ -11,20 +11,23 @@ Draws diagrams a reader can retell without help: people with pictures, systems w
 
 Your first reply to a diagram request is the question, never the diagram. Do not draw, plan or research before the person has answered, and read no other file of this skill before the panel is shown: it should appear within seconds.
 
-- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`, a few lines that load the panel from jsDelivr; copy them as they are and change only the `CFG` line: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel also asks for the style, the icons, the font (sans or serif) and two colours (primary and secondary), and sends all the answers back as a message.
-- **Pictures** (no widget): show `previews/styles.png` and `previews/icons.png` (in the Claude app, copy them to the outputs folder and present them) and ask the questions as a short numbered list.
-- **Words** (a terminal): list the three styles and four icon sets in one line each, then ask for sans or serif and for a primary and a secondary colour.
+- **Panel** (where the chat can show an interactive widget, such as Claude's visual widget tool): show `previews/chooser.html`, a few lines that load the panel from jsDelivr; copy them as they are and change only the `CFG` line: the topic and at most three questions this diagram needs, each "one" (pick one) or "many" (pick any), with sensible defaults. The panel offers four looks, each a style, an icon set, a type and two colours that go together, and a folded Adjust row to change the icons, the type or the colours. It sends back the look and only what was adjusted.
+- **Pictures** (no widget): show `previews/styles.png` (the four looks) and `previews/icons.png` (the four icon sets); in the Claude app, copy them to the outputs folder and present them. Ask the questions as a short numbered list.
+- **Words** (a terminal): list the four looks in one line each and say that the icons, the type and the colours can be changed.
 
-Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means style 1, icons 1, sans and the default colours. Keep the choice for the rest of the chat.
+Skip asking only for what the person has already said or chosen in this chat, or when they say "just draw it". "Up to you" means look 1. Keep the choice for the rest of the chat.
 
-| | Style | Icons |
-|---|---|---|
-| 1 | default: `board.css` with `style.md` | `icon-styles/default.webp` |
-| 2 | `styles/blueprint/` | `icon-styles/lilac-ink.webp` |
-| 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
-| 4 | | `icon-styles/textured-print.webp` |
+| Look | Style sheet | Icons | Type | Colours |
+|---|---|---|---|---|
+| 1 Default | `board.css` only | `default` | sans | primary #4a7fd0, secondary #7a8088 |
+| 2 Blueprint | `styles/blueprint/` | `simple` | IBM Plex | its own, on blue paper |
+| 3 Neo-brutalism | `styles/brutalist/` | `red-blue` | Space Grotesk | its own |
+| 4 Print | `styles/print/` | `textured-print` | serif | teal #1f8a8a, terracotta #c0603a |
 
-How to use a style: `styles/README.md`. Font and colours: unless they are sans and the defaults (primary #4a7fd0, secondary #7a8088), run `python3 palette.py --primary … --secondary … [--font serif]` in the board's folder and link the `look.css` it writes after the style. It derives the rest of the palette from the two colours and checks every contrast. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
+Link `board.css`, then the look's style sheet. Get each icon with `python3 icons.py <set> <names>` in the board's folder (`icon-styles/README.md`). Adjusted:
+
+- **icons N**: use that set instead.
+- **font serif / font sans**, **colours primary … and secondary …**: run `python3 palette.py` with them (`--font`, `--primary`, `--secondary`; add `--paper "#1b4c88"` on Blueprint) in the board's folder and link the `look.css` it writes last. It derives the rest of the palette from the two colours and checks every contrast. Colours that were not adjusted are the look's own: give those.
 
 ## 2. Get the facts
 

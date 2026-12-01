@@ -6,7 +6,7 @@ How to build a diagram from this folder so it comes out like the examples in `ex
 
 1. Write the story out before drawing: who, what, in which order, which choices.
 2. Copy `template.html` next to `board.css` and `board.js`; link the chosen style and `look.css` from `palette.py` after `board.css`, in that order. The board is one `div.dg-board` with `position:relative`, a fixed width (the reference board is 2380 × 2100) and a white background.
-3. Cut the icons the diagram needs out of the chosen set's sheet into the same folder (`icon-styles/README.md`). Use them as they are.
+3. Put the icons the diagram needs in the same folder with `python3 icons.py <set> <names>` (`icon-styles/README.md`). Use them as they are.
 
 ## Place
 

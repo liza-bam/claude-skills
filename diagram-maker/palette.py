@@ -9,7 +9,7 @@ Primary colours the people lane, the people arrows and the lane titles; secondar
 and its border. The eight category colours (style.md, Colour coding) start with primary and
 secondary and go on with the fixed order, skipping hues too close to them. Every colour is
 darkened where needed to pass WCAG AA: text 4.5:1, lines 3:1.
---font sans keeps the style's own type; --font serif sets Source Serif 4 for every word on the board.
+--font serif sets Source Serif 4 for every word on the board; --font sans sets Inter Tight and Inter. Leave --font out to keep the style's own type.
 """
 import argparse, colorsys, sys
 
@@ -18,6 +18,7 @@ p.add_argument("--primary", default="#4a7fd0")
 p.add_argument("--secondary", default="#7a8088")
 p.add_argument("--font", choices=["sans", "serif"])
 p.add_argument("--out", default="look.css")
+p.add_argument("--paper", help="the board colour of a dark style, such as Blueprint's #1b4c88")
 a = p.parse_args()
 
 ORDER = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
@@ -54,12 +55,30 @@ def darken_to(c, bg, k):  # same hue, darker, until it reaches contrast k on bg
     return c
 
 
+def lighten_to(c, bg, k):  # same hue, lighter, until it reaches contrast k on a dark bg
+    while contrast(c, bg) < k and c != (255, 255, 255):
+        c = mix(c, (255, 255, 255), 0.95)
+    return c
+
+
 def hue(c):
     h, l, s = colorsys.rgb_to_hls(*[x / 255 for x in c]); return h * 360, s
 
 
 W = (255, 255, 255)
 pri, sec = rgb(a.primary), rgb(a.secondary)
+if a.paper:  # a dark board: the colours go to the arrows and frames, light enough to read on it; the paper stays
+    paper = rgb(a.paper)
+    people, border = lighten_to(pri, paper, 3), lighten_to(sec, paper, 3)
+    css = f"/* Colours from primary {hexc(pri)} and secondary {hexc(sec)} on dark paper {hexc(paper)}, made by palette.py. */\n" + \
+        ('@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap");\n' if a.font == "serif" else "") + \
+        ":root{\n" + f"  --arrow-people:{hexc(people)};\n  --people-blue:{hexc(people)};\n  --lane-system-border:{hexc(border)};\n" + \
+        ('  --font-heading:"Source Serif 4", Georgia, serif;\n  --font-body:"Source Serif 4", Georgia, serif;\n' if a.font == "serif" else "") + "}\n"
+    open(a.out, "w").write(css)
+    print(f"Wrote {a.out}")
+    for what, fg, need in [("people arrows on the paper", people, 3), ("frames on the paper", border, 3)]:
+        print(f"  ok   {what}: {contrast(fg, paper):.1f}:1 (needs {need})")
+    sys.exit()
 lane_people = mix(pri, W, 0.10)
 lane_system = mix(sec, W, 0.08)
 people = darken_to(pri, lane_people, 3)          # people arrows: 3:1 on their lane (and so on white)
@@ -82,7 +101,9 @@ lines = [f"  --people-blue:{hexc(people)};", f"  --people-blue-deep:{hexc(deep)}
 for i, c in enumerate(cats, 1):  # strong hue for stripes and dots, a line colour at 3:1, a light tint
     lines += [f"  --c{i}:{hexc(c)};", f"  --c{i}-line:{hexc(darken_to(c, W, 3))};", f"  --c{i}-tint:{hexc(mix(c, W, 0.14))};"]
 font = ""
-if a.font == "serif":
+if a.font == "sans":  # back to the default sans, as on Print, whose own type is serif
+    lines += ['  --font-heading:"Inter Tight", Inter, sans-serif;', "  --font-body:Inter, sans-serif;"]
+elif a.font == "serif":
     font = '@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700;8..60,800&display=swap");\n'
     lines += ['  --font-heading:"Source Serif 4", Georgia, serif;', '  --font-body:"Source Serif 4", Georgia, serif;']
 

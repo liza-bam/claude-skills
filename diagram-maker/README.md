@@ -17,10 +17,10 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 
 ## Styles and icon sets
 
-- **Three diagram styles:** the default, Blueprint (an engineer's drawing on blue paper) and Neo-brutalism (thick outlines, hard shadows). See `styles/README.md`.
-- **Four icon sets:** the default set (73 icons: people, AI agents, things and places, notification icons) plus lilac-ink, red-blue and textured-print (92 icons each with the same names). See `icon-styles/README.md`. Full-size originals: `icon-library/` at the top of the repository.
+- **Four looks**, each a style, an icon set, a type and two colours that go together: Default; Blueprint (an engineer's drawing on blue paper, simple outline icons); Neo-brutalism (thick outlines, hard shadows, red and blue icons); Print (warm print colours, serif type, textured icons). See `styles/README.md`.
+- **Four icon sets:** the default set (73 hand-drawn icons), simple (3,945 Material Symbols outline icons), red-blue and textured-print (92 icons each). See `icon-styles/README.md`. Full-size originals of the drawn sets: `icon-library/` at the top of the repository.
 
-Before it draws, Claude shows a panel in the chat with the questions your diagram needs, the three styles, the four icon sets, the font and two colours, and a card that shows your choice; press "Draw it". Where the chat can't show a panel, it shows two pictures and you answer with numbers ("2 and 3"). You can also name them in your first message: "draw it in the blueprint style with the red-blue icons".
+Before it draws, Claude shows a panel in the chat with the questions your diagram needs, the four looks with a folded Adjust row for the icons, the type and the colours, and a card that shows your choice; press "Draw it". Where the chat can't show a panel, it shows two pictures and you answer with numbers ("2 and 3"). You can also name them in your first message: "draw it in the Blueprint look with the red-blue icons".
 
 ## Gallery
 
@@ -46,9 +46,10 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `lessons.md` | Reference examples and the log of corrections |
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |
 | `template.html` | A starting board |
-| `styles/` | Two more diagram styles: blueprint, brutalist |
+| `styles/` | The style sheets of the other looks: blueprint, brutalist, print |
 | `previews/` | The choice panel (`chooser.html`), its preview image, and the two pictures used where a panel can't be shown |
-| `icon-styles/` | The four icon sets (default, lilac-ink, red-blue, textured-print), each one sheet image with an index |
+| `icon-styles/` | The four icon sets (default, simple, red-blue, textured-print) |
+| `icons.py` | Puts the icons a board needs next to it, from any set |
 | `examples/` | Diagrams drawn with the skill; `examples/kinds/` holds one approved board for each of 42 kinds |
 
 ## How to use it
