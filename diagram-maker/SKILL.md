@@ -24,7 +24,7 @@ Skip asking only for what the person has already said or chosen in this chat, or
 | 3 | `styles/brutalist/` | `icon-styles/red-blue.webp` |
 | 4 | `styles/sketch/` | `icon-styles/textured-print.webp` |
 
-How to use a style: `styles/README.md`. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
+A client's brand instead: run `brand.py` with their site, or with their colours and fonts; it writes a style with every contrast checked (`styles/README.md`). How to use a style: `styles/README.md`. How to cut the icons out of a set's sheet: `icon-styles/README.md`.
 
 ## 2. Get the facts
 

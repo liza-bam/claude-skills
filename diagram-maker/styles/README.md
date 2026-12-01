@@ -20,6 +20,17 @@ The default style is in `board.css` and `style.md`. Each folder here is another 
 <svg width="0" height="0" style="position:absolute"><filter id="dg-rough"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
 ```
 
+## A client's brand
+
+`brand.py` makes a style from a brand. Run it in the board's folder:
+
+```
+python3 brand.py acme --url https://acme.com
+python3 brand.py acme --accent "#e4572e" --ink "#1d1d1f" --font-heading "Poppins" --font-body "Inter"
+```
+
+With `--url` it reads the colours people see on the site (text, links, buttons) and its fonts; if the site can't be reached, give the values instead (read them from the site, or ask the person). Any value given wins over the site's. It writes `styles/acme/style.css` next to the board and prints what it took and every contrast it checked (text 4.5:1, lines 3:1); it says so when a contrast is low or a font is not on Google Fonts. The brand's colour becomes the people lane and the people arrows, darkened where needed to pass; its heading font goes on lane and step titles, its text font on cards and labels. Tell the person what was taken from the site.
+
 ## Changing a style
 
 All colours sit at the top of each `style.css` as named values (`--lane-people`, `--lane-system`, `--people-blue`, `--ink`). Change one line and the whole diagram follows. Line width, corner radius and shadow are set the same way.

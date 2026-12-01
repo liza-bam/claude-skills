@@ -41,6 +41,7 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 | `building.md` | How to build, export and check a board |
 | `board.js` | Draws a board's arrows from their two ends and checks the board |
 | `check.py` | Lists a board's problems before it is shown |
+| `brand.py` | Makes a style from a brand's site, or its colours and fonts |
 | `export.py` | Writes a board as PPTX, SVG, PNG and PDF |
 | `lessons.md` | Reference examples and the log of corrections |
 | `board.css`, `tokens.json` | Design tokens and the parts as CSS |
