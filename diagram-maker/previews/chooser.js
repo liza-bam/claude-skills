@@ -1,9 +1,10 @@
 /* Diagram maker: the panel shown in the chat before drawing. Loaded from jsDelivr by previews/chooser.html,
-   which sets window.CFG (the topic and the questions) and holds <div id="dm"></div>.
+   which holds <div id="dm" data-cfg='{...}'> with the topic and the questions. The settings sit on the element,
+   not in a separate script, because the chat host may run inline scripts after this one.
    Layout as approved: questions, then the look (style, icons, font and colours together) and the Adjust
    rows under it, always open; a summary card on the right. Dense. */
 (function () {
-  const CFG = window.CFG, root = document.getElementById('dm');
+  const root = document.getElementById('dm'), CFG = JSON.parse(root.dataset.cfg);
   const SPRITE = document.currentScript.src.replace(/[^/]*$/, '') + 'chooser.webp';  // 1920 x 436: four look previews 480 x 364, then 12 icons 72 px
   const LOOKS = [
     {v: '1', n: 'Default', icons: '1', font: 'sans', c1: '#4a7fd0', c2: '#7a8088'},
