@@ -46,6 +46,8 @@
 .dmw .tag{font-size:12px;padding:2px 7px;border-radius:5px;background:var(--bg-neutral);color:var(--text-secondary)}
 .dmw #go{-webkit-appearance:none;appearance:none;margin:0;width:100%;height:36px;border:none;border-radius:8px;background:var(--fill-primary);color:var(--on-primary);font:inherit;font-size:15px;cursor:pointer}
 .dmw #go:hover{background:var(--fill-primary-hover)}
+.dmw #ex{display:block;margin-top:8px;text-align:center;font-size:13px;color:var(--text-secondary);text-decoration:underline;text-underline-offset:2px}
+.dmw #ex:hover{color:var(--text-primary)}
 .dmw #err{font-size:13px;color:var(--text-danger);margin:4px 0 0}
 .dmw #err:empty{display:none!important}
 @media (max-width:560px){.dmw{grid-template-columns:1fr}}`;
@@ -74,7 +76,7 @@
 <span class="sp big" id="pbig"></span>
 <div class="ir" id="pic"></div>
 <div class="ir"><span class="pal" id="pal"></span><span id="paln"></span></div>
-<div class="meta"><p class="ttl" id="pt"></p><div class="tags" id="ptags"></div><button id="go">Draw it</button><p id="err"></p></div>
+<div class="meta"><p class="ttl" id="pt"></p><div class="tags" id="ptags"></div><button id="go">Draw it</button><a id="ex" target="_blank" rel="noopener">See examples</a><p id="err"></p></div>
 </div></div></div>`;
 
   const $ = (id) => document.getElementById(id), c1 = $('c1'), c2 = $('c2'), ans = {};
@@ -109,6 +111,7 @@
     const first = CFG.questions.find((q) => q.type === 'one');
     $('pt').textContent = CFG.topic + (first ? ': ' + ans[first.id][0].toLowerCase() : '');
     $('pbig').style.backgroundPosition = lookAt(cur.look.v);
+    $('ex').href = 'https://sandy.tayts.com/diagram-examples.html#look-' + ['default', 'blueprint', 'brutalist', 'print'][cur.look.v - 1];
     $('pic').innerHTML = icons(+cur.icons) + `<span>${ICONS[cur.icons]} icons</span>`;
     $('s1').style.background = c1.value; $('s2').style.background = c2.value;
     $('pal').innerHTML = [c1.value, tint(c1.value, .1), c2.value, tint(c2.value, .08)].map((c) => `<i style="background:${c}"></i>`).join('');
