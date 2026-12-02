@@ -125,23 +125,10 @@
   [c1, c2].forEach((c) => c.addEventListener('input', upd));
   $('go').addEventListener('click', () => {
     const empty = CFG.questions.find((q) => !ans[q.id].length);
-    if (empty) { $('err').style.color = ''; $('err').textContent = 'Pick at least one: ' + empty.label.toLowerCase(); return; }
+    if (empty) { $('err').textContent = 'Pick at least one: ' + empty.label.toLowerCase(); return; }
     const ch = changes();
     sendPrompt(CFG.topic + ' diagram: ' + CFG.questions.map((q) => q.label.toLowerCase() + ': ' + ans[q.id].join(', ')).join('; ') +
       `; look ${cur.look.v} (${cur.look.n})` + (ch.length ? '; adjusted: ' + ch.join(', ') : ''));
-  });
-  // See examples: chat widgets may block new tabs. Try a new tab, then ask the host to open the link,
-  // and copy it so it can be pasted if nothing opens.
-  $('ex').addEventListener('click', (e) => {
-    e.preventDefault();
-    const url = $('ex').href;
-    let w = null;
-    try { w = window.open(url, '_blank'); if (w) w.opener = null; } catch (_) {}
-    if (w) return;
-    try { window.parent.postMessage({ jsonrpc: '2.0', id: Date.now(), method: 'ui/open-link', params: { url } }, '*'); } catch (_) {}
-    try { navigator.clipboard.writeText(url); } catch (_) {}
-    $('err').style.color = 'var(--text-secondary)';
-    $('err').textContent = 'Link copied. If no page opened, paste it in your browser.';
   });
   setLook(LOOKS[0]);
 })();
