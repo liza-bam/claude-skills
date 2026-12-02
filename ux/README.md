@@ -8,7 +8,7 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Map the site, current or planned | [site-map](skills/site-map/) |
 | Profiles of each audience | [user-profiles](skills/user-profiles/) |
 | Task priorities by device | [task-priorities](skills/task-priorities/) |
-| Navigation sort | coming next |
+| Card sort for navigation, in FigJam | [navigation-sort](skills/navigation-sort/) |
 | Content table | coming next |
 | Wireframes in code | coming next |
 
