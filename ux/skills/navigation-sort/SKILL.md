@@ -1,6 +1,6 @@
 ---
 name: navigation-sort
-description: Runs card sorts for a product's navigation: a team sort in FigJam, a user sort through a card-sorting tool link, and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
+description: Runs card sorts for a product's navigation: a team sort in FigJam, a user sort through a UXtweak link, and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
 ---
 
 # Navigation sort
@@ -14,8 +14,8 @@ A step in `ux-process`, after `task-priorities`; usable on its own. Follow the s
 | Sort | Who | Where | Why there |
 |---|---|---|---|
 | Team | the team, the client, stakeholders | FigJam, one shared board | Seeing each other's sorts and discussing them is the point. |
-| Users | real people from the audiences | a card-sorting tool, one link (UXtweak by default: its free plan takes 20 cards and 10 responses, shows results for 14 days, no export; kardSort's free plan stops at 10 cards; check the free plan's limits before recommending any tool) | Works on a phone, each person sorts alone without seeing others, the tool counts who finished. |
-| Panel | people who agreed, at the end of an earlier user sort, to take part again | the same card-sorting tool, one link | They already said yes; used for later rounds (a closed sort, navigation checks, wireframe tests). |
+| Users | real people from the audiences | UXtweak, one link | Works on a phone, each person sorts alone without seeing others, UXtweak counts who finished. |
+| Panel | people who agreed, at the end of an earlier user sort, to take part again | UXtweak, one link | They already said yes; used for later rounds (a closed sort, navigation checks, wireframe tests). |
 | Simulated | sorters built from the profiles | FigJam, Analysis page | A baseline when there is nobody yet; always kept apart. |
 
 Users never sort on the shared FigJam board: they would see the others' sorts and the simulated ones, and dragging cards in FigJam on a phone barely works.
@@ -25,7 +25,7 @@ Users never sort on the shared FigJam board: they would see the others' sorts an
 Show one question as a form in the chat, in the form's standard layout (one question per line, nothing placed side by side); where the chat can't show a form, ask it in one line:
 - **Who sorts?** (one or more): Users by link · Panel (only once a panel exists) · Team in FigJam · Simulate.
 
-Nothing else: the FigJam board always goes to the operator's drafts (they move it in Figma if they want), and the end date is set in the card-sorting tool. Everything is in the product's main language until the operator asks for more.
+Nothing else: the FigJam board always goes to the operator's drafts (they move it in Figma if they want), and the end date is set in UXtweak. Everything is in the product's main language until the operator asks for more.
 
 ## Cards
 
@@ -50,20 +50,28 @@ Create one FigJam file where the form says, and record its link in the brief. Tw
 
 **Adding a person:** the operator shares the board in FigJam (Share, then their email). The person duplicates the template, types their name and sorts. Claude keeps no list and sends no emails. Names only: no emails on the board, since everyone on it can read them.
 
-## User sort through a link
+## User sort through a UXtweak link
 
-1. Prepare the study: the cards as a CSV for import, the instruction, and an invitation text the operator can paste anywhere (messenger groups, newsletter, social). The invitation says [date] where the end date goes; the operator fills it in with the date they set in the tool.
-2. Add one optional last question to the study: "Would you help us again with the next version? Leave your email."
-3. The operator creates the study in the tool with their own account; with their OK, Claude can set it up in the browser.
-4. **Adding people** means sending the link. The tool keeps track of who finished.
-5. At the end date the operator downloads the results export and drops it into the chat. The emails of those who agreed to help again go into the client's own system (their CRM or mailing list) as a research panel; Claude keeps none of them.
+UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses per study, 15 responses a month, 1 active study, results visible for 14 days, no export. With more than 20 cards or 10 people, the operator needs a paid plan.
+
+1. **Prepare:** the cards, the instruction, the optional last question, and an invitation text the operator can paste anywhere (messenger groups, newsletter, social). The invitation says [date] where the end date goes.
+2. **The operator signs up** at https://www.uxtweak.com with their own account. With their OK, Claude sets the study up in its own browser; nothing is launched.
+3. **Set up, in this order:**
+   - New study: Card Sorting, Unmoderated, Open.
+   - General: the study name; devices Desktop and Mobile. The operator sets Closing rule, Closing date, and puts the same date in the invitation.
+   - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
+   - Messages: turn on "Privacy information & Consent". Replace the Instructions text with ours (its keyboard select-all doesn't work: select the editor's contents in a script, delete, type, then turn bold off).
+   - Questionnaire: turn on Post-study questions; Q1 is the optional question, single line text, Answer required off. Tick "Questions in this study collect personal data" and pick Q1.
+   - Read every field back after a reload.
+4. **Preview, then launch** only with the operator's yes. **Adding people** means sending the link; UXtweak counts who finished.
+5. **Results:** the free plan has no export, so before day 14 Claude reads each response from Results in the browser into a file. The emails of those who agreed to help again go into the client's own system (their CRM or mailing list) as a research panel; Claude keeps none of them.
 
 **Panel rounds:** a later round sends the link to the panel the client keeps. Offer "Panel" in the form only when the brief records that a panel exists.
 
 ## Read-back and analysis
 
 - **Team:** when the operator says "read the board", read every named copy of the template: which section each card sits in and the section's name. Cards left outside a section count as "not sure". Match cards by key.
-- **Users:** from the tool's export.
+- **Users:** from UXtweak's Results, read in the browser before the 14 days are up.
 - **Analyse in code, each kind of sort separately (simulated, team, users), never added together:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
 - **Write back** to the Analysis page: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then the navigation proposal doc, new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
 
@@ -91,4 +99,9 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Two questions were placed side by side and broke the form's layout. *Standard layout, one question per line.*
 - 2026-12-02 · nonprofit site · The form asked where the board goes and the deadline. *Don't ask what the tool already handles: drafts by default, the end date set in the card-sorting tool.*
 - 2026-12-02 · nonprofit site · First-time users are worth keeping. *End the user sort with an optional "help us again" question; the client keeps the panel.*
-- 2026-12-02 · nonprofit site · kardSort was recommended without checking; its free plan stopped at 10 cards after the operator had signed up. *Before recommending a tool, check its free plan's card, response and results limits against the study.*
+- 2026-12-02 · nonprofit site · kardSort was recommended without checking; its free plan stopped at 10 cards after the operator had signed up. *Check the free plan's limits against the study before recommending a tool.*
+- 2026-12-02 · nonprofit site · Several tools were offered. *One tool for user sorts, UXtweak; no list of alternatives.*
+- 2026-12-02 · nonprofit site · Labels typed one after another ran into a single card in UXtweak. *Press Enter and wait a second before the next label; read the cards back.*
+- 2026-12-02 · nonprofit site · UXtweak's message editor ignored select-all and kept the old text bold. *Select its contents in a script, delete, type, turn bold off, read it back.*
+- 2026-12-02 · nonprofit site · The optional question asks for an email. *Turn on the consent screen and mark the question as personal data.*
+- 2026-12-02 · nonprofit site · UXtweak's free plan has no export and shows results for 14 days. *Read the results in the browser into a file before day 14.*
