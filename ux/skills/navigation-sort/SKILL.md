@@ -15,18 +15,17 @@ A step in `ux-process`, after `task-priorities`; usable on its own. Follow the s
 |---|---|---|---|
 | Team | the team, the client, stakeholders | FigJam, one shared board | Seeing each other's sorts and discussing them is the point. |
 | Users | real people from the audiences | a card-sorting tool, one link (kardSort by default; UXtweak also has a free plan; OptimalSort's free plan stops at 20 cards) | Works on a phone, each person sorts alone without seeing others, the tool counts who finished. |
+| Panel | people who agreed, at the end of an earlier user sort, to take part again | the same card-sorting tool, one link | They already said yes; used for later rounds (a closed sort, navigation checks, wireframe tests). |
 | Simulated | sorters built from the profiles | FigJam, Analysis page | A baseline when there is nobody yet; always kept apart. |
 
 Users never sort on the shared FigJam board: they would see the others' sorts and the simulated ones, and dragging cards in FigJam on a phone barely works.
 
-## Start: one short form
+## Start: one question
 
-Show it as a form in the chat (where the chat can't show one, ask the same in one message). Only:
-- **Who sorts:** Simulate · Team in FigJam · Users by link (any combination).
-- **Where the FigJam board goes:** my drafts, or a team and project.
-- **Deadline:** only when users sort.
+Show one question as a form in the chat, in the form's standard layout (one question per line, nothing placed side by side); where the chat can't show a form, ask it in one line:
+- **Who sorts?** (one or more): Users by link · Panel (only once a panel exists) · Team in FigJam · Simulate.
 
-Nothing else. Everything is in the product's main language until the operator asks for more.
+Nothing else: the FigJam board always goes to the operator's drafts (they move it in Figma if they want), and the end date is set in the card-sorting tool. Everything is in the product's main language until the operator asks for more.
 
 ## Cards
 
@@ -53,10 +52,13 @@ Create one FigJam file where the form says, and record its link in the brief. Tw
 
 ## User sort through a link
 
-1. Prepare the study: the cards as a CSV for import, the instruction, and an invitation text the operator can paste anywhere (messenger groups, newsletter, social).
-2. The operator creates the study in the tool with their own account; with their OK, Claude can set it up in the browser.
-3. **Adding people** means sending the link. The tool keeps track of who finished.
-4. At the deadline the operator downloads the results export and drops it into the chat.
+1. Prepare the study: the cards as a CSV for import, the instruction, and an invitation text the operator can paste anywhere (messenger groups, newsletter, social). The invitation says [date] where the end date goes; the operator fills it in with the date they set in the tool.
+2. Add one optional last question to the study: "Would you help us again with the next version? Leave your email."
+3. The operator creates the study in the tool with their own account; with their OK, Claude can set it up in the browser.
+4. **Adding people** means sending the link. The tool keeps track of who finished.
+5. At the end date the operator downloads the results export and drops it into the chat. The emails of those who agreed to help again go into the client's own system (their CRM or mailing list) as a research panel; Claude keeps none of them.
+
+**Panel rounds:** a later round sends the link to the panel the client keeps. Offer "Panel" in the form only when the brief records that a panel exists.
 
 ## Read-back and analysis
 
@@ -70,7 +72,8 @@ Create one FigJam file where the form says, and record its link in the brief. Tw
 Run with the shared checks in `ux-process`:
 - At most about 20 cards, the same set in every sort, each from a profile's main task; dropped items listed with reasons.
 - Every card in FigJam carries a key; the template and every named copy hold the full set.
-- No emails collected or sent by Claude; no emails on the board.
+- The form asked only who sorts.
+- No emails collected, stored or sent by Claude; no emails on the board; panel emails stay in the client's system.
 - Read-back counts add up: in each copy, sorted plus "not sure" equals the number of cards.
 - Simulated, team and user sorts are analysed separately; simulated results are labelled "simulated".
 - Each simulated sorter sorted alone, described from the profile only.
@@ -85,3 +88,6 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Users were going to sort on the shared board. *They'd see others' sorts and can't drag cards on a phone: users sort through a card-sorting tool's link.*
 - 2026-12-02 · nonprofit site · 38 cards were drawn from every item on the site. *Cards come from the profiles' main tasks, about 20 at most.*
 - 2026-12-02 · nonprofit site · Languages were added to the first form. *One language until the operator asks for more.*
+- 2026-12-02 · nonprofit site · Two questions were placed side by side and broke the form's layout. *Standard layout, one question per line.*
+- 2026-12-02 · nonprofit site · The form asked where the board goes and the deadline. *Don't ask what the tool already handles: drafts by default, the end date set in the card-sorting tool.*
+- 2026-12-02 · nonprofit site · First-time users are worth keeping. *End the user sort with an optional "help us again" question; the client keeps the panel.*
