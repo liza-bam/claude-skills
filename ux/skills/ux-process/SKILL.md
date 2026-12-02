@@ -41,6 +41,22 @@ Add a recipe here when a new kind of project comes up. Wireframes always come af
 - **Build templates, not one-offs.** Theme, data and layout are kept apart so the next client changes data and theme only.
 - **Open links in Claude's own built-in browser**, not Sandy's Chrome.
 
+## Checks before handing over
+
+Every step ends with a review before Sandy sees its output.
+
+- **Who reviews:** a separate agent that did not do the work (a fresh subagent), given the output, its sources (product pages, content table, profiles), the shared checks below and the step's own checks. Where no subagent can be started, reread the output line by line against the list as an outsider would, and say the review was done by the same agent.
+- **What it returns:** each failed check, with the line and the fix. Fix them all, rerun the failed checks, then hand over and say in one line what the review caught.
+- **Shared checks:**
+  1. Product text is word for word; short versions only shorten, never swap a word.
+  2. No invented facts: every number, name, price and date has a source; every gap is a [to confirm] placeholder on the questions list.
+  3. Assumptions are marked as assumptions and listed as open questions.
+  4. Audiences and facts are not narrowed or widened beyond the source (country, nationality, region, who is served).
+  5. Sources say how they were read: opened, or seen in search results only.
+  6. Tools are named exactly.
+  7. Nothing that goes to the public repository names a client.
+- **When Sandy catches a miss** the review didn't, add it to that step's checks, or to the shared checks if it holds for every step.
+
 ## 4. Project files
 
 Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Keep them in the claude.ai Project of the client, under `ux/`, and keep `ux/brief.md` current: it lists every file and link below.

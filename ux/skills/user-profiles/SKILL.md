@@ -26,6 +26,14 @@ A step in `ux-process`; usable on its own. Follow the shared rules in `ux-proces
 
 End with the doc and the board, the open questions, and the next step from the recipe.
 
+## Checks before handing over
+
+Run with the shared checks in `ux-process`:
+- The breadth of each audience was confirmed with Sandy before research.
+- Every number has a source link that was opened.
+- No invented names or values; "offered today" is word for word from the product.
+- Every profile has the same headings in the same order.
+
 ## Lessons
 
 - 2026-12-02 · nonprofit site · "It is not necessarily Ukrainian" and "there can be other support seekers". *Confirm the breadth of each audience before researching it.*

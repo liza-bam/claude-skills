@@ -44,6 +44,15 @@ Run `diagram-maker`'s checks and send all four files. Then, in the reply, list w
 
 When Sandy points out a wrong fact on the map, check it and correct it without asking first.
 
+## Checks before handing over
+
+Run with the shared checks in `ux-process`:
+- Every page of the inventory is on the map, no more and no fewer.
+- Every button's destination was checked by following it; each broken link was checked twice.
+- Every page called "live, but not linked" was checked against the outside entry points.
+- Every logo is real; every substitute is named in the reply.
+- The legend lists every mark used on the map, and nothing else.
+
 ## Lessons
 
 - 2026-12-02 · nonprofit site · The first map read each page's own links one level deep and missed pages. *Crawl the whole site, every level, sitemap.xml, hidden sections, pop-ups and the outside pages that link back.*

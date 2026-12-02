@@ -29,6 +29,15 @@ Step 1 of most recipes in `ux-process`; usable on its own. Follow the shared rul
 
 End with what was collected, the questions for the client, and the next step from the recipe.
 
+## Checks before handing over
+
+Run with the shared checks in `ux-process`:
+- Every page from the menu, footer, `sitemap.xml` and every link is in the inventory; the count is stated.
+- Every language version is collected; untranslated blocks are marked.
+- Script-rendered content and pop-ups are captured: the live page and the parsed HTML were both read.
+- Each fact is noted with the page it appears on; inconsistent facts are listed as findings.
+- The content table has one row per block per language, and each Full text matches the page exactly.
+
 ## Lessons
 
 - 2026-12-02 · nonprofit site · A fetch summary said a page listed no volunteer roles; the live page had eight. *Script-rendered content needs the live page.*
