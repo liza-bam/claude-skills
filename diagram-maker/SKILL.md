@@ -56,6 +56,7 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 ## 5. Correct
 
 - Do exactly what was asked and nothing else: no growing the board, no restyling neighbours, no fixing other things on the way.
+- One exception: when a fact on the board turns out wrong, correct it without asking, and say what was corrected.
 - "A bit wider" means wider, not taller. An example shown on one element applies to all similar elements, evenly.
 - If a change runs into a limit (doesn't fit, would overlap), say so and ask.
 - If the person edited the board by hand, read the file again first and keep their edits.
