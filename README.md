@@ -12,7 +12,7 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [site-map](ux/skills/site-map/) | Draws a site map, current or planned, with diagram-maker: every page, what is on it, where every button leads. |
 | | [user-profiles](ux/skills/user-profiles/) | Researches each audience and writes profiles, then a profiles board with diagram-maker. |
 | | [task-priorities](ux/skills/task-priorities/) | Lists each audience's tasks on phone, tablet and desktop and turns them into page-by-page rules for three breakpoints. |
-| | [navigation-sort](ux/skills/navigation-sort/) | Runs a card sort in FigJam: hypothesis sorts, an area per participant, invitations, read-back, proposed categories and labels. |
+| | [navigation-sort](ux/skills/navigation-sort/) | Runs a card sort in FigJam with real or simulated participants: an area per sorter, invitations, read-back, proposed categories and labels. |
 
 The UX family is new and still growing: content table and wireframes come next. Its skills use diagram-maker for their pictures, so install both families.
 
