@@ -7,7 +7,7 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Collect what exists | [product-audit](skills/product-audit/) |
 | Map the site, current or planned | [site-map](skills/site-map/) |
 | Profiles of each audience | [user-profiles](skills/user-profiles/) |
-| Task priorities by device | coming next |
+| Task priorities by device | [task-priorities](skills/task-priorities/) |
 | Navigation sort | coming next |
 | Content table | coming next |
 | Wireframes in code | coming next |
