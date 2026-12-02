@@ -1,0 +1,8 @@
+{
+  "name": "sandy-tayts-skills",
+  "owner": {"name": "Sandy Tayts", "url": "https://sandy.tayts.com"},
+  "plugins": [
+    {"name": "diagrams", "source": "./diagrams", "description": "Diagram maker: explanatory diagrams with real pictures instead of boxes, learning from every correction."},
+    {"name": "ux", "source": "./ux", "description": "UX process: product audit, site map, user profiles and the steps that follow, from research to wireframes in code."}
+  ]
+}

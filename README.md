@@ -2,21 +2,33 @@
 
 Skills I made for Claude, by Sandy Tayts: https://sandy.tayts.com
 
-| Skill | What it does |
-| --- | --- |
-| [Diagram maker](diagram-maker/) | Draws explanatory diagrams (service blueprints, flows, system maps, problem-to-decision maps) with real pictures instead of boxes, and learns from every correction. |
+They come in families. Each family is a folder with its skills under `skills/`, and each skill is a folder you can install on its own.
+
+| Family | Skill | What it does |
+| --- | --- | --- |
+| [Diagrams](diagrams/) | [diagram-maker](diagrams/skills/diagram-maker/) | Draws explanatory diagrams (service blueprints, flows, system maps, problem-to-decision maps) with real pictures instead of boxes, and learns from every correction. |
+| [UX](ux/) | [ux-process](ux/skills/ux-process/) | Runs a UX project (redesign, new site, new feature): picks the recipe, keeps the shared rules and files, proposes the steps one at a time. |
+| | [product-audit](ux/skills/product-audit/) | Collects what already exists: every page, all text word for word in every language, forms, services, broken links, analytics, the brief. |
+| | [site-map](ux/skills/site-map/) | Draws a site map, current or planned, with diagram-maker: every page, what is on it, where every button leads. |
+| | [user-profiles](ux/skills/user-profiles/) | Researches each audience and writes profiles, then a profiles board with diagram-maker. |
+
+The UX family is new and still growing: task priorities, navigation sort, content table and wireframes come next. Its skills use diagram-maker for their pictures, so install both families.
 
 ## Install a skill
 
-- **Claude app:** download the skill's ZIP. The ZIPs sit at the top of this repository; for Diagram maker it's https://github.com/liza-bam/claude-skills/raw/main/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP.
-- **Claude Code:** copy the skill's folder into `~/.claude/skills/`.
+- **Claude app:** download the skill's ZIP from the [skills release](https://github.com/liza-bam/claude-skills/releases/tag/skills), for example https://github.com/liza-bam/claude-skills/releases/download/skills/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP.
+- **Claude Code:** add this repository as a plugin marketplace and install a family:
+  ```
+  /plugin marketplace add liza-bam/claude-skills
+  /plugin install diagrams@sandy-tayts-skills
+  /plugin install ux@sandy-tayts-skills
+  ```
+  Or copy one skill's folder into `~/.claude/skills/`.
 
-How to use each skill, step by step, is in its own README, for example [Diagram maker: How to use it](diagram-maker/README.md#how-to-use-it).
+How to use each skill is in its own folder, for example [Diagram maker: How to use it](diagrams/skills/diagram-maker/README.md#how-to-use-it).
 
-## Gallery
+## How this repository works
 
-`gallery/` holds a PDF with one diagram of each of 42 kinds drawn with Diagram maker: https://github.com/liza-bam/claude-skills/blob/main/gallery/diagram-gallery-2026-11-30.pdf. It stays out of the skill ZIP.
-
-## Icon library
-
-`icon-library/` holds the originals of the drawn icon sets: the default set as SVGs with a description of each picture, and lilac-ink, red-blue and textured-print as full-size PNGs, 92 icons each. Lilac-ink is no longer in the skill; the simple set in the skill is Material Symbols. They stay out of the skill ZIPs, which carry each set as one sheet.
+- **ZIPs are built, not stored.** On every push to `main`, a GitHub Action runs `make-zips.sh` and uploads one ZIP per skill to the `skills` release. To build them locally: `sh make-zips.sh` (they land in `dist/`, which git ignores).
+- **Each skill keeps a `CHANGELOG.md`** and its own lessons. Lessons describe clients without naming them.
+- **Outside the skills:** `diagrams/gallery/` holds a PDF with one diagram of each of 42 kinds drawn with Diagram maker (https://github.com/liza-bam/claude-skills/blob/main/diagrams/gallery/diagram-gallery-2026-11-30.pdf). `diagrams/icon-library/` holds the originals of the drawn icon sets: the default set as SVGs with a description of each picture, and lilac-ink, red-blue and textured-print as full-size PNGs, 92 icons each. Lilac-ink is no longer in the skill; the simple set in the skill is Material Symbols. They stay out of the skill ZIPs, which carry each set as one sheet.

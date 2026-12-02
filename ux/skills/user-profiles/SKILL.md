@@ -1,0 +1,32 @@
+---
+name: user-profiles
+description: Researches each audience of a product and writes profiles (who they are, numbers with sources, what the page must answer, what stops them, what makes them act, what is offered today), then a profiles board via diagram-maker.
+---
+
+# User profiles
+
+A step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
+
+**In:** the audiences the client names, `ux/brief.md` and the content table if they exist. **Out:** a profiles doc (Claude Docs) and a profiles board (`diagram-maker`).
+
+## Steps
+
+1. **Confirm the audiences first.** Write each audience in one line and check it with Sandy before research. Don't narrow an audience to its most visible group: a support service's seekers may come from many countries, and not only newcomers but anyone in a hard stretch (job loss, burnout, people who can't pay for therapy).
+2. **Research each audience separately**, with web search and real sources: who they are, what they need, what stops them, how they look for help, which device. Prefer surveys and studies with numbers (KFF, APA, Give.org, M+R Benchmarks); open each page you take a number from.
+3. **Read the product for each audience**: what it offers them today, word for word, and what is missing.
+4. **Write the profiles doc**, one section per profile, same headings in the same order:
+   - who they are (bullets, no invented names);
+   - what the research says (numbers with source links);
+   - questions the page must answer without a click (numbered);
+   - what stops them;
+   - what makes them act;
+   - what the product offers them today (a table where there are several services).
+   Then one table: what each profile needs on each page. Then sources. No invented values: an amount or a count not in a source is left out or marked [to confirm].
+5. **Profiles board** with `diagram-maker`: the profiles side by side, the same rows for each (who, numbers, path from arrival to action with its choices as diamonds, page must answer, stops them, makes them act, offered today), a legend and the sources in the caption. Use the diagram style saved in the brief.
+
+End with the doc and the board, the open questions, and the next step from the recipe.
+
+## Lessons
+
+- 2026-12-02 · nonprofit site · "It is not necessarily Ukrainian" and "there can be other support seekers". *Confirm the breadth of each audience before researching it.*
+- 2026-12-02 · nonprofit site · Profiles were written before the site's own text was collected, so they missed detail the site already had. *Run product-audit first when a product exists.*

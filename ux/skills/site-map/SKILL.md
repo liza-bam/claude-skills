@@ -1,0 +1,52 @@
+---
+name: site-map
+description: Draws a site map with diagram-maker: every page of a current site (crawled to the last level) or of a planned one, what is on each page, where every button leads, outside services, unlinked pages and broken links.
+---
+
+# Site map
+
+A step in `ux-process`, called by `product-audit` (the current site) and `navigation-sort` (the planned site); usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in `ux/brief.md`), and follow its rules. This skill decides what goes on the map.
+
+**In:** a URL (current site), or the navigation from `navigation-sort` (planned site). **Out:** the map in four files from `diagram-maker` (PPTX, SVG, PNG, PDF), linked in the brief.
+
+## 1. Inventory: crawl the whole site, every level
+
+In the built-in browser, before drawing anything:
+
+- Every page from the menu, header and footer, every link on every page (follow them all, not one level), and `sitemap.xml`.
+- What each page holds, in page order: headings, buttons and text links with their exact labels and where they lead, forms with their fields, embedded calendars and booking, filters, pop-ups and hidden sections (parse the HTML, not only what shows).
+- Every outside service the site sends people to or shows inside its pages (booking, payments, calendars, social), and the pages on those services that link back to the site.
+- Every language version.
+- Pages that are live but that no link on the site leads to. Before calling one unlinked, check the outside entry points too (booking pages, social bios). Say it plainly: "live, but no link on the site leads to it".
+- Broken links: the button, the page it sits on, and the address it leads to.
+
+A planned site: the inventory is the navigation and page list from `navigation-sort`, with what each page will hold from the content table.
+
+## 2. What the map shows
+
+- **Home on top, the menu below it as a tree** of lines: a page and the pages in its menu.
+- **One card per page:** its picture, its name, its address. Under it, what is on the page in page order, one row each:
+  - heading;
+  - button (as a button) and text link, each with where it leads: the page name, or the outside address marked as another site;
+  - embedded calendar or booking, with the service's logo;
+  - form, with its fields in one line;
+  - a short note where needed ("6 team profiles, each in a pop-up").
+- **What is on every page** (header, footer: contacts, socials, partners, newsletter, legal pages) once, in its own band, not repeated on every card.
+- **Live, but not linked:** a separate lane with those pages, each with its address.
+- **Broken:** the red cross on the button that leads nowhere, with the missing address.
+- **Outside services with their real logos** (from the `simple-icons` npm package or the brand kit). When a logo can't be found, use the closest icon from the set and say which.
+- **Legend:** every kind of row, line, mark and logo used, and nothing else.
+- **Caption:** what is drawn, how many pages, the date it was checked, and for a planned map that it is a plan.
+
+## 3. After drawing
+
+Run `diagram-maker`'s checks and send all four files. Then, in the reply, list what needs fixing (broken links, unlinked copies and drafts, placeholder pages) and what was substituted. Add the findings to the brief.
+
+When Sandy points out a wrong fact on the map, check it and correct it without asking first.
+
+## Lessons
+
+- 2026-12-02 · nonprofit site · The first map read each page's own links one level deep and missed pages. *Crawl the whole site, every level, sitemap.xml, hidden sections, pop-ups and the outside pages that link back.*
+- 2026-12-02 · nonprofit site · "What do you mean not connected??" *Say "live, but no link on the site leads to it", and check outside entry points before saying it.*
+- 2026-12-02 · nonprofit site · Asking before correcting a wrong fact wasted a round. *Correct it, then say what changed.*
+- 2026-12-02 · nonprofit site · A booking service's logo couldn't be found; a stopwatch icon stood in. *Name every substitute in the reply.*

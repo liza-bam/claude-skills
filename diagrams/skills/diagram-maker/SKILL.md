@@ -67,7 +67,7 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 - After every correction, add a line to the Log in `lessons.md`: date, kind, the rule in the person's words, and in italics why. If the folder can't be written to (as in the Claude app), give the person the line to add.
 - When a rule holds for every diagram, move it into `style.md`, `components.md`, `kinds.md` or `building.md` and take it out of the log, so each rule lives in one place.
 - After an approval ("this is good"), add the diagram to Reference examples in `lessons.md`, its layout to `kinds.md` if the kind is new, and any new part to `components.md`.
-- New icons: add the original to `icon-library/<set>/` in the repository, then rebuild that set's sheet and index in `icon-styles/`. Keep the skill under 200 files and 30 MB.
+- New icons: add the original to `diagrams/icon-library/<set>/` in the repository, then rebuild that set's sheet and index in `icon-styles/`. Keep the skill under 200 files and 30 MB.
 
 ## On a page
 

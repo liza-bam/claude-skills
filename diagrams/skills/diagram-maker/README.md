@@ -2,7 +2,7 @@
 
 A Claude skill that draws explanatory diagrams in my style and learns from every correction. By Sandy Tayts, UX, product and service designer: https://sandy.tayts.com
 
-**Download the skill:** https://github.com/liza-bam/claude-skills/raw/main/diagram-maker.zip
+**Download the skill:** https://github.com/liza-bam/claude-skills/releases/download/skills/diagram-maker.zip
 
 ![A bad update · 2026: a swimlane story drawn with this skill](examples/swimlane-a-bad-update-2026.webp)
 
@@ -18,13 +18,13 @@ Service blueprints, flows, system maps, architecture with checks, problem-to-dec
 ## Styles and icon sets
 
 - **Four looks**, each a style, an icon set, a type and two colours that go together: Default; Blueprint (an engineer's drawing on blue paper, simple outline icons); Neo-brutalism (thick outlines, hard shadows, red and blue icons); Print (warm print colours, serif type, textured icons). See `styles/README.md`.
-- **Four icon sets:** the default set (73 hand-drawn icons), simple (3,945 Material Symbols outline icons), red-blue and textured-print (92 icons each). See `icon-styles/README.md`. Full-size originals of the drawn sets: `icon-library/` at the top of the repository.
+- **Four icon sets:** the default set (73 hand-drawn icons), simple (3,945 Material Symbols outline icons), red-blue and textured-print (92 icons each). See `icon-styles/README.md`. Full-size originals of the drawn sets: `diagrams/icon-library/` in the repository.
 
 Before it draws, Claude shows a panel in the chat with the questions your diagram needs, the four looks with a folded Adjust row for the icons, the type and the colours, and a card that shows your choice; press "Draw it". Where the chat can't show a panel, it shows two pictures and you answer with numbers ("2 and 3"). You can also name them in your first message: "draw it in the Blueprint look with the red-blue icons".
 
 ## Gallery
 
-The gallery (https://github.com/liza-bam/claude-skills/blob/main/gallery/diagram-gallery-2026-11-30.pdf) shows one diagram of each of 42 kinds drawn with this skill: swimlanes, service blueprints, journey maps, sequences, state diagrams, org charts, decision trees, timelines, Gantt charts, matrices, Venn diagrams, mind maps, Sankey diagrams, heatmaps, storyboards, exploded views and more.
+The gallery (https://github.com/liza-bam/claude-skills/blob/main/diagrams/gallery/diagram-gallery-2026-11-30.pdf) shows one diagram of each of 42 kinds drawn with this skill: swimlanes, service blueprints, journey maps, sequences, state diagrams, org charts, decision trees, timelines, Gantt charts, matrices, Venn diagrams, mind maps, Sankey diagrams, heatmaps, storyboards, exploded views and more.
 
 ## How it learns
 
@@ -56,8 +56,8 @@ The skill keeps its own rules in `lessons.md`. When you correct a diagram, Claud
 
 ### 1. Install
 
-- **Claude app (web, desktop):** code execution must be on in Settings > Capabilities. Download `diagram-maker.zip`: https://github.com/liza-bam/claude-skills/raw/main/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. If you already have a skill called diagram-maker, turn it off first so the two don't mix.
-- **Claude Code:** copy the `diagram-maker` folder into `~/.claude/skills/` (for all projects) or into `.claude/skills/` inside one project.
+- **Claude app (web, desktop):** code execution must be on in Settings > Capabilities. Download `diagram-maker.zip`: https://github.com/liza-bam/claude-skills/releases/download/skills/diagram-maker.zip. In Claude, go to Customize > Skills, click +, then Create skill > Upload a skill, and choose the ZIP. If you already have a skill called diagram-maker, turn it off first so the two don't mix.
+- **Claude Code:** `/plugin marketplace add liza-bam/claude-skills`, then `/plugin install diagrams@sandy-tayts-skills`. Or copy the `diagram-maker` folder into `~/.claude/skills/` (for all projects) or into `.claude/skills/` inside one project.
 
 ### 2. Ask for a diagram
 
@@ -85,7 +85,7 @@ When you like a diagram, say so. Claude adds it to the reference examples in `le
 
 ### 5. Add your own icons
 
-Put the new icon (SVG or PNG, cropped tight, plainly named) into its set's folder in `icon-library/`, then rebuild that set's sheet and index in `icon-styles/`.
+Put the new icon (SVG or PNG, cropped tight, plainly named) into its set's folder in `diagrams/icon-library/`, then rebuild that set's sheet and index in `icon-styles/`.
 
 ### Update to a newer version
 

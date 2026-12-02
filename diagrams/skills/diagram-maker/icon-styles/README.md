@@ -24,7 +24,7 @@ python3 icons.py simple --find phone                             # names that co
 
 `default`, `red-blue` and `textured-print` are each one sheet image (`<set>.webp`, 256 px cells) with an index (`<set>.json`): Claude accepts skills of up to 200 files, so the icons can't be separate files. `red-blue` and `textured-print` have the same 92 icons under the same names. `simple` is `simple.json`: the SVG outline of every Material Symbols icon (outlined, weight 400) by its Material name. Material Symbols are by Google, under the Apache License 2.0 (`LICENSE-material-symbols.txt`).
 
-**Size:** show the sheet icons up to 128 px on the board, so the export at double size stays sharp; `simple` icons are vectors and stay sharp at any size. The originals of the sheet sets are in `icon-library/` at the top of the repository.
+**Size:** show the sheet icons up to 128 px on the board, so the export at double size stays sharp; `simple` icons are vectors and stay sharp at any size. The originals of the sheet sets are in `diagrams/icon-library/` in the repository.
 
 ## Icons in the default set
 

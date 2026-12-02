@@ -1,0 +1,15 @@
+# UX
+
+A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the recipe for the project and proposes the steps one at a time.
+
+| Step | Skill |
+| --- | --- |
+| Collect what exists | [product-audit](skills/product-audit/) |
+| Map the site, current or planned | [site-map](skills/site-map/) |
+| Profiles of each audience | [user-profiles](skills/user-profiles/) |
+| Task priorities by device | coming next |
+| Navigation sort | coming next |
+| Content table | coming next |
+| Wireframes in code | coming next |
+
+Pictures come from [diagram-maker](../diagrams/skills/diagram-maker/).
