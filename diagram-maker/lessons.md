@@ -23,3 +23,5 @@ New corrections go here, one line each: date · kind · the rule, in the person'
 
 The 53 corrections made from 2026-11-28 to 2026-12-01, and the rules from drawing the 42 kinds on 2026-11-30, are already folded into those files.
 - 2026-12-01 · panel · The chat restyles native form controls. Draw the control yourself (a colour circle, a button) and lay the native input over it, invisible and filling the tile. *The colour inputs came out as stretched ovals with the words squeezed.*
+- 2026-12-02 · site map · Crawl the whole site, every level, before drawing: follow every link from every page (sitemap.xml included), the hidden sections and pop-ups, and the booking and social pages that link back. *The first map only read each page's own links, one level deep.*
+- 2026-12-02 · all kinds · When a fact on the board turns out wrong, correct it without asking. *Asking first wasted a round.*
