@@ -14,7 +14,7 @@ A step in `ux-process`, after `task-priorities`; usable on its own. Follow the s
 | Sort | Who | Where | Why there |
 |---|---|---|---|
 | Team | the team, the client, stakeholders | FigJam, one shared board | Seeing each other's sorts and discussing them is the point. |
-| Users | real people from the audiences | a card-sorting tool, one link (kardSort by default; UXtweak also has a free plan; OptimalSort's free plan stops at 20 cards) | Works on a phone, each person sorts alone without seeing others, the tool counts who finished. |
+| Users | real people from the audiences | a card-sorting tool, one link (UXtweak by default: its free plan takes 20 cards and 10 responses, shows results for 14 days, no export; kardSort's free plan stops at 10 cards; check the free plan's limits before recommending any tool) | Works on a phone, each person sorts alone without seeing others, the tool counts who finished. |
 | Panel | people who agreed, at the end of an earlier user sort, to take part again | the same card-sorting tool, one link | They already said yes; used for later rounds (a closed sort, navigation checks, wireframe tests). |
 | Simulated | sorters built from the profiles | FigJam, Analysis page | A baseline when there is nobody yet; always kept apart. |
 
@@ -91,3 +91,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Two questions were placed side by side and broke the form's layout. *Standard layout, one question per line.*
 - 2026-12-02 · nonprofit site · The form asked where the board goes and the deadline. *Don't ask what the tool already handles: drafts by default, the end date set in the card-sorting tool.*
 - 2026-12-02 · nonprofit site · First-time users are worth keeping. *End the user sort with an optional "help us again" question; the client keeps the panel.*
+- 2026-12-02 · nonprofit site · kardSort was recommended without checking; its free plan stopped at 10 cards after the operator had signed up. *Before recommending a tool, check its free plan's card, response and results limits against the study.*
