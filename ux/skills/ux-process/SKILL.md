@@ -37,6 +37,8 @@ Add a recipe here when a new kind of project comes up. Wireframes always come af
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
 - **Name tools exactly.** Canva is an app. Canvas is the artboard workspace of Claude Design. Claude Design is the Design artifact type. Code is code. Don't say "canvas" when you mean code, or the reverse.
 - **Wireframes and templates are built in code**, not on a canvas or in Figma, unless Sandy asks otherwise.
+- **Lean by default.** Lists a step makes for people (cards, form questions, options, tasks) come from the profiles' main tasks, as few as do the job; say what was left out and why.
+- **One way per action.** Each thing the operator or a participant does has one way to do it, in the tool they already use.
 - **Build for growth.** Lists that can grow (groups, services, roles) are designed for many more items than exist today (4 groups today: design for 20).
 - **Build templates, not one-offs.** Theme, data and layout are kept apart so the next client changes data and theme only.
 - **Open links in Claude's own built-in browser**, not Sandy's Chrome.
@@ -68,8 +70,7 @@ Every step reads its input from files and writes its output to files, so any ste
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), navigation-sort (planned) | navigation-sort, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | task-priorities, navigation-sort, wireframes |
 | Task × device table | task-priorities | navigation-sort, content-table, wireframes |
-| Participants list `ux/participants.md`: name, email, role, language, area, invited, sorted (the operator adds people) | the operator, kept current by navigation-sort | navigation-sort |
-| Card sort board (FigJam) and navigation proposal (Claude Docs) | navigation-sort | wireframes |
+| Card sorts: FigJam board (team sort, simulated sorters, results), user study link, navigation proposal (Claude Docs) | navigation-sort | wireframes |
 | Wireframe template (code; published page) | wireframes | the client |
 
 ### Content table columns (shared by all steps)

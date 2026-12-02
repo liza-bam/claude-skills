@@ -1,77 +1,87 @@
 ---
 name: navigation-sort
-description: Runs a card sort for a product's navigation in FigJam, with real participants from an editable list, simulated ones built from the profiles, or both: builds the cards and the board, drafts the invitations, reads the board back and turns the sorts into proposed categories and labels.
+description: Runs card sorts for a product's navigation: a team sort in FigJam, a user sort through a card-sorting tool link, and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
 ---
 
 # Navigation sort
 
-A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. The board lives in FigJam, through the Figma connector: load `figma-use` and `figma-use-figjam` before the first `use_figma` call.
+A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. FigJam is reached through the Figma connector: load `figma-use` and `figma-use-figjam` before the first `use_figma` call.
 
-**In:** the content table, the profiles, the task priorities, `ux/brief.md`, and the participants list. **Out:** the FigJam board, a navigation proposal (Claude Docs), new labels proposed in the content table, and the planned site map (`site-map`).
+**In:** the profiles, the task priorities, the content table, `ux/brief.md`. **Out:** the FigJam board, a navigation proposal (Claude Docs), new labels proposed in the content table, and the planned site map (`site-map`).
 
-## Who sorts: real, simulated, or both
+## Three kinds of sort, each in its own place
 
-Ask the operator once, unless the brief already says:
-- **Real people** from the participants list.
-- **Simulated people**, when there is nobody to ask yet: sorters built from the profiles.
-- **Both**: the simulated sorts are the baseline, and real people are added as they come.
+| Sort | Who | Where | Why there |
+|---|---|---|---|
+| Team | the team, the client, stakeholders | FigJam, one shared board | Seeing each other's sorts and discussing them is the point. |
+| Users | real people from the audiences | a card-sorting tool, one link (kardSort by default; UXtweak also has a free plan; OptimalSort's free plan stops at 20 cards) | Works on a phone, each person sorts alone without seeing others, the tool counts who finished. |
+| Simulated | sorters built from the profiles | FigJam, Analysis page | A baseline when there is nobody yet; always kept apart. |
 
-### Simulated sorters
+Users never sort on the shared FigJam board: they would see the others' sorts and the simulated ones, and dragging cards in FigJam on a phone barely works.
 
-- **Who:** one simulated sorter for each distinct kind of person in a profile's "who they are" (for example: newcomer, person who lost a job, IT professional between roles), up to three per profile. Each gets a line saying who they are, their language and their device, all taken from the profile, never invented beyond it.
-- **How:** each sorts on their own, as a separate subagent that sees only their profile slice and the cards: not the product's menu, not the other sorts. They name groups in their own words and language, and leave a card in the pile when that person wouldn't know where it goes.
-- **On the board:** each has an area titled "Simulated: <who>" in a different colour from real people's areas.
-- **In the analysis:** simulated and real sorts are analysed separately and never added together. Simulated agreement shows what the profiles imply, not what people do: every result based on them is labelled "simulated" and stays a hypothesis until real people sort.
-- No invitations or reminders for simulated sorters.
+## Start: one short form
 
-## The participants list
+Show it as a form in the chat (where the chat can't show one, ask the same in one message). Only:
+- **Who sorts:** Simulate · Team in FigJam · Users by link (any combination).
+- **Where the FigJam board goes:** my drafts, or a team and project.
+- **Deadline:** only when users sort.
 
-Whoever runs the skill (the operator) decides who takes part. Keep the list in the project as `ux/participants.md`, one row per person:
+Nothing else. Everything is in the product's main language until the operator asks for more.
 
-| Name | Email | Role | Language | Area on board | Invited | Sorted |
-|---|---|---|---|---|---|---|
-| (operator fills) | (operator fills) | sorts / reviews | en, uk, … | (skill fills) | (skill fills: date) | (skill fills: yes / no) |
+## Cards
 
-- **Sorts**: gets an area on the board and an invitation to sort. **Reviews**: gets the board link to look and comment, no area.
-- The operator adds people by editing the file or by saying so in chat ("add Anna, anna@example.org, sorts, Ukrainian"); write the row for them.
-- **Adding people later:** every run reads the list again, adds an area only for new sorters, and drafts invitations only for rows not yet invited. Existing areas and sent invitations are never touched.
-- If the list is empty and the operator chose real people, ask for it in one short message: names, emails, role, language, the deadline, and whether sorting is on their own time, in a live session, or both. If there is nobody yet, offer the simulated sort.
+**Rule: cards come only from the profiles' main tasks, at most about 20, the same set for every sort.**
 
-## Steps
+The cards come from the profiles' main tasks (the "Main" rows of the task priorities): what each profile looks for first, in the product's own words. At most about 20, and the same set for every sort. Items that are part of another (a sub-group, a waitlist), not live yet, footer links and single roles under a list stay out; list them with the reason in the hand-over.
 
-1. **Cards.** One card per thing people look for: each group, service, page, role and main action, from the content table. A card shows the short label in the product's own words, in every language the brief names (one line each). Aim for 30–60 cards; with more, sort one part of the product at a time and say which.
-2. **Simulated sorts** (when chosen): run each simulated sorter as described above. Give every group they make a one-line note on what in the profile it is based on.
-3. **The board.** Create a FigJam file where the brief says (team and project), else in the operator's drafts, and record its link in the brief. Sections, left to right:
-   - **How to sort**: three short lines in each language. Drag each card into a group. Rename a group, or add one for anything that doesn't fit. Leave a card in the pile if you aren't sure.
-   - **Card pile**: every card once.
-   - **Simulated sorters** (when chosen): one area each, titled "Simulated: <who>", with their groups as named sections and the notes.
-   - **One area per real sorter**, titled with their name: their own copy of the pile and eight empty sections called "New group".
-   - **Results**: empty until the read-back.
-   Every card is a sticky that carries its key in plugin data (`setPluginData('key', …)`), so a renamed or moved card is still recognised.
-4. **Sharing** (real people only). The connector can't change who has access. Ask the operator to set the link to "anyone with the link can edit", or to open a 24-hour open session for people without Figma accounts, and wait for their yes. Offer to do it in the browser with their OK.
-5. **Invitations** (real people only). Draft one email per participant through Gmail, in their language: what the project is, what to do and how long it takes (about 15 minutes), the board link, their area's name, the deadline, and who to ask. Reviewers get a shorter email. Send only after the operator's yes, then write the date in Invited. A live session is a Google Calendar event with the link, sent the same way.
-6. **Reminders.** With a deadline, offer one scheduled task for the day before: read the board, find the sorters whose area still holds the untouched pile, and draft reminders. A scheduled run never sends: it leaves the drafts and reports.
-7. **Read-back** (when the operator says "read the board", or at the deadline). For each area, real and simulated: which section every card sits in, the section's name, and comments. Cards left outside a section count as "not sure". Match cards by their key. Write Sorted = yes for each area that changed.
-8. **Analysis**, in code:
-   - how often each pair of cards ends up in the same group, across the real sorts, and separately across the simulated ones;
-   - clusters of cards that belong together, with each category's agreement;
-   - the labels people actually gave each cluster;
-   - contested cards: split between groups. These need a way in from two sides (for example by topic and by language).
-   Write it back to Results: one section per proposed category with its cards, its agreement and its candidate labels, then a list of contested cards and open decisions.
-9. **Hand over:** the navigation proposal doc, new labels proposed in the content table (marked as new wording for the client to approve), and the planned site map through `site-map`.
+Example (a nonprofit support site, 18 cards): book a call, free consultation, each group, upcoming sessions, before you join, group leaders, emergency number; become a warmline navigator, open roles, join as a partner; make a donation, who we are, the team, partners, contact.
+
+## Simulated sorters
+
+- **Who:** one for each distinct kind of person in a profile's "who they are", up to three per profile, each with a line saying who they are and their device, taken from the profile only.
+- **How:** each sorts alone, as a separate subagent that sees only their profile slice and the cards, not the product's menu and not the other sorts. They name groups in their own words and leave a card unsorted when that person wouldn't know where it goes. Every group gets a one-line note on what in the profile it rests on.
+- **Where:** the Analysis page of the FigJam board, each area titled "Simulated: <who>".
+- Results based on them are labelled "simulated" and stay hypotheses until people sort.
+
+## Team sort in FigJam
+
+Create one FigJam file where the form says, and record its link in the brief. Two pages:
+- **Sort:** three lines of instruction ("Duplicate the Sort here area, type your name, drag each card into a group; rename groups or add one; leave a card where it is if you aren't sure") and one **Sort here** template: a name field, the cards, and eight empty sections called "New group". Every card is a sticky carrying its key in plugin data (`setPluginData('key', …)`).
+- **Analysis:** the simulated sorters, then the results. Ask the operator to share only after the team has sorted if the team shouldn't see the hypotheses first.
+
+**Adding a person:** the operator shares the board in FigJam (Share, then their email). The person duplicates the template, types their name and sorts. Claude keeps no list and sends no emails. Names only: no emails on the board, since everyone on it can read them.
+
+## User sort through a link
+
+1. Prepare the study: the cards as a CSV for import, the instruction, and an invitation text the operator can paste anywhere (messenger groups, newsletter, social).
+2. The operator creates the study in the tool with their own account; with their OK, Claude can set it up in the browser.
+3. **Adding people** means sending the link. The tool keeps track of who finished.
+4. At the deadline the operator downloads the results export and drops it into the chat.
+
+## Read-back and analysis
+
+- **Team:** when the operator says "read the board", read every named copy of the template: which section each card sits in and the section's name. Cards left outside a section count as "not sure". Match cards by key.
+- **Users:** from the tool's export.
+- **Analyse in code, each kind of sort separately (simulated, team, users), never added together:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
+- **Write back** to the Analysis page: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then the navigation proposal doc, new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
 
 ## Checks before handing over
 
 Run with the shared checks in `ux-process`:
-- Every card on the board carries a key; every card of the content table that should be sorted is on the board.
-- Every sorter in the list has an area; every area holds the full pile.
-- No email or invite went out without the operator's yes.
-- Read-back counts add up: in each area, sorted plus "not sure" equals the number of cards.
-- Simulated and real sorts are never mixed in the analysis; every simulated result is labelled "simulated".
-- Each simulated sorter sorted alone, and their description comes from the profile only.
-- The number of real and simulated sorters is stated; with fewer than five real sorters, the result is called indicative only.
+- At most about 20 cards, the same set in every sort, each from a profile's main task; dropped items listed with reasons.
+- Every card in FigJam carries a key; the template and every named copy hold the full set.
+- No emails collected or sent by Claude; no emails on the board.
+- Read-back counts add up: in each copy, sorted plus "not sure" equals the number of cards.
+- Simulated, team and user sorts are analysed separately; simulated results are labelled "simulated".
+- Each simulated sorter sorted alone, described from the profile only.
+- The number of sorters of each kind is stated; with fewer than five users, the user result is called indicative only.
 - Proposed labels come from the words people used, or are marked as ours.
 
 ## Lessons
 
-(none yet)
+- 2026-12-02 · nonprofit site · Claude chose "simulate" itself and skipped the operator's form. *When testing a skill, run it as the operator will see it, from the first step.*
+- 2026-12-02 · nonprofit site · Three ways to add a person (chat, file, rerun) were offered. *One way per action, in the tool the people already use.*
+- 2026-12-02 · nonprofit site · A per-person email list and Gmail drafts made the flow heavy, and emails on a shared board would expose everyone's address. *Let FigJam's Share and the tool's link do the inviting; keep names only.*
+- 2026-12-02 · nonprofit site · Users were going to sort on the shared board. *They'd see others' sorts and can't drag cards on a phone: users sort through a card-sorting tool's link.*
+- 2026-12-02 · nonprofit site · 38 cards were drawn from every item on the site. *Cards come from the profiles' main tasks, about 20 at most.*
+- 2026-12-02 · nonprofit site · Languages were added to the first form. *One language until the operator asks for more.*
