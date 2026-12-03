@@ -20,7 +20,7 @@ In the built-in browser, before drawing anything:
 - Pages that are live but that no link on the site leads to. Before calling one unlinked, check the outside entry points too (booking pages, social bios). Say it plainly: "live, but no link on the site leads to it".
 - Broken links: the button, the page it sits on, and the address it leads to.
 
-A planned site: the inventory is the page list from the navigation proposal, what each page holds in the order task priorities sets, and the entry points from the to-be blueprints. Make it with the process flows: the map says where things are, the flows how each main task moves through them (information architecture and interaction design, one plane: Jesse James Garrett, *The Elements of User Experience*).
+A planned site starts from the user tasks: every Main task gets a place on the map, and no page exists that no task asks for. The inventory is the page list from the navigation proposal, what each page holds in the order task priorities sets, and the entry points from the to-be blueprints. Make it with the process flows: the map says where things are, the flows how each main task moves through them (information architecture and interaction design, one plane: Jesse James Garrett, *The Elements of User Experience*).
 
 ## 2. What the map shows
 
@@ -35,6 +35,7 @@ A planned site: the inventory is the page list from the navigation proposal, wha
 - **Live, but not linked:** a separate lane with those pages, each with its address.
 - **Broken:** the red cross on the button that leads nowhere, with the missing address.
 - **Outside services with their real logos** (from the `simple-icons` npm package or the brand kit). When a logo can't be found, use the closest icon from the set and say which.
+- **Forms, pop-ups and whatever opens in place** go on a second board beside the map: for each, where people open it from, what it holds (fields, sections) and where each button leads.
 - **Legend:** every kind of row, line, mark and logo used, and nothing else.
 - **Caption:** what is drawn, how many pages, the date it was checked, and for a planned map that it is a plan.
 
@@ -60,3 +61,5 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Asking before correcting a wrong fact wasted a round. *Correct it, then say what changed.*
 - 2026-12-02 · nonprofit site · A booking service's logo couldn't be found; a stopwatch icon stood in. *Name every substitute in the reply.*
 - 2026-12-02 · planned site · The planned map came out as boxes of section lists, not a site map. *A planned map takes the same form as the current one: home on top, the menu as a tree, one card per page with its rows, buttons and where they lead, outside services with logos, on the same canvas. Low fidelity means fewer details, never another form.*
+- 2026-12-02 · planned site · Leader pages were made up and Who we are, the team and partners had no place. *Derive the planned map from the user tasks; check every Main task has a place before sending.*
+- 2026-12-02 · planned site · Forms and pop-ups were missing from the map. *Map them on a second board.*
