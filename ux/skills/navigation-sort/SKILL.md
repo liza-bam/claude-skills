@@ -135,4 +135,5 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Claude set the order of the ways forward itself. *Ask the operator which way; Simulate goes on, the others stop and wait for the operator.*
 - 2026-12-02 · nonprofit site · The "Which way?" question came with no analysis before it. *It starts from the operator's words ("analyse the study"): read, report with counts, then ask.*
 - 2026-12-02 · nonprofit site · The first report read like notes ("2 of 2", "+"). *Write the findings in plain sentences a person can read.*
+- 2026-12-02 · nonprofit site · All 9 simulated sorters put a volunteer-roles card with volunteering; both real people read it as job openings. *Simulated sorters don't misread labels the way people do: they can't stand in for real sorts on wording.*
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
