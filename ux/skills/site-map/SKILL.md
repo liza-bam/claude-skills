@@ -59,3 +59,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · "What do you mean not connected??" *Say "live, but no link on the site leads to it", and check outside entry points before saying it.*
 - 2026-12-02 · nonprofit site · Asking before correcting a wrong fact wasted a round. *Correct it, then say what changed.*
 - 2026-12-02 · nonprofit site · A booking service's logo couldn't be found; a stopwatch icon stood in. *Name every substitute in the reply.*
+- 2026-12-02 · planned site · The planned map came out as boxes of section lists, not a site map. *A planned map takes the same form as the current one: home on top, the menu as a tree, one card per page with its rows, buttons and where they lead, outside services with logos, on the same canvas. Low fidelity means fewer details, never another form.*
