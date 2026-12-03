@@ -27,6 +27,7 @@ Any step can also run alone. Change the recipes when a real project shows they d
 - **Text from the product is taken word for word**, every page, every language, hidden pop-ups and script-rendered blocks included. Never summarise it into the deliverable.
 - **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the list of questions for the client. No invented persona names or labels.
 - **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
+- **A skill change reaches the current project at once.** When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
 - **Name tools exactly.** Canva is an app. Canvas is the artboard workspace of Claude Design. Claude Design is the Design artifact type. Code is code. Don't say "canvas" when you mean code, or the reverse.
 - **Wireframes and templates are built in code**, not on a canvas or in Figma, unless Sandy asks otherwise.
@@ -105,3 +106,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Four project kinds (redesign, new site, new feature, one step) didn't sort cleanly into design and redesign. *Ask one question instead: is there something existing the work has to fit into? Yes means audit it first; no means start from profiles.*
 - 2026-12-02 · all · Four files per diagram crowded the Drive folder. *One kind in the folder: the PDF. The live original is on the canvas; other formats are exported on request.*
 - 2026-12-02 · all · Updating documents after a brief change would overwrite edits made by hand in Drive. *Read the Drive file as it is now, check for hand edits, and change it only through suggestions.*
+- 2026-12-02 · all · After the folder rule changed, Claude asked whether to apply it to the project too. *Apply an agreed skill change to the current project right away.*
