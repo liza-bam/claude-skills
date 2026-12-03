@@ -5,7 +5,7 @@ description: Runs Sandy's UX process on a project (website redesign, new site, n
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`. Client input after the start goes through `client-input`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
 
