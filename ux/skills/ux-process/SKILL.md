@@ -88,7 +88,7 @@ Every step reads its input from files and writes its output to files, so any ste
 | To-be journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in design | site-map (planned), process-flows, content-table, wireframes |
 | Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
-| Wireframe template (code; published page), built from the content table, the task priorities and the brief's design preferences | wireframes | the client |
+| Wireframes (code in a private repo `<project>-wireframes`, and a published page), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
 
 ### Content table columns (shared by all steps)
 
@@ -131,6 +131,3 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Journeys and blueprints were placed from memory. *As-is journeys and blueprints are discovery, assumption-based where there's no research yet, marked as such; the to-be blueprint is compiled from the profiles, the prioritized tasks and the as-is journeys; the site map and process flows are made together, before the content table and wireframes. Sources: Kalbach, Stickdorn, Adaptive Path, Garrett.*
 - 2026-12-02 · all · A step that didn't fit the project had no way out. *Every step and every part can be skipped; say what the later steps lose; never invent the missing input.*
 - 2026-12-02 · all · The to-be journey was hidden inside the to-be blueprint. *Journeys come twice, as-is and to-be, each its own step with a blueprint under it.*
-- 2026-12-02 · wireframes · The calendar ran off the screen and card fields spilled on a phone; Sandy found them. *Before sending, measure every page, every pop-up, at every breakpoint (phone, tablet, small display 1200, desktop 1440) for anything outside the page or clipped. Show fixed widths, never a scaled or full-width preview.*
-- 2026-12-02 · wireframes · Missing facts were flagged as [to confirm] and listed for the client. *Wireframes are a rough sample: invent what is missing; dynamic data (dates, spots) is sample data.*
-- 2026-12-02 · wireframes · Blocks were stacked with holes beside them, short lists stretched across the page, and filters took three rows. *Build on a scalable grid (12 columns on desktop and small display, 8 on tablet, 4 on phone, set by tokens); give each block the columns its content needs; no row half empty; measure for holes as well as overflow. Keep controls compact (filters as selects in the calendar toolbar).*
