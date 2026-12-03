@@ -28,7 +28,7 @@ Nothing else: the end date is set in UXtweak. Everything is in the product's mai
 
 **Rule: cards come only from the profiles' main tasks, at most about 20, the same set for every sort.**
 
-Main tasks are what each profile looks for first, taken from the profiles and written in the product's own words. Items that are part of another (a sub-group, a waitlist), not live yet, footer links and single roles under a list stay out; list them with the reason in the hand-over.
+Main tasks are the tasks each profile marks **Main**, in its tasks list, written in the product's own words. Items that are part of another (a sub-group, a waitlist), not live yet, footer links and single roles under a list stay out; list them with the reason in the hand-over.
 
 Example (a nonprofit support site, 18 cards): book a call, free consultation, each group, upcoming sessions, before you join, group leaders, emergency number; become a warmline navigator, open roles, join as a partner; make a donation, who we are, the team, partners, contact.
 
