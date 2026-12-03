@@ -29,7 +29,9 @@ Any step can also run alone. Change the recipes when a real project shows they d
 - **Text from the product is taken word for word**, every page, every language, hidden pop-ups and script-rendered blocks included. Never summarise it into the deliverable.
 - **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the list of questions for the client. No invented persona names or labels.
 - **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
-- **A skill change reaches the current project at once.** When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
+- **A question is not a yes.** When Sandy asks ("yeah?", "WDYT?", "it is what it is"), answer it and wait; change nothing until she says to.
+- **Think the whole chain through before changing one step**, then give the simplest version: what changes in each step it touches, in a few lines.
+- **A skill change reaches the current project at once,** unless Sandy says to leave the project as it is. When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
 - **Name tools exactly.** Canva is an app. Canvas is the artboard workspace of Claude Design. Claude Design is the Design artifact type. Code is code. Don't say "canvas" when you mean code, or the reverse.
 - **Wireframes and templates are built in code**, not on a canvas or in Figma, unless Sandy asks otherwise.
@@ -117,3 +119,6 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Task priorities ran before the card sort, so its page-by-page order ranked the current site's pages, which the sort was about to change. *Order: profiles, navigation sort, task priorities, content table, planned site map, wireframes. The cards come from the profiles' main tasks.*
 - 2026-12-02 · all · Discovery was treated as the new-product branch, opposite the audit. *Discovery runs for every project; the audit is part of it when something exists. Profiles, tasks and journeys are discovery; design takes the tasks as written.*
 - 2026-12-02 · all · The order was rebuilt around the tasks: profiles, then user tasks derived from them; the sort from tasks and profiles; task priorities from the sort; journeys; then the planned site map and the service blueprint side by side, so each checks the other. *Each step takes what the one before it made; the map shows where things are, the blueprint how they happen.*
+- 2026-12-02 · all · Twice a question from Sandy was taken as a yes and two skills were changed. *Answer the question and wait for the word to do it.*
+- 2026-12-02 · all · A new task list was patched into one skill at a time, then over-designed with keys and restructured profiles. *Think the whole chain through first, then offer the simplest version.*
+- 2026-12-02 · all · After Sandy said to leave the project alone, it was still about to be changed. *Her word on the project overrides the apply-at-once rule.*
