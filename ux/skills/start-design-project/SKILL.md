@@ -36,6 +36,7 @@ The brief rules every later document: see "The brief rules" in `ux-process`.
 
 - The second tab of the same doc is **Case study**, for the operator's portfolio and workshops.
 - Each entry gives the date, the step, a link to the deliverable, how it was done, what changed, and the lesson. Newest first.
+- The first entry is the start itself: the date, the folders and the brief made, with a link to the brief.
 - Add entries; never rewrite the whole tab.
 
 ## 4. A copy of the brief in Drive
