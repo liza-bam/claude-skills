@@ -14,9 +14,11 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 - Claude creates them itself: the connector can usually change only files it made, so a folder made by hand could be read but not written to.
 - Client-facing deliverables are saved here.
 
-## 2. The project doc: Brief tab
+## 2. The brief: ask, then write the Brief tab
 
-Create one Claude Doc named after the project, outside any claude.ai Project (a doc made in a Project opens only for people in that Project). It is the operator's alone; nobody else is invited. Its first tab is **Brief**, with these sections (what templates agree on: UXPin, Salesforce Trailhead, InVision, Dovetail):
+Right after the folders, ask the operator in one short message only what isn't known yet: the client, the product, the audiences, the scope, the constraints, who gives the yes, existing research and data, and the deadlines.
+
+Then create one Claude Doc named after the project, outside any claude.ai Project (a doc made in a Project opens only for people in that Project). It is the operator's alone; nobody else is invited. Its first tab is **Brief**, with these sections (what templates agree on: UXPin, Salesforce Trailhead, InVision, Dovetail):
 1. Client, product and contacts
 2. Goals and what success looks like
 3. Audiences, in the client's words
@@ -26,7 +28,7 @@ Create one Claude Doc named after the project, outside any claude.ai Project (a 
 7. Existing research and data (analytics, earlier studies, assets), with links
 8. Schedule and deadlines
 
-Ask in one short message only what isn't known yet. A gap is a [to confirm] placeholder. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
+A gap is a [to confirm] placeholder. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
 
 The brief rules every later document: see "The brief rules" in `ux-process`.
 
@@ -54,3 +56,4 @@ Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of ve
 - 2026-12-02 · start · The brief has to rule the documents after it, and change them when it changes. *It lives in a Claude Doc tab, where Claude can read exactly what changed since its last read; Drive gets a copy.*
 - 2026-12-02 · start · The brief listed "the site runs on Squarespace" and "built in code" as constraints. *In a redesign the current platform isn't the new one: record both, the second as [to confirm]. How we work isn't the client's constraint and stays out.*
 - 2026-12-02 · start · The Drive copy of the brief was left for later. *Make it in the same run, as the fourth step, and every time the brief changes.*
+- 2026-12-02 · start · What comes right after the folders wasn't said. *One short message with the brief questions, then the Brief tab.*
