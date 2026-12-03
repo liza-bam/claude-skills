@@ -74,7 +74,7 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 ## Read-back and analysis
 
 - **Team:** when the operator says "read the board", read every named copy of the template: which section each card sits in and the section's name. Cards left outside a section count as "not sure". Match cards by key.
-- **Users:** from UXtweak's Analysis tab, read in the browser before the 14 days are up. No re-analysis in code: add only what the tool doesn't give, the profile mix and the navigation proposal.
+- **Users:** from UXtweak's Analysis tab, read in the browser before the 14 days are up. Read three views as text: Questionnaire (who sorted), Similarity matrix (how often each pair of cards was put together, as a table) and Categories (the names people gave). The Dendrogram is a chart, and its text gives only the card order. No re-analysis in code: add only what the tool doesn't give, the profile mix and the navigation proposal.
 - **Analyse in code the sorts no tool analyses (simulated, team), each kind separately, never added together with users:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
 - **Write back** to the Analysis page: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then the navigation proposal doc, new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
 
@@ -116,4 +116,5 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · The first wording, "What brings you to <product>?", didn't fit: people come to the study from a link, not to the site. *Word questions for where the person is.*
 - 2026-12-02 · nonprofit site · A launched study couldn't be edited. *Clone, fix, finish the original, launch the clone; set every question before the first launch.*
 - 2026-12-02 · nonprofit site · Claude read each answer and re-ran the grouping in code. *UXtweak's Analysis tab already does it: read that, large study or small; never the answers one by one.*
+- 2026-12-02 · nonprofit site · The dendrogram read as text gave only the card order. *Read the Similarity matrix, Categories and Questionnaire views; they come through as text.*
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
