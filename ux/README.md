@@ -11,10 +11,10 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Profiles of each audience, and the user tasks derived from them | [user-profiles](skills/user-profiles/) |
 | Card sorts for navigation | [navigation-sort](skills/navigation-sort/) |
 | Task priorities by device | [task-priorities](skills/task-priorities/) |
-| Journeys with a service blueprint under each, together | [user-journeys](skills/user-journeys/), [service-blueprint](skills/service-blueprint/) |
-| Planned site map, checked against the blueprints | [site-map](skills/site-map/) |
+| As-is journeys with a blueprint under each (discovery) | [user-journeys](skills/user-journeys/), [service-blueprint](skills/service-blueprint/) |
+| To-be blueprints, from profiles, prioritized tasks and as-is journeys | [service-blueprint](skills/service-blueprint/) |
+| Planned site map and process flows, together | [site-map](skills/site-map/), process flows coming next |
 | Content table | coming next |
-| Process flows, one per main task | coming next |
 | Wireframes in code | coming next |
 
 Pictures come from [diagram-maker](../diagrams/skills/diagram-maker/).

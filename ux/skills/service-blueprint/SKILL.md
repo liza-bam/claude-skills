@@ -1,13 +1,15 @@
 ---
 name: service-blueprint
-description: Draws the service blueprint under each journey with diagram-maker: what the person does and sees above the line of visibility, what staff, volunteers and systems do below it, so the how is covered; made together with the journeys.
+description: Draws service blueprints with diagram-maker: as-is ones under each journey in discovery, and to-be ones in design, compiled from the profiles, the prioritized tasks and the as-is journeys; what the person does and sees above the line of visibility, what staff, volunteers and systems do below it.
 ---
 
 # Service blueprint
 
-A step in `ux-process`, made together with `user-journeys`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `ux-process`, in two places, each usable on its own and skippable:
+- **As-is**, in discovery, made together with `user-journeys`: the layer under each as-is journey.
+- **To-be**, in design, after `task-priorities`: compiled from the profiles, the prioritized tasks and the as-is journeys; its top lane is the to-be journey. Follow the shared rules in `ux-process`.
 
-**In:** the journeys (made alongside), the task priorities, the brief, and the audit (the systems in use today). **Out:** one blueprint under each journey, drawn by `diagram-maker` (kind: service blueprint), live on the project's canvas and a PDF in the Navigation and content folder, linked in the brief.
+**In:** as-is: the journeys (made alongside), the audit (the systems in use today), the brief. To-be: the profiles, the prioritized tasks, the as-is journeys and blueprints, the navigation proposal. **Out:** one blueprint per profile journey, as-is and to-be, drawn by `diagram-maker` (kind: service blueprint), live on the project's canvas and a PDF in the Navigation and content folder, linked in the brief.
 
 ## Why
 
@@ -28,15 +30,16 @@ Not every project needs one: for an all-digital service with no people behind it
 
 - Systems and who does what come from the audit, the brief or the client. A gap is a [to confirm] placeholder on the questions list, never a guess.
 - Mark every hand-off where something can be lost (a form nobody reads, a confirmation that never arrives) with the error mark.
-- **The planned site map comes next** and is checked against the blueprints: every touchpoint above the line that happens on the site needs its page on the map.
+- The as-is blueprint shows where delivery breaks today; the to-be one shows what has to be in place for the new service (Adaptive Path, *A Guide to Service Blueprinting*). Comparing the two lists the changes.
 - It feeds what comes next: the emails, confirmations and error messages become rows in the content table, and each hand-off becomes a step in the process flows.
 
 ## Checks before handing over
 
 Run with the shared checks in `ux-process`:
-- One blueprint per journey, its phases the journey's phases.
+- One blueprint per profile journey, its phases the journey's phases; as-is and to-be labelled.
 - Every system named is sourced, or marked [to confirm].
 
 ## Lessons
 
 - 2026-12-02 · all · The blueprint was first paired with the site map from memory. *It belongs under the journey: made with the journeys; the site map follows and is checked against it.*
+- 2026-12-02 · all · One blueprint step after the journeys mixed today with tomorrow. *As-is in discovery under each journey; to-be in design, compiled from profiles, prioritized tasks and the as-is journeys.*

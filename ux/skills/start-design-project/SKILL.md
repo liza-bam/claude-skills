@@ -11,8 +11,8 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 
 - Load `google-workspace` before the first Google Drive call.
 - Through the Google Drive connector, create a folder named after the project in the operator's Drive, with one subfolder per stage, all at once:
-  - **Discovery**: the brief PDF, discovery, the audit, the current site map, profiles, user tasks
-  - **Navigation and content**: the card sort (cards, instruction, invitation), the navigation proposal, task priorities, journeys, the planned site map, the service blueprint, the content table, process flows; together, because the card sort gives the content table its labels and the content table's rows go into the navigation's categories
+  - **Discovery**: the brief PDF, discovery, the audit, the current site map, profiles, user tasks, as-is journeys and blueprints
+  - **Navigation and content**: the card sort (cards, instruction, invitation), the navigation proposal, task priorities, to-be blueprints, the planned site map, process flows, the content table; together, because the card sort gives the content table its labels and the content table's rows go into the navigation's categories
   - **Wireframes**: the wireframe template and its notes
 - Claude creates them itself: the connector can usually change only files it made, so a folder made by hand could be read but not written to.
 - Client-facing deliverables are saved here.

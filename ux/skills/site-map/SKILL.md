@@ -5,9 +5,9 @@ description: Draws a site map with diagram-maker: every page of a current site (
 
 # Site map
 
-A step in `ux-process`, called by `product-audit` (the current site), and run after `user-journeys` and `service-blueprint` (the planned site); usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in the brief), and follow its rules. This skill decides what goes on the map.
+A step in `ux-process`, called by `product-audit` (the current site), and, for the planned site, made together with `process-flows` after the to-be `service-blueprint`; usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in the brief), and follow its rules. This skill decides what goes on the map.
 
-**In:** a URL (current site), or, for the planned site, the navigation proposal, the task priorities (what each page holds, in order) and the journeys (where people come in and how they move). **Out:** the map from `diagram-maker`: the live original on the project's canvas and a PDF in the Drive folder, both linked in the brief.
+**In:** a URL (current site), or, for the planned site, the navigation proposal, the task priorities (what each page holds, in order) and the to-be blueprints (where people come in, what they meet on the site). **Out:** the map from `diagram-maker`: the live original on the project's canvas and a PDF in the Drive folder, both linked in the brief.
 
 ## 1. Inventory: crawl the whole site, every level
 
@@ -20,7 +20,7 @@ In the built-in browser, before drawing anything:
 - Pages that are live but that no link on the site leads to. Before calling one unlinked, check the outside entry points too (booking pages, social bios). Say it plainly: "live, but no link on the site leads to it".
 - Broken links: the button, the page it sits on, and the address it leads to.
 
-A planned site: the inventory is the page list from the navigation proposal, what each page holds in the order task priorities sets, and the entry points from the journeys. Check it against the service blueprints before handing over: every touchpoint above the line of visibility that happens on the site has its page on the map.
+A planned site: the inventory is the page list from the navigation proposal, what each page holds in the order task priorities sets, and the entry points from the to-be blueprints. Make it with the process flows: the map says where things are, the flows how each main task moves through them (information architecture and interaction design, one plane: Jesse James Garrett, *The Elements of User Experience*).
 
 ## 2. What the map shows
 
