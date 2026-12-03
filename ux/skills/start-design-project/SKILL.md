@@ -22,7 +22,7 @@ Then create one Claude Doc named after the project, outside any claude.ai Projec
 1. Client, product and contacts
 2. Goals and what success looks like
 3. Audiences, in the client's words
-4. Scope: kind of project (redesign of a site, new site, new feature, one step) and what is out of scope
+4. Scope: kind of project, what already exists that the work has to fit into (if anything), and what is out of scope
 5. Constraints: technical (the current platform, and the platform for the new site), business (time, budget for tools), design (brand, accessibility). Only the client's constraints, never our own working decisions.
 6. Stakeholders, and who gives the yes
 7. Existing research and data (analytics, earlier studies, assets), with links

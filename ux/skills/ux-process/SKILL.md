@@ -11,18 +11,16 @@ Talk to Sandy in the language she writes in (usually Russian). Skill files and p
 
 ## 1. Start
 
-Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. From the brief's answers, pick the recipe and say the steps in one line.
+Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. Then one question, answered from the brief or asked: **Is there something existing the work has to fit into?** (a site to redesign, a product a new feature goes into). The answer picks the recipe; say the steps in one line.
 
 ## 2. Recipes
 
-| Project | Steps, in order |
+| Something existing to fit into? | Steps, in order |
 |---|---|
-| Redesign of a site | product-audit (with site-map of the current site), user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
-| New site | user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
-| New feature in a product | product-audit (that part only), user-profiles, task-priorities, wireframes |
-| One step | that step alone |
+| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
+| No (a new site or product) | user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
 
-Add a recipe here when a new kind of project comes up. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
+Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
 ## 3. Rules every step follows
 
@@ -103,3 +101,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Changing the brief left the documents built on it out of date. *The brief rules: each document names the brief version it's built on, and a brief change updates them with the operator's yes.*
 - 2026-12-02 · all · The start questions lived here and would have been asked twice. *The start is its own skill, start-design-project; the umbrella only points to it.*
 - 2026-12-02 · all · Each group or service gets its own page; booking a first free step can sit on the home page. *People arrive from a link in a chat and must land on the thing itself.*
+- 2026-12-02 · all · Four project kinds (redesign, new site, new feature, one step) didn't sort cleanly into design and redesign. *Ask one question instead: is there something existing the work has to fit into? Yes means audit it first; no means start from profiles.*
