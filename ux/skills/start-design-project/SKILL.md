@@ -38,7 +38,7 @@ The brief rules every later document: see "The brief rules" in `ux-process`.
 
 ## 4. A copy of the brief in Drive
 
-Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of version N, <date>)", for sharing with the client. It is a copy: edits happen in the Brief tab, and the copy is replaced each time the brief changes.
+Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of version N, <date>)", for sharing with the client. N is the doc's revision when copied. Build the copy as HTML from the tab's full text (headings, lists, the files table with its links) and upload it through the Drive connector, which turns it into a Google Doc; read it back once to check. It is a copy: edits happen in the Brief tab, and the copy is replaced each time the brief changes.
 
 ## Checks
 
@@ -53,3 +53,4 @@ Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of ve
 - 2026-12-02 · start · The questions about project type, client, audiences and analytics sat in ux-process. *They are the brief: they live here, not in the umbrella skill.*
 - 2026-12-02 · start · The brief has to rule the documents after it, and change them when it changes. *It lives in a Claude Doc tab, where Claude can read exactly what changed since its last read; Drive gets a copy.*
 - 2026-12-02 · start · The brief listed "the site runs on Squarespace" and "built in code" as constraints. *In a redesign the current platform isn't the new one: record both, the second as [to confirm]. How we work isn't the client's constraint and stays out.*
+- 2026-12-02 · start · The Drive copy of the brief was left for later. *Make it in the same run, as the fourth step, and every time the brief changes.*

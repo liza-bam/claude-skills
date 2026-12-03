@@ -28,6 +28,7 @@ Add a recipe here when a new kind of project comes up. Wireframes always come af
 
 - **Text from the product is taken word for word**, every page, every language, hidden pop-ups and script-rendered blocks included. Never summarise it into the deliverable.
 - **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the list of questions for the client. No invented persona names or labels.
+- **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
 - **Name tools exactly.** Canva is an app. Canvas is the artboard workspace of Claude Design. Claude Design is the Design artifact type. Code is code. Don't say "canvas" when you mean code, or the reverse.
 - **Wireframes and templates are built in code**, not on a canvas or in Figma, unless Sandy asks otherwise.
@@ -82,6 +83,8 @@ Key (field name in the template data, e.g. `group.support.intro`) · Page and bl
 
 ## 5. Diagrams
 
+All of a project's diagrams live as live, editable originals on ONE Claude Design canvas named "<Project> diagrams", side by side, one artboard each; each new diagram is added to that canvas, never a second canvas, a whiteboard, an image or a link card in its place. Its PDF, PNG, SVG and PPTX go into the project's Drive folder, and the brief links the canvas and every file. When a board moves onto the canvas, its stylesheet's `@import` font lines are removed whole and replaced by a font `<link>`: a broken leftover wipes the board's styles.
+
 Steps call `diagram-maker` for their pictures and pass it the finished content: site map, current and planned (`site-map`), profiles board (user-profiles), navigation and categories (navigation-sort), paths from arrival to action (task-priorities). `diagram-maker` asks for a style first: save the answer in the brief and reuse it for the rest of that project instead of asking again. A new project asks again.
 
 ## 6. Lessons
@@ -92,6 +95,10 @@ After each step, write the lesson where it applies: in the step skill it concern
 
 - 2026-12-02 · all · Building wireframes before the feature list made us rebuild them twice (missing site text, then growth). *Order: profiles, tasks, navigation, content, then wireframes.*
 - 2026-12-02 · all · "Канва" was read as the Claude Design canvas when Sandy meant the Canva app. *Say Canva, canvas or Claude Design exactly.*
+- 2026-12-02 · all · It took five tries to put "the originals on the board": Claude gave images, link cards and questions instead. *Instructions are literal: the thing itself, the first time, no substitutes or shortcuts.*
+- 2026-12-02 · all · Diagrams were scattered (a whiteboard, images, two artifacts with the same name). *One Claude Design canvas holds every diagram as a live original; delete stray copies.*
+- 2026-12-02 · all · A board moved onto the canvas lost its styles: the `@import` lines had been cut halfway. *Remove them whole; use a font `<link>`.*
+- 2026-12-02 · all · Only some formats of a deliverable reached Drive. *Every format (PDF, PNG, SVG, PPTX, study texts) goes into Drive and gets a link in the brief.*
 - 2026-12-02 · all · The brief's file list missed deliverables made in other chats and files sent only in chat. *Every deliverable, from any chat, goes in the brief's list the moment it's made; a file goes into the Drive folder at once, so it has a link.*
 - 2026-12-02 · all · Changing the brief left the documents built on it out of date. *The brief rules: each document names the brief version it's built on, and a brief change updates them with the operator's yes.*
 - 2026-12-02 · all · The start questions lived here and would have been asked twice. *The start is its own skill, start-design-project; the umbrella only points to it.*
