@@ -78,6 +78,17 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 - **Analyse in code the sorts no tool analyses (simulated, team), each kind separately, never added together with users:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
 - **Write back** to the Analysis page: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then the navigation proposal doc, new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
 
+## When the evidence is inconclusive
+
+How many sorters it takes: 5 sorters match the final result only at a correlation of 0.75; 15 reach 0.90 and 30 reach 0.95 (Tullis and Wood, via Nielsen Norman Group: https://www.nngroup.com/articles/card-sorting-how-many-users-to-test/). About 10 to 15 already estimate the similarity matrix well (Journal of Classification, 2018: https://doi.org/10.1007/s00357-018-9292-8), and a small, simple card set needs fewer than a large one (UXtweak research: https://arxiv.org/abs/2509.03232). So fewer than 10 real sorters is inconclusive, and 10 (the free plan's cap) gives a draft, not a final structure.
+
+When it's inconclusive, do all three, in this order:
+1. **Simulated sorts and comparable websites, right away.** Simulated sorts sit next to the real ones, labelled "simulated", never added into the count. Comparable sites (organizations serving the same people) show the menu patterns people already know; mark each finding with its source.
+2. **Ask the client** what their people ask for and where they get lost.
+3. **Repeat the study** with exactly the same cards and settings, so the rounds can be pooled (two rounds of 10 make 20).
+
+Every finding carries its count and who sorted ("2 of 2: 1 support seeker, 1 volunteer"), and a reading taken before the study closes carries its date and is replaced, not added to, at closing.
+
 ## Checks before handing over
 
 Run with the shared checks in `ux-process`:
@@ -117,4 +128,6 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · A launched study couldn't be edited. *Clone, fix, finish the original, launch the clone; set every question before the first launch.*
 - 2026-12-02 · nonprofit site · Claude read each answer and re-ran the grouping in code. *UXtweak's Analysis tab already does it: read that, large study or small; never the answers one by one.*
 - 2026-12-02 · nonprofit site · The dendrogram read as text gave only the card order. *Read the Similarity matrix, Categories and Questionnaire views; they come through as text.*
+- 2026-12-02 · nonprofit site · Thresholds for "enough sorters" were given from memory. *Ground every number in research and cite it.*
+- 2026-12-02 · nonprofit site · Testing the draft menu was proposed as a fix for thin evidence. *Not in this step: there is no menu or wireframe yet. Use simulated sorts, comparable websites, the client, and a repeat round.*
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
