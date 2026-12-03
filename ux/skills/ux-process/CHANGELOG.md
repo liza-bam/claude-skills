@@ -4,3 +4,4 @@
 - 0.2.0 · 2026-12-02 · Checks before handing over, run by a separate reviewer.
 - 0.3.0 · 2026-12-02 · Participants list and card sort board added to project files.
 - 0.4.0 · 2026-12-02 · Rules: lean by default, one way per action. Card sorts replace the participants list in project files.
+- 0.5.0 · 2026-12-03 · Key links in four places (brief, handoff, Project instructions, account memory); one claude.ai Project per client project.

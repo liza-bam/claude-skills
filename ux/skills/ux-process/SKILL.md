@@ -90,6 +90,16 @@ Every step reads its input from files and writes its output to files, so any ste
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
 | Wireframes (code in a private repo `<project>-wireframes`, and a published page), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
 
+### Key links, where every chat finds them
+
+A project's key links are the project doc, the Drive folder, the diagrams canvas, and for wireframes the repo and its deployment. Each one, the moment it exists, goes into four places:
+1. **The brief:** a "Key links" list at the top of the Brief tab, written in full. It is the source of truth.
+2. **The handoff:** `claude/handoff.md` in the project's claude.ai Project opens with the same list and the line "All other links: the brief".
+3. **The Project's instructions:** Claude can't edit them, so it gives the operator the exact lines to paste.
+4. **Account memory:** a chat inside a Project can't write it, so Claude gives the operator one line to save from a chat outside any Project.
+
+Keep one claude.ai Project per client project. A chat can write only into the Project it is in: when a link can't be saved somewhere, say exactly where, never "saved everywhere".
+
 ### Content table columns (shared by all steps)
 
 Key (field name in the template data, e.g. `group.support.intro`) · Page and block · Full text, word for word · Source URL · Language · Label (2–4 words) · Heading (≤40 characters) · One line (≤90 characters) · Shown on (phone, tablet, desktop) · Status (from site, shortened, no translation, needed from client) · Notes.
@@ -128,6 +138,7 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · A new task list was patched into one skill at a time, then over-designed with keys and restructured profiles. *Think the whole chain through first, then offer the simplest version.*
 - 2026-12-02 · all · After Sandy said to leave the project alone, it was still about to be changed. *Her word on the project overrides the apply-at-once rule.*
 - 2026-12-02 · all · The service blueprint was paired with the site map from memory; the sources put it under the journey, from the business's side. *Look the method up and cite it before deciding where it goes.*
+- 2026-12-03 · all · The wireframes links were "saved everywhere" but missing from the Project where they would be asked for: each Project has its own handoff and memory. *Key links go into the brief, the handoff, the Project's instructions and account memory; say exactly where a link could not be saved.*
 - 2026-12-02 · all · Journeys and blueprints were placed from memory. *As-is journeys and blueprints are discovery, assumption-based where there's no research yet, marked as such; the to-be blueprint is compiled from the profiles, the prioritized tasks and the as-is journeys; the site map and process flows are made together, before the content table and wireframes. Sources: Kalbach, Stickdorn, Adaptive Path, Garrett.*
 - 2026-12-02 · all · A step that didn't fit the project had no way out. *Every step and every part can be skipped; say what the later steps lose; never invent the missing input.*
 - 2026-12-02 · all · The to-be journey was hidden inside the to-be blueprint. *Journeys come twice, as-is and to-be, each its own step with a blueprint under it.*
