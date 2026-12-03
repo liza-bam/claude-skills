@@ -41,14 +41,14 @@ The brief rules every later document: see "The brief rules" in `ux-process`.
 
 ## 4. A copy of the brief in Drive
 
-Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of version N, <date>)", for sharing with the client. N is the doc's revision when copied. Build the copy as HTML from the tab's full text (headings, lists, the files table with its links) and upload it through the Drive connector, which turns it into a Google Doc; read it back once to check. It is a copy: edits happen in the Brief tab, and the copy is replaced each time the brief changes.
+Put a PDF of the Brief tab in the Discovery folder, "Brief (version N, <date>).pdf", for sharing with the client. N is the doc's revision when copied. A PDF, so nobody edits the copy by hand: edits happen only in the Brief tab. Make it from the tab's full text (headings, lists, the files table with its links), upload it through the Drive connector, and open it once to check. Each time the brief changes, the new PDF replaces the old one.
 
 ## Checks
 
 - The folder and its Discovery subfolder exist and were created through the connector.
 - The project doc exists outside any Project, with the Brief tab first and the Case study tab second.
 - Every brief section is filled or marked [to confirm].
-- The Drive copy of the brief names the version it copies.
+- The Drive copy of the brief is a PDF and names the version it copies.
 
 ## Lessons
 
@@ -59,3 +59,4 @@ Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of ve
 - 2026-12-02 · start · The Drive copy of the brief was left for later. *Make it in the same run, as the fourth step, and every time the brief changes.*
 - 2026-12-02 · start · What comes right after the folders wasn't said. *One short message with the brief questions, then the Brief tab.*
 - 2026-12-02 · start · The operator wants to see the brief as it's written. *Open the doc the moment it exists and keep it open.*
+- 2026-12-02 · start · An editable copy of the brief in Drive could be changed by hand and drift from the Brief tab. *The copy is a PDF: edits happen only in the Brief tab.*

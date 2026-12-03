@@ -41,7 +41,8 @@ Any step can also run alone. Change the recipes when a real project shows they d
 The brief is the Brief tab of the project doc (made by `start-design-project`). Every later document is built from it and follows it.
 - **Each document says what it is built on**, in its first line: "Built on brief version N (<date>): <the brief sections it uses>".
 - **Each step reads the brief fresh** before it starts, asking for only what changed since Claude's last read.
-- **When the brief changed**, at the start of a step or when the operator says "the brief changed": list the documents built on the changed sections, show what would change in each, update them with the operator's yes, and move their "built on" line to the new version. Then replace the Drive copy of the brief.
+- **When the brief changed**, at the start of a step or when the operator says "the brief changed": list the documents built on the changed sections, show what would change in each, update them with the operator's yes, and move their "built on" line to the new version. Then replace the PDF of the brief in Drive.
+- **Update carefully: people edit Drive files by hand.** Before changing a document, read it as it is in Drive now, never from Claude's last version, and check whether someone changed it since Claude last wrote it (the file's last change and who made it). Never overwrite: put the brief's changes into the file as suggestions, so hand edits stay and the operator accepts or rejects each one. Where the connector refuses suggestions, list the changes for the operator instead of editing.
 - **What already ran can't be changed silently** (a launched study, a sent invitation): mark it "built on an older brief" and ask whether to redo it.
 - **A step never contradicts the brief.** If the work shows the brief is wrong, say so and ask the operator to change the brief first.
 
@@ -103,3 +104,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Each group or service gets its own page; booking a first free step can sit on the home page. *People arrive from a link in a chat and must land on the thing itself.*
 - 2026-12-02 · all · Four project kinds (redesign, new site, new feature, one step) didn't sort cleanly into design and redesign. *Ask one question instead: is there something existing the work has to fit into? Yes means audit it first; no means start from profiles.*
 - 2026-12-02 · all · Four files per diagram crowded the Drive folder. *One kind in the folder: the PDF. The live original is on the canvas; other formats are exported on request.*
+- 2026-12-02 · all · Updating documents after a brief change would overwrite edits made by hand in Drive. *Read the Drive file as it is now, check for hand edits, and change it only through suggestions.*
