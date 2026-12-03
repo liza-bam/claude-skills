@@ -60,14 +60,14 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
    - New study: Card Sorting, Unmoderated, Open.
    - General: the study name; devices Desktop and Mobile. Tell the operator what to set, with the reason, so they learn it:
      - **Respondent identification: Anonymous** for a public link. Asking everyone for an email before they start makes people leave, above all people in a hard time; those who want to help again leave an email in the optional last question, saved with their sort. The cost: someone sorting twice isn't caught, so watch for two near-identical sorts in a row. **Email address** only for a known list (the team, partners).
-     - **Closing rule: Closing date**, about a week out, early enough to read the results within the 14 days. The same date goes in the invitation. Not Respondent limit: the free plan stops at 10 anyway.
+     - **Closing rule: Closing date.** The operator picks the date (a few days to a week); the results must be read within 14 days of it. The same date goes in the invitation. Not Respondent limit: the free plan stops at 10 anyway.
      - No password, video recording off.
    - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
    - Messages: turn on "Privacy information & Consent". Replace the Instructions text with ours (its keyboard select-all doesn't work: select the editor's contents in a script, delete, type, then turn bold off).
    - Questionnaire: turn on Post-study questions; Q1 is the optional question, single line text, Answer required off. Tick "Questions in this study collect personal data" and pick Q1.
    - Read every field back after a reload.
-4. **Preview, then launch** only with the operator's yes. **Adding people** means sending the link; UXtweak counts who finished.
-5. **Results:** the free plan has no export, so before day 14 Claude reads each response from Results in the browser into a file. The emails of those who agreed to help again go into the client's own system (their CRM or mailing list) as a research panel; Claude keeps none of them.
+4. **Preview, then launch** only with the operator's yes. **Adding people** means sending the link; UXtweak counts who finished. Offer one reminder for the closing date to read the results.
+5. **Results:** the free plan has no export, so Claude reads each response from Results as page text in its own browser (not screenshots) into a file, within 14 days of closing. The operator looks at nothing. What it needs: the operator's UXtweak sign-in, saved in Claude's browser from the setup (it stays until UXtweak signs them out; then they sign in once more), and the Claude desktop app open on their computer while Claude reads, since that browser runs inside it. The emails of those who agreed to help again go into the client's own system (their CRM or mailing list) as a research panel; Claude keeps none of them.
 
 **Panel rounds:** a later round sends the link to the panel the client keeps. Offer "Panel" in the form only when the brief records that a panel exists.
 
@@ -109,4 +109,6 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · The optional question asks for an email. *Turn on the consent screen and mark the question as personal data.*
 - 2026-12-02 · nonprofit site · UXtweak's free plan has no export and shows results for 14 days. *Read the results in the browser into a file before day 14.*
 - 2026-12-02 · nonprofit site · The operator asked whether Anonymous was right. *Anonymous for a public link, Email address only for a known list; explain each setting's reason to the operator as you set it up.*
-- 2026-12-02 · nonprofit site · The operator asked what to put in Closing rule. *Closing date about a week out, the same date in the invitation; no respondent limit on the free plan.*
+- 2026-12-02 · nonprofit site · The operator asked what to put in Closing rule, then chose 3 days. *Closing date is the operator's pick; the same date in the invitation; no respondent limit on the free plan.*
+- 2026-12-02 · nonprofit site · The operator asked whether she must look at the screen or stay signed in all the time. *Say it plainly up front: Claude reads the results as text; she keeps nothing open except the desktop app on the reading day.*
+- 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
