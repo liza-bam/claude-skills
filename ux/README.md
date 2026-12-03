@@ -11,8 +11,8 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Profiles of each audience, and the user tasks derived from them | [user-profiles](skills/user-profiles/) |
 | Card sorts for navigation | [navigation-sort](skills/navigation-sort/) |
 | Task priorities by device | [task-priorities](skills/task-priorities/) |
-| Journeys, one per profile | [user-journeys](skills/user-journeys/) |
-| Planned site map and service blueprint, together | [site-map](skills/site-map/), [service-blueprint](skills/service-blueprint/) |
+| Journeys with a service blueprint under each, together | [user-journeys](skills/user-journeys/), [service-blueprint](skills/service-blueprint/) |
+| Planned site map, checked against the blueprints | [site-map](skills/site-map/) |
 | Content table | coming next |
 | Process flows, one per main task | coming next |
 | Wireframes in code | coming next |

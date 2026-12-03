@@ -29,7 +29,7 @@ Run with the shared checks in `ux-process`:
 - Every journey says which device, at each phase, from task priorities.
 - Each map is marked as a future-state hypothesis.
 
-End with the maps, the open questions, and the next step: the planned site map and the service blueprint, together.
+Make them together with `service-blueprint`: each journey gets its blueprint underneath. End with the maps, the open questions, and the next step: the planned site map.
 
 ## Lessons
 
