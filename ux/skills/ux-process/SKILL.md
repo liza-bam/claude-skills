@@ -11,14 +11,16 @@ Talk to Sandy in the language she writes in (usually Russian). Skill files and p
 
 ## 1. Start
 
-Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. Then one question, answered from the brief or asked: **Is there something existing the work has to fit into?** (a site to redesign, a product a new feature goes into). The answer picks the recipe; say the steps in one line.
+Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. Then one question, answered from the brief or asked: **Is there something existing the work has to fit into?** (a site to redesign, a product a new feature goes into). It decides only whether discovery includes the audit; say the steps in one line.
 
-## 2. Recipes
+## 2. Stages
 
-| Something existing to fit into? | Steps, in order |
+| Stage | Steps, in order |
 |---|---|
-| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, navigation-sort, task-priorities, content-table, site-map of the planned site, wireframes |
-| No (a new site or product) | discovery, user-profiles, navigation-sort, task-priorities, content-table, site-map of the planned site, wireframes |
+| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, tasks first; user-journeys |
+| Design | navigation-sort, task-priorities, content-table, site-map of the planned site, process-flows, wireframes |
+
+Discovery documents are research people read; they live in the Discovery folder. Design takes the profiles' tasks as written: no later step makes up its own tasks or rewords them.
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
@@ -109,3 +111,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · After the folder rule changed, Claude asked whether to apply it to the project too. *Apply an agreed skill change to the current project right away.*
 - 2026-12-02 · all · The planned site map came straight after the card sort, before anyone knew what each page holds. *Order: navigation sort, content table, then the planned site map, then wireframes.*
 - 2026-12-02 · all · Task priorities ran before the card sort, so its page-by-page order ranked the current site's pages, which the sort was about to change. *Order: profiles, navigation sort, task priorities, content table, planned site map, wireframes. The cards come from the profiles' main tasks.*
+- 2026-12-02 · all · Discovery was treated as the new-product branch, opposite the audit. *Discovery runs for every project; the audit is part of it when something exists. Profiles, tasks and journeys are discovery; design takes the tasks as written.*

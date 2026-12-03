@@ -18,7 +18,7 @@ Breakpoints: phone under 768 px, tablet 768–1199 px, desktop 1200 px and wider
 ## Steps
 
 1. **Why people use each device.** Use the client's analytics when there are any (device split, entry pages). Without them, use open research and say plainly that the numbers are not the client's: nonprofit traffic and giving by device (M+R Benchmarks), smartphone-only users (Pew), older visitors and larger screens. Write one table: device, the situation (when, where, how long, from which link), what the research says, what it means for this product.
-2. **One table per profile**: each task from the profile (its questions, its path from arrival to action) as a row; phone, tablet, desktop as columns. Mark each cell:
+2. **One table per profile**: each task from the profile's tasks list, as written there, as a row (never a task of your own); phone, tablet, desktop as columns. Mark each cell:
    - **Main**: visible on arrival;
    - **One step**: one tap, scroll or click away;
    - **Other form**: there, in a different shape (a list instead of a month, a button instead of open filters, folded sections);
