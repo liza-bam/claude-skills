@@ -12,8 +12,7 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 - Load `google-workspace` before the first Google Drive call.
 - Through the Google Drive connector, create a folder named after the project in the operator's Drive, with one subfolder per stage, all at once:
   - **Discovery**: the brief PDF, discovery, the audit, profiles, task priorities, the current site map
-  - **Navigation**: the card sort (cards, instruction, invitation), the navigation proposal, the planned site map
-  - **Content**: the content table
+  - **Navigation and content**: the card sort (cards, instruction, invitation), the navigation proposal, the planned site map, the content table; together, because the card sort gives the content table its labels and the content table's rows go into the navigation's categories
   - **Wireframes**: the wireframe template and its notes
 - Claude creates them itself: the connector can usually change only files it made, so a folder made by hand could be read but not written to.
 - Client-facing deliverables are saved here.
@@ -49,7 +48,7 @@ Put a PDF of the Brief tab in the Discovery folder, "Brief (version N, <date>).p
 
 ## Checks
 
-- The folder and its four stage subfolders (Discovery, Navigation, Content, Wireframes) exist and were created through the connector.
+- The folder and its three stage subfolders (Discovery, Navigation and content, Wireframes) exist and were created through the connector.
 - The project doc exists outside any Project, with the Brief tab first and the Case study tab second.
 - Every brief section is filled or marked [to confirm].
 - The Drive copy of the brief is a PDF and names the version it copies.
@@ -64,4 +63,4 @@ Put a PDF of the Brief tab in the Discovery folder, "Brief (version N, <date>).p
 - 2026-12-02 · start · What comes right after the folders wasn't said. *One short message with the brief questions, then the Brief tab.*
 - 2026-12-02 · start · The operator wants to see the brief as it's written. *Open the doc the moment it exists and keep it open.*
 - 2026-12-02 · start · An editable copy of the brief in Drive could be changed by hand and drift from the Brief tab. *The copy is a PDF: edits happen only in the Brief tab.*
-- 2026-12-02 · start · Only a Discovery subfolder was made, so later deliverables had nowhere to go. *Make every stage's folder at the start: Discovery, Navigation, Content, Wireframes.*
+- 2026-12-02 · start · Only a Discovery subfolder was made, so later deliverables had nowhere to go. *Make every stage's folder at the start: Discovery, Navigation and content, Wireframes. Navigation and content share one folder: each feeds the other.*

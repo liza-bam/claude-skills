@@ -64,7 +64,7 @@ Every step ends with a review before Sandy sees its output.
 
 ## 4. Project files
 
-Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Two places: the **project doc** (Claude Doc, the operator's alone: Brief and Case study tabs) and the project's **Google Drive folder** (client-facing deliverables and the brief PDF), with a subfolder per stage: Discovery, Navigation, Content, Wireframes. Each deliverable goes into its stage's folder the moment it's made. The brief lists every file and link below.
+Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Two places: the **project doc** (Claude Doc, the operator's alone: Brief and Case study tabs) and the project's **Google Drive folder** (client-facing deliverables and the brief PDF), with a subfolder per stage: Discovery, Navigation and content, Wireframes. Each deliverable goes into its stage's folder the moment it's made. The brief lists every file and link below.
 
 | File | Written by | Read by |
 |---|---|---|
