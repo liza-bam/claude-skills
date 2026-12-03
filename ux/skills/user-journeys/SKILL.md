@@ -1,13 +1,15 @@
 ---
 name: user-journeys
-description: Maps one as-is journey per profile in discovery, from what happens before people arrive, through their tasks, to what comes after; research-based where there is research, assumption-based and marked where there isn't; drawn with diagram-maker, with an as-is service blueprint under each. For a new product, an experience map of the problem instead.
+description: Maps one journey per profile, twice: as-is in discovery (research-based where there is research, assumption-based and marked where there isn't; for a new product, an experience map of the problem) and to-be in design, compiled from the profiles, the prioritized tasks and the as-is journeys; drawn with diagram-maker, each with a service blueprint under it.
 ---
 
 # User journeys
 
-A step in `ux-process`, in discovery, after `user-profiles`; made together with the as-is `service-blueprint`; usable on its own and skippable. Follow the shared rules in `ux-process`.
+A step in `ux-process`, in two places, each usable on its own and skippable:
+- **As-is**, in discovery, after `user-profiles`, with the as-is `service-blueprint` under each journey.
+- **To-be**, in design, after `task-priorities`, compiled from the profiles, the prioritized tasks and the as-is journeys, with the to-be `service-blueprint` under each. Follow the shared rules in `ux-process`.
 
-**In:** the profiles, the user tasks, the audit (when there is one), stakeholder and user research from discovery, the brief. **Out:** one as-is journey map per profile, drawn by `diagram-maker` (kind: journey map), live on the project's canvas and a PDF in the Discovery folder, linked in the brief.
+**In:** the profiles, the user tasks, the audit (when there is one), stakeholder and user research from discovery, the brief. **Out:** one journey map per profile, as-is and to-be, drawn by `diagram-maker` (kind: journey map), live on the project's canvas and a PDF in the stage's folder (Discovery for as-is, Navigation and content for to-be), linked in the brief.
 
 ## Why
 
@@ -21,6 +23,7 @@ A current-state map shows the experience as it is today; the future is designed 
 4. **Scale it to the path.** A straight path (a link, the site, book, done) is a few lines, and that's fine. A path with waiting, emails, second visits or other people gets the full map.
 5. **Say what it rests on.** Research-based where there is research; assumption-based where there isn't, marked as such on the map. Assumption-based maps are quick and show where research is needed, but are risky used alone (Stickdorn and others, *This Is Service Design Doing*: https://www.thisisservicedesigndoing.com/methods/mapping-journeys). List the points that most need checking with real people.
 6. **A new product** has no service to map yet: map how people deal with the problem today, product-agnostic (an experience map: Adaptive Path, *Guide to Experience Mapping*).
+7. **To-be**: the same profile, the same phases, now through the sorted pages, on the device task priorities sets, fixing what the as-is journey shows breaking. Every change names the as-is problem it answers. Marked as a hypothesis until the wireframe tests check it.
 
 ## Checks before handing over
 
@@ -33,4 +36,4 @@ End with the maps, the open questions, and the next step from the stages.
 
 ## Lessons
 
-- 2026-12-02 · all · Journeys were first placed after task priorities as a future state. *The journey map is discovery, as-is; the to-be journey becomes the top lane of the to-be blueprint in design.*
+- 2026-12-02 · all · Journeys were first placed after task priorities as a future state, then only as-is. *Journeys come twice: as-is in discovery, to-be in design, each with a blueprint under it.*

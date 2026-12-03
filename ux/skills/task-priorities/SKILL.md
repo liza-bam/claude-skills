@@ -35,7 +35,7 @@ Breakpoints: phone under 768 px, tablet 768–1199 px, desktop 1200 px and wider
 - **An assumption is marked as one** ("our assumption, to check with analytics").
 - **Say how sources were read**: opened, or seen in search results only.
 
-End with the doc, the open questions, and the next step from the stages (usually the to-be `service-blueprint`).
+End with the doc, the open questions, and the next step from the stages (usually the to-be `user-journeys`, with their blueprints).
 
 ## Lessons
 

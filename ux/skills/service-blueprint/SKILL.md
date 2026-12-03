@@ -7,9 +7,9 @@ description: Draws service blueprints with diagram-maker: as-is ones under each 
 
 A step in `ux-process`, in two places, each usable on its own and skippable:
 - **As-is**, in discovery, made together with `user-journeys`: the layer under each as-is journey.
-- **To-be**, in design, after `task-priorities`: compiled from the profiles, the prioritized tasks and the as-is journeys; its top lane is the to-be journey. Follow the shared rules in `ux-process`.
+- **To-be**, in design, under each to-be journey (made with `user-journeys` after `task-priorities`). Follow the shared rules in `ux-process`.
 
-**In:** as-is: the journeys (made alongside), the audit (the systems in use today), the brief. To-be: the profiles, the prioritized tasks, the as-is journeys and blueprints, the navigation proposal. **Out:** one blueprint per profile journey, as-is and to-be, drawn by `diagram-maker` (kind: service blueprint), live on the project's canvas and a PDF in the Navigation and content folder, linked in the brief.
+**In:** as-is: the journeys (made alongside), the audit (the systems in use today), the brief. To-be: the to-be journeys (made alongside), the as-is blueprints, the prioritized tasks, the navigation proposal. **Out:** one blueprint per profile journey, as-is and to-be, drawn by `diagram-maker` (kind: service blueprint), live on the project's canvas and a PDF in the Navigation and content folder, linked in the brief.
 
 ## Why
 

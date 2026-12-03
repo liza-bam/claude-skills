@@ -14,7 +14,7 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [user-profiles](ux/skills/user-profiles/) | Researches each audience and writes profiles, then a profiles board with diagram-maker. |
 | | [navigation-sort](ux/skills/navigation-sort/) | Runs card sorts: a user sort through a UXtweak link and simulated sorters; proposed categories and labels. |
 | | [task-priorities](ux/skills/task-priorities/) | Lists each audience's tasks on phone, tablet and desktop and turns them into page-by-page rules for three breakpoints. |
-| | [user-journeys](ux/skills/user-journeys/) | Maps one as-is journey per profile in discovery, before, on and after the site, with diagram-maker. |
+| | [user-journeys](ux/skills/user-journeys/) | Maps one journey per profile, as-is in discovery and to-be in design, before, on and after the site, with diagram-maker. |
 | | [service-blueprint](ux/skills/service-blueprint/) | Draws what happens behind each journey (staff, volunteers, systems): as-is in discovery, to-be in design. |
 
 The UX family is new and still growing: content table and wireframes come next. Its skills use diagram-maker for their pictures, so install both families.
