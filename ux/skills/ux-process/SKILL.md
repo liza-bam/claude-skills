@@ -29,6 +29,7 @@ Any step can also run alone. Change the recipes when a real project shows they d
 - **Text from the product is taken word for word**, every page, every language, hidden pop-ups and script-rendered blocks included. Never summarise it into the deliverable.
 - **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the list of questions for the client. No invented persona names or labels.
 - **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
+- **Decisions rest on references.** Before deciding what a method is, where a step goes or what it holds, look it up (Nielsen Norman Group, government service manuals, the method's own sources) and cite it in the reply; never decide from memory.
 - **A question is not a yes.** When Sandy asks ("yeah?", "WDYT?", "it is what it is"), answer it and wait; change nothing until she says to.
 - **Think the whole chain through before changing one step**, then give the simplest version: what changes in each step it touches, in a few lines.
 - **A skill change reaches the current project at once,** unless Sandy says to leave the project as it is. When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
@@ -122,3 +123,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Twice a question from Sandy was taken as a yes and two skills were changed. *Answer the question and wait for the word to do it.*
 - 2026-12-02 · all · A new task list was patched into one skill at a time, then over-designed with keys and restructured profiles. *Think the whole chain through first, then offer the simplest version.*
 - 2026-12-02 · all · After Sandy said to leave the project alone, it was still about to be changed. *Her word on the project overrides the apply-at-once rule.*
+- 2026-12-02 · all · The service blueprint was paired with the site map from memory; the sources put it under the journey, from the business's side. *Look the method up and cite it before deciding where it goes.*
