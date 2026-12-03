@@ -5,19 +5,13 @@ description: Runs Sandy's UX process on a project (website redesign, new site, n
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `product-audit`, `site-map`, `user-profiles`, `task-priorities`, `navigation-sort`, `content-table`, `wireframes`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `product-audit`, `site-map`, `user-profiles`, `task-priorities`, `navigation-sort`, `content-table`, `wireframes`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
 
 ## 1. Start
 
-Ask, in one short message, only what isn't known yet:
-- What kind of project: redesign of a site, new site, new feature in a product, or one step only ("just profiles").
-- The client and the product (URL, app, or materials if nothing exists yet).
-- The audiences the client names, and the client's requirements in their words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
-- Is there analytics access (device split, entry pages)?
-
-Then pick the recipe and say the steps in one line.
+Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. From the brief's answers, pick the recipe and say the steps in one line.
 
 ## 2. Recipes
 
@@ -89,4 +83,5 @@ After each step, write the lesson where it applies: in the step skill it concern
 
 - 2026-12-02 · all · Building wireframes before the feature list made us rebuild them twice (missing site text, then growth). *Order: profiles, tasks, navigation, content, then wireframes.*
 - 2026-12-02 · all · "Канва" was read as the Claude Design canvas when Sandy meant the Canva app. *Say Canva, canvas or Claude Design exactly.*
+- 2026-12-02 · all · The start questions lived here and would have been asked twice. *The start is its own skill, start-design-project; the umbrella only points to it.*
 - 2026-12-02 · all · Each group or service gets its own page; booking a first free step can sit on the home page. *People arrive from a link in a chat and must land on the thing itself.*

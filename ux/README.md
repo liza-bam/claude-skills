@@ -4,6 +4,7 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 
 | Step | Skill |
 | --- | --- |
+| Start a project: Drive folder, brief, case study | [start-design-project](skills/start-design-project/) |
 | Collect what exists | [product-audit](skills/product-audit/) |
 | Map the site, current or planned | [site-map](skills/site-map/) |
 | Profiles of each audience | [user-profiles](skills/user-profiles/) |
