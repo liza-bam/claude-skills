@@ -72,7 +72,7 @@ Every step reads its input from files and writes its output to files, so any ste
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), navigation-sort (planned) | navigation-sort, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | task-priorities, navigation-sort, wireframes |
 | Task × device table | task-priorities | navigation-sort, content-table, wireframes |
-| Card sorts: FigJam board (team sort, simulated sorters, results), user study link, navigation proposal (Claude Docs) | navigation-sort | wireframes |
+| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | wireframes |
 | Wireframe template (code; published page) | wireframes | the client |
 
 ### Content table columns (shared by all steps)

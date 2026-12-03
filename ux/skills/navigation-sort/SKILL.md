@@ -1,31 +1,28 @@
 ---
 name: navigation-sort
-description: Runs card sorts for a product's navigation: a team sort in FigJam, a user sort through a UXtweak link, and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
+description: Runs card sorts for a product's navigation: a user sort through a UXtweak link and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
 ---
 
 # Navigation sort
 
-A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. FigJam is reached through the Figma connector: load `figma-use` and `figma-use-figjam` before the first `use_figma` call.
+A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. No FigJam: users sort in UXtweak, and everything else lives in the navigation proposal doc.
 
-**In:** the profiles, the task priorities, the content table, the brief. **Out:** the FigJam board, a navigation proposal (Claude Docs), new labels proposed in the content table, and the planned site map (`site-map`).
+**In:** the profiles, the task priorities, the content table, the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts and the results, new labels proposed in the content table, and the planned site map (`site-map`).
 
-## Three kinds of sort, each in its own place
+## Kinds of sort, each in its own place
 
 | Sort | Who | Where | Why there |
 |---|---|---|---|
-| Team | the team, the client, stakeholders | FigJam, one shared board | Seeing each other's sorts and discussing them is the point. |
 | Users | real people from the audiences | UXtweak, one link | Works on a phone, each person sorts alone without seeing others, UXtweak counts who finished. |
 | Panel | people who agreed, at the end of an earlier user sort, to take part again | UXtweak, one link | They already said yes; used for later rounds (a closed sort, navigation checks, wireframe tests). |
-| Simulated | sorters built from the profiles | FigJam, Analysis page | A baseline when there is nobody yet; always kept apart. |
-
-Users never sort on the shared FigJam board: they would see the others' sorts and the simulated ones, and dragging cards in FigJam on a phone barely works.
+| Simulated | sorters built from the profiles | the navigation proposal doc | A baseline when there is nobody yet; always kept apart. |
 
 ## Start: one question
 
 Show one question as a form in the chat, in the form's standard layout (one question per line, nothing placed side by side); where the chat can't show a form, ask it in one line:
-- **Who sorts?** (one or more): Users by link · Panel (only once a panel exists) · Team in FigJam · Simulate.
+- **Who sorts?** (one or more): Users by link · Panel (only once a panel exists) · Simulate.
 
-Nothing else: the FigJam board always goes to the operator's drafts (they move it in Figma if they want), and the end date is set in UXtweak. Everything is in the product's main language until the operator asks for more.
+Nothing else: the end date is set in UXtweak. Everything is in the product's main language until the operator asks for more.
 
 ## Cards
 
@@ -39,16 +36,8 @@ Example (a nonprofit support site, 18 cards): book a call, free consultation, ea
 
 - **Who:** one for each distinct kind of person in a profile's "who they are", up to three per profile, each with a line saying who they are and their device, taken from the profile only.
 - **How:** each sorts alone, as a separate subagent that sees only their profile slice and the cards, not the product's menu and not the other sorts. They name groups in their own words and leave a card unsorted when that person wouldn't know where it goes. Every group gets a one-line note on what in the profile it rests on.
-- **Where:** the Analysis page of the FigJam board, each area titled "Simulated: <who>".
+- **Where:** the navigation proposal doc, each sorter under a heading "Simulated: <who>".
 - Results based on them are labelled "simulated" and stay hypotheses until people sort.
-
-## Team sort in FigJam
-
-Create one FigJam file where the form says, and record its link in the brief. Two pages:
-- **Sort:** three lines of instruction ("Duplicate the Sort here area, type your name, drag each card into a group; rename groups or add one; leave a card where it is if you aren't sure") and one **Sort here** template: a name field, the cards, and eight empty sections called "New group". Every card is a sticky carrying its key in plugin data (`setPluginData('key', …)`).
-- **Analysis:** the simulated sorters, then the results. Ask the operator to share only after the team has sorted if the team shouldn't see the hypotheses first.
-
-**Adding a person:** the operator shares the board in FigJam (Share, then their email). The person duplicates the template, types their name and sorts. Claude keeps no list and sends no emails. Names only: no emails on the board, since everyone on it can read them.
 
 ## User sort through a UXtweak link
 
@@ -59,7 +48,7 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 3. **Set up, in this order:**
    - New study: Card Sorting, Unmoderated, Open.
    - General: the study name; devices Desktop and Mobile. Tell the operator what to set, with the reason, so they learn it:
-     - **Respondent identification: Anonymous** for a public link. Asking everyone for an email before they start makes people leave, above all people in a hard time; those who want to help again leave an email in the optional last question, saved with their sort. The cost: someone sorting twice isn't caught, so watch for two near-identical sorts in a row. **Email address** only for a known list (the team, partners).
+     - **Respondent identification: Anonymous** for a public link. Asking everyone for an email before they start makes people leave, above all people in a hard time; those who want to help again leave an email in the optional last question, saved with their sort. The cost: someone sorting twice isn't caught, so watch for two near-identical sorts in a row. **Email address** only for a known list (partners, for example).
      - **Closing rule: Closing date.** The operator picks the date (a few days to a week); the results must be read within 14 days of it. The same date goes in the invitation. Not Respondent limit: the free plan stops at 10 anyway.
      - No password, video recording off.
    - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). After the last label, click outside the field instead of Enter, or it isn't saved. Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
@@ -73,10 +62,9 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 
 ## Read-back and analysis
 
-- **Team:** when the operator says "read the board", read every named copy of the template: which section each card sits in and the section's name. Cards left outside a section count as "not sure". Match cards by key.
 - **Users:** when the operator says "analyse the study" (any time, or at the closing date), read UXtweak's Analysis tab in the browser before the 14 days are up. Then, in one reply written for a person (plain sentences, no symbols, fractions or "+"): what the study shows, saying how many people and who they were, and, if there are fewer than 10 real sorters, the "Which way?" question below. Read three views as text: Questionnaire (who sorted), Similarity matrix (how often each pair of cards was put together, as a table) and Categories (the names people gave). The Dendrogram is a chart, and its text gives only the card order. No re-analysis in code: add only what the tool doesn't give, the profile mix and the navigation proposal.
-- **Analyse in code the sorts no tool analyses (simulated, team), each kind separately, never added together with users:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
-- **Write back** to the Analysis page: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then the navigation proposal doc, new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
+- **Analyse the simulated sorts in code, never added together with users:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
+- **Write** the navigation proposal doc: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
 
 ## When the evidence is inconclusive
 
@@ -95,11 +83,9 @@ Every finding carries its count and who sorted ("2 of 2: 1 support seeker, 1 vol
 
 Run with the shared checks in `ux-process`:
 - At most about 20 cards, the same set in every sort, each from a profile's main task; dropped items listed with reasons.
-- Every card in FigJam carries a key; the template and every named copy hold the full set.
 - The form asked only who sorts.
-- No emails collected, stored or sent by Claude; no emails on the board; panel emails stay in the client's system.
-- Read-back counts add up: in each copy, sorted plus "not sure" equals the number of cards.
-- Simulated, team and user sorts are analysed separately; simulated results are labelled "simulated".
+- No emails collected, stored or sent by Claude; panel emails stay in the client's system.
+- Simulated and user sorts are analysed separately; simulated results are labelled "simulated".
 - Each simulated sorter sorted alone, described from the profile only.
 - The number of sorters of each kind is stated; with fewer than five users, the user result is called indicative only.
 - Proposed labels come from the words people used, or are marked as ours.
@@ -108,12 +94,12 @@ Run with the shared checks in `ux-process`:
 
 - 2026-12-02 · nonprofit site · Claude chose "simulate" itself and skipped the operator's form. *When testing a skill, run it as the operator will see it, from the first step.*
 - 2026-12-02 · nonprofit site · Three ways to add a person (chat, file, rerun) were offered. *One way per action, in the tool the people already use.*
-- 2026-12-02 · nonprofit site · A per-person email list and Gmail drafts made the flow heavy, and emails on a shared board would expose everyone's address. *Let FigJam's Share and the tool's link do the inviting; keep names only.*
+- 2026-12-02 · nonprofit site · A per-person email list and Gmail drafts made the flow heavy, and emails on a shared board would expose everyone's address. *Let the tool's link do the inviting.*
 - 2026-12-02 · nonprofit site · Users were going to sort on the shared board. *They'd see others' sorts and can't drag cards on a phone: users sort through a card-sorting tool's link.*
 - 2026-12-02 · nonprofit site · 38 cards were drawn from every item on the site. *Cards come from the profiles' main tasks, about 20 at most.*
 - 2026-12-02 · nonprofit site · Languages were added to the first form. *One language until the operator asks for more.*
 - 2026-12-02 · nonprofit site · Two questions were placed side by side and broke the form's layout. *Standard layout, one question per line.*
-- 2026-12-02 · nonprofit site · The form asked where the board goes and the deadline. *Don't ask what the tool already handles: drafts by default, the end date set in the card-sorting tool.*
+- 2026-12-02 · nonprofit site · The form asked where the board goes and the deadline. *Don't ask what the tool already handles: the end date is set in the card-sorting tool.*
 - 2026-12-02 · nonprofit site · First-time users are worth keeping. *End the user sort with an optional "help us again" question; the client keeps the panel.*
 - 2026-12-02 · nonprofit site · kardSort was recommended without checking; its free plan stopped at 10 cards after the operator had signed up. *Check the free plan's limits against the study before recommending a tool.*
 - 2026-12-02 · nonprofit site · Several tools were offered. *One tool for user sorts, UXtweak; no list of alternatives.*
@@ -137,3 +123,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · The first report read like notes ("2 of 2", "+"). *Write the findings in plain sentences a person can read.*
 - 2026-12-02 · nonprofit site · All 9 simulated sorters put a volunteer-roles card with volunteering; both real people read it as job openings. *Simulated sorters don't misread labels the way people do: they can't stand in for real sorts on wording.*
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
+- 2026-12-02 · nonprofit site · FigJam stayed in the skill after we agreed not to use it. *No FigJam: users sort in UXtweak; the simulated sorts and the results live in the navigation proposal doc. A decision goes into the skill the moment it's made.*
