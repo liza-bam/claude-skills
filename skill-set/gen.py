@@ -144,7 +144,7 @@ cards = [
 
 # the users lane: what users do, beside the step it serves
 LT = rd - 130
-lane = (f'<div class="dg-lane dg-lane--people" style="position:absolute;left:{ULANE[0]}px;top:{LT}px;width:{ULANE[1]}px;height:{r11 + H["uat"] + 40 - LT}px">'
+lane = (f'<div class="dg-lane dg-lane--people" style="position:absolute;left:{ULANE[0]}px;top:{LT}px;width:{ULANE[1]}px;height:{r11 + H["uat"] + 40 - LT}px;background-color:#E3F8D2">'
         f'<div class="dg-lane-title" style="position:absolute;left:41px;top:39px">Users</div></div>')
 def pair(main, user, top, go, back):  # one arrow each way, inside the user card's height
     return [link(main, user, go, kind='people', at=top + 45, label_width=300),
@@ -182,7 +182,7 @@ links = [
     link('dm', 'drive', 'PDF', kind='system', label_width=150),
 ] + pair('disc', 'iv', rd, 'Questions', 'What people said') + pair('nav', 'cs', r6, 'Cards and sorters', 'Results') \
   + pair('content', 'ct', rc, 'Key texts', 'Clear or confusing') + pair('wire', 'wt', r9, 'The wireframes', 'What to fix') \
-  + pair('cdesign', 'pt', r10, 'Prototypes', 'What to fix') + [link('pt', 'uat', 'After the build', kind='people', label_width=300, label_class='dg-label--in-lane')]
+  + pair('cdesign', 'pt', r10, 'Prototypes', 'What to fix') + [link('pt', 'uat', 'After the build', kind='people', label_width=300, label_class='dg-label--users')]
 
 # Legend, in the empty corner beside the last two steps
 gx, gy, ch = 40, 24, 100
@@ -192,29 +192,29 @@ arrow = lambda col: f'<svg width="64" height="20" style="flex:none"><path d="M2 
 cells = [
     (sw(UX), 'UX family'), (sw(DISC), 'Discovery family'),
     (sw(DIAG), 'Diagrams family'), (sw(REC), 'Deliverables'),
-    (sw('#f2f3f3', '2.5px solid #7f8487'), 'Made together'), (sw('#edf2f8', '2.5px dashed #07498f'), 'Done by users'),
+    (sw('#f2f3f3', '2.5px solid #7f8487'), 'Made together'), (sw('#E3F8D2', '2.5px dashed #07498f'), 'Done by users'),
     (arrow('#4a7fd0'), 'Sandy or users at one end'), (arrow('#333638'), 'Between skills'),
     (im('logo-claude.svg'), 'Claude Docs, Claude Design'),
     (im('logo-googledrive.svg'), 'Google Drive'), (im('touch_app.svg'), 'UXtweak (no logo)'),
     (im('code.svg'), 'Code, published page'),
 ]
-LX, LW, cols = 40, W - 80, 4
+LX, LW, cols = 2440, W - 40 - 2440, 3
 cw = (LW - 64 - (cols - 1) * gx) // cols
 rowsn = -(-len(cells) // cols)
 lh = 32 + 46 + 24 + rowsn * ch + (rowsn - 1) * gy + 32
-leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r11 + H["uat"] + 80}px;width:{LW}px;height:{lh}px">',
+leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r11 + H["uat"] + 40 - lh}px;width:{LW}px;height:{lh}px">',
        '<div class="dg-legend-title" style="position:absolute;left:32px;top:32px">Legend:</div>']
 for i, (pic, word) in enumerate(cells):
     x0, y0 = 32 + (i % cols) * (cw + gx), 32 + 46 + 24 + (i // cols) * (ch + gy)
     leg.append(f'<div class="dg-legend-text" style="position:absolute;left:{x0}px;top:{y0}px;width:{cw}px;height:{ch}px;'
                f'display:flex;align-items:center;gap:20px;white-space:nowrap">{pic}<span style="color:#333638">{word}</span></div>')
 leg.append('</div>')
-HT = r11 + H['uat'] + 80 + lh + 40
+HT = r11 + H['uat'] + 40 + 40
 
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Sandy's skill set</title>
 <link rel="stylesheet" href="board.css">
-<style>body{{margin:0;background:#fff}}</style></head><body>
+<style>body{{margin:0;background:#fff}} .dg-label--users{{background:#E3F8D2}}</style></head><body>
 <div class="dg-board" id="board" style="width:{W}px;height:{HT}px">
 {lane}
 {band('stepA', r4, h4)}
