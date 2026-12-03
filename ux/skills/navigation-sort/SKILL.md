@@ -7,7 +7,7 @@ description: Runs card sorts for a product's navigation: a user sort through a U
 
 A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. No FigJam: users sort in UXtweak, and everything else lives in the navigation proposal doc.
 
-**In:** the profiles, the task priorities, the content table, the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts and the results, new labels proposed in the content table, and the planned site map (`site-map`).
+**In:** the profiles, the task priorities, the content table, the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts and the results, and new labels proposed in the content table. The planned site map comes later, after the content table.
 
 ## Kinds of sort, each in its own place
 
@@ -64,7 +64,7 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 
 - **Users:** when the operator says "analyse the study" (any time, or at the closing date), read UXtweak's Analysis tab in the browser before the 14 days are up. Then, in one reply written for a person (plain sentences, no symbols, fractions or "+"): what the study shows, saying how many people and who they were, and, if there are fewer than 10 real sorters, the "Which way?" question below. Read three views as text: Questionnaire (who sorted), Similarity matrix (how often each pair of cards was put together, as a table) and Categories (the names people gave). The Dendrogram is a chart, and its text gives only the card order. No re-analysis in code: add only what the tool doesn't give, the profile mix and the navigation proposal.
 - **Analyse the simulated sorts in code, never added together with users:** how often each pair of cards ends up in the same group; clusters with each category's agreement; the labels people gave each cluster; contested cards, split between groups, which need a way in from two sides.
-- **Write** the navigation proposal doc: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then new labels in the content table (marked as new wording for the client), and the planned site map through `site-map`.
+- **Write** the navigation proposal doc: one section per proposed category with its cards, agreement and candidate labels, then the contested cards and open decisions. Then new labels in the content table (marked as new wording for the client).
 
 ## When the evidence is inconclusive
 

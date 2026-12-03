@@ -17,8 +17,8 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 
 | Something existing to fit into? | Steps, in order |
 |---|---|
-| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
-| No (a new site or product) | user-profiles, task-priorities, navigation-sort (with site-map of the planned site), content-table, wireframes |
+| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, task-priorities, navigation-sort, content-table, site-map of the planned site, wireframes |
+| No (a new site or product) | discovery, user-profiles, task-priorities, navigation-sort, content-table, site-map of the planned site, wireframes |
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
@@ -71,7 +71,7 @@ Every step reads its input from files and writes its output to files, so any ste
 |---|---|---|
 | The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
-| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), navigation-sort (planned) | navigation-sort, wireframes |
+| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map after content-table (planned) | navigation-sort, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | task-priorities, navigation-sort, wireframes |
 | Task × device table | task-priorities | navigation-sort, content-table, wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | wireframes |
@@ -107,3 +107,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Four files per diagram crowded the Drive folder. *One kind in the folder: the PDF. The live original is on the canvas; other formats are exported on request.*
 - 2026-12-02 · all · Updating documents after a brief change would overwrite edits made by hand in Drive. *Read the Drive file as it is now, check for hand edits, and change it only through suggestions.*
 - 2026-12-02 · all · After the folder rule changed, Claude asked whether to apply it to the project too. *Apply an agreed skill change to the current project right away.*
+- 2026-12-02 · all · The planned site map came straight after the card sort, before anyone knew what each page holds. *Order: navigation sort, content table, then the planned site map, then wireframes.*
