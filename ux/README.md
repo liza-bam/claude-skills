@@ -5,12 +5,16 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Step | Skill |
 | --- | --- |
 | Start a project: Drive folder, the project doc (brief and case study) | [start-design-project](skills/start-design-project/) |
+| Discovery: stakeholders, competitors, the problem | coming next |
 | Collect what exists | [product-audit](skills/product-audit/) |
 | Map the site, current or planned | [site-map](skills/site-map/) |
-| Profiles of each audience | [user-profiles](skills/user-profiles/) |
+| Profiles of each audience, and the user tasks derived from them | [user-profiles](skills/user-profiles/) |
 | Card sorts for navigation | [navigation-sort](skills/navigation-sort/) |
 | Task priorities by device | [task-priorities](skills/task-priorities/) |
+| Journeys, one per profile | [user-journeys](skills/user-journeys/) |
+| Planned site map and service blueprint, together | [site-map](skills/site-map/), [service-blueprint](skills/service-blueprint/) |
 | Content table | coming next |
+| Process flows, one per main task | coming next |
 | Wireframes in code | coming next |
 
 Pictures come from [diagram-maker](../diagrams/skills/diagram-maker/).

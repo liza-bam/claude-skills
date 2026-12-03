@@ -7,7 +7,7 @@ description: Runs card sorts for a product's navigation: a user sort through a U
 
 A step in `ux-process`, after `user-profiles` and before `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. No FigJam: users sort in UXtweak, and everything else lives in the navigation proposal doc.
 
-**In:** the profiles and the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts, the results and the proposed labels. There is no content table yet: it comes later and takes the labels from the proposal, and the planned site map comes after it.
+**In:** the user tasks (the cards), the profiles (who sorts) and the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts, the results and the proposed labels. There is no content table yet: it comes later and takes the labels from the proposal, and the planned site map comes after it.
 
 ## Kinds of sort, each in its own place
 
@@ -28,7 +28,7 @@ Nothing else: the end date is set in UXtweak. Everything is in the product's mai
 
 **Rule: cards come only from the profiles' main tasks, at most about 20, the same set for every sort.**
 
-Main tasks are the tasks each profile marks **Main**, in its tasks list, written in the product's own words. Items that are part of another (a sub-group, a waitlist), not live yet, footer links and single roles under a list stay out; list them with the reason in the hand-over.
+Main tasks are the tasks marked **Main** in the user tasks doc, as written there. Items that are part of another (a sub-group, a waitlist), not live yet, footer links and single roles under a list stay out; list them with the reason in the hand-over.
 
 Example (a nonprofit support site, 18 cards): book a call, free consultation, each group, upcoming sessions, before you join, group leaders, emergency number; become a warmline navigator, open roles, join as a partner; make a donation, who we are, the team, partners, contact.
 

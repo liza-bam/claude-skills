@@ -5,7 +5,7 @@ description: Runs Sandy's UX process on a project (website redesign, new site, n
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `content-table`, `wireframes`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
 
@@ -17,10 +17,10 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 
 | Stage | Steps, in order |
 |---|---|
-| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, tasks first; user-journeys |
-| Design | navigation-sort, task-priorities, content-table, site-map of the planned site, process-flows, wireframes |
+| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them |
+| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each device, on the sorted pages); user-journeys (one per profile); site-map of the planned site and service-blueprint, together, checked against each other; content-table; process-flows (one per main task); wireframes |
 
-Discovery documents are research people read; they live in the Discovery folder. Design takes the profiles' tasks as written: no later step makes up its own tasks or rewords them.
+Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
@@ -74,8 +74,12 @@ Every step reads its input from files and writes its output to files, so any ste
 | The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map after content-table (planned) | navigation-sort, wireframes |
-| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | navigation-sort, task-priorities, wireframes |
-| Task × device table | task-priorities | content-table, site-map (planned), wireframes |
+| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | navigation-sort, task-priorities, user-journeys, wireframes |
+| User tasks, derived from the profiles, main ones marked | user-profiles | navigation-sort, task-priorities, user-journeys, content-table, process-flows, wireframes |
+| Task × device table | task-priorities | user-journeys, site-map (planned), service-blueprint, content-table, wireframes |
+| Journey maps, one per profile (diagram-maker) | user-journeys | site-map (planned), service-blueprint, process-flows |
+| Service blueprint (diagram-maker) | service-blueprint, with the planned site map | content-table, process-flows, wireframes |
+| Process flows, one per main task (diagram-maker) | process-flows | wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, content-table, site-map (planned), wireframes |
 | Wireframe template (code; published page) | wireframes | the client |
 
@@ -112,3 +116,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · The planned site map came straight after the card sort, before anyone knew what each page holds. *Order: navigation sort, content table, then the planned site map, then wireframes.*
 - 2026-12-02 · all · Task priorities ran before the card sort, so its page-by-page order ranked the current site's pages, which the sort was about to change. *Order: profiles, navigation sort, task priorities, content table, planned site map, wireframes. The cards come from the profiles' main tasks.*
 - 2026-12-02 · all · Discovery was treated as the new-product branch, opposite the audit. *Discovery runs for every project; the audit is part of it when something exists. Profiles, tasks and journeys are discovery; design takes the tasks as written.*
+- 2026-12-02 · all · The order was rebuilt around the tasks: profiles, then user tasks derived from them; the sort from tasks and profiles; task priorities from the sort; journeys; then the planned site map and the service blueprint side by side, so each checks the other. *Each step takes what the one before it made; the map shows where things are, the blueprint how they happen.*
