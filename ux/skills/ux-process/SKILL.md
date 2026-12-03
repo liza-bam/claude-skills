@@ -5,7 +5,7 @@ description: Runs Sandy's UX process on a project (website redesign, new site, n
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `product-audit`, `site-map`, `user-profiles`, `task-priorities`, `navigation-sort`, `content-table`, `wireframes`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `content-table`, `wireframes`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
 
@@ -17,8 +17,8 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 
 | Something existing to fit into? | Steps, in order |
 |---|---|
-| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, task-priorities, navigation-sort, content-table, site-map of the planned site, wireframes |
-| No (a new site or product) | discovery, user-profiles, task-priorities, navigation-sort, content-table, site-map of the planned site, wireframes |
+| Yes (a redesign; a new feature in a product) | product-audit of what the work fits into (the whole site, or only the part a feature plugs into; with site-map of the current site), user-profiles, navigation-sort, task-priorities, content-table, site-map of the planned site, wireframes |
+| No (a new site or product) | discovery, user-profiles, navigation-sort, task-priorities, content-table, site-map of the planned site, wireframes |
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
@@ -72,9 +72,9 @@ Every step reads its input from files and writes its output to files, so any ste
 | The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map after content-table (planned) | navigation-sort, wireframes |
-| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | task-priorities, navigation-sort, wireframes |
-| Task × device table | task-priorities | navigation-sort, content-table, wireframes |
-| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | wireframes |
+| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | navigation-sort, task-priorities, wireframes |
+| Task × device table | task-priorities | content-table, site-map (planned), wireframes |
+| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, content-table, site-map (planned), wireframes |
 | Wireframe template (code; published page) | wireframes | the client |
 
 ### Content table columns (shared by all steps)
@@ -108,3 +108,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · Updating documents after a brief change would overwrite edits made by hand in Drive. *Read the Drive file as it is now, check for hand edits, and change it only through suggestions.*
 - 2026-12-02 · all · After the folder rule changed, Claude asked whether to apply it to the project too. *Apply an agreed skill change to the current project right away.*
 - 2026-12-02 · all · The planned site map came straight after the card sort, before anyone knew what each page holds. *Order: navigation sort, content table, then the planned site map, then wireframes.*
+- 2026-12-02 · all · Task priorities ran before the card sort, so its page-by-page order ranked the current site's pages, which the sort was about to change. *Order: profiles, navigation sort, task priorities, content table, planned site map, wireframes. The cards come from the profiles' main tasks.*

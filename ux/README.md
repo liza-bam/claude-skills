@@ -8,8 +8,8 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Collect what exists | [product-audit](skills/product-audit/) |
 | Map the site, current or planned | [site-map](skills/site-map/) |
 | Profiles of each audience | [user-profiles](skills/user-profiles/) |
-| Task priorities by device | [task-priorities](skills/task-priorities/) |
 | Card sorts for navigation | [navigation-sort](skills/navigation-sort/) |
+| Task priorities by device | [task-priorities](skills/task-priorities/) |
 | Content table | coming next |
 | Wireframes in code | coming next |
 

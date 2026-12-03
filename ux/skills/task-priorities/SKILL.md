@@ -5,9 +5,9 @@ description: Lists each audience's tasks on phone, tablet and desktop, marks wha
 
 # Task priorities
 
-A step in `ux-process`, after `user-profiles`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `ux-process`, after `navigation-sort`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** the profiles, the brief, the content table, analytics if there are any. **Out:** a task priorities doc (Claude Docs), linked in the brief.
+**In:** the profiles, the navigation proposal (its categories and pages), the brief, the content table, analytics if there are any. **Out:** a task priorities doc (Claude Docs), linked in the brief.
 
 ## The rule
 
@@ -25,7 +25,7 @@ Breakpoints: phone under 768 px, tablet 768–1199 px, desktop 1200 px and wider
    - **Only here**: a tool this device has and the others don't.
    Add a short note in the cell saying what it looks like.
 3. **What exists on one device only, and what changes form**: one table of the site's parts (top bar, header, booking, filters, calendar, item pages, forms, paying, sharing) across the three devices.
-4. **Page by page**: the order of blocks from the top on each device; the first two are what fits on the first screen.
+4. **Page by page**, on the pages of the navigation proposal: the order of blocks from the top on each device; the first two are what fits on the first screen.
 5. **Open questions** (as tasks) and **sources**.
 
 ## Checks before handing over
@@ -35,7 +35,7 @@ Breakpoints: phone under 768 px, tablet 768–1199 px, desktop 1200 px and wider
 - **An assumption is marked as one** ("our assumption, to check with analytics").
 - **Say how sources were read**: opened, or seen in search results only.
 
-End with the doc, the open questions, and the next step from the recipe (usually `navigation-sort`).
+End with the doc, the open questions, and the next step from the recipe (usually `content-table`).
 
 ## Lessons
 
