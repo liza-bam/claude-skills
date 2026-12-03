@@ -79,3 +79,13 @@ Run `scripts/measure.py` on every page, every variant (each group, each role) an
 - 2026-12-03 · wireframes · Home opened with "Book a call" and never said what the service is; the top bar repeated the opening sentence. *Describe the service first; never say the same thing twice on one screen.*
 - 2026-12-03 · wireframes · Said Claude Design could not take the wireframes from memory, hedging. *Read a tool's instructions before saying what it cannot do.*
 - 2026-12-03 · wireframes · Waited for the operator to create the repo. *Create it in the built-in browser when the session cannot.*
+- 2026-12-03 · wireframes · The hero had two introductions, two booking actions and a floating box. *Hero: one heading, one line, one main action; the booking box aligned beside it.*
+- 2026-12-03 · wireframes · Headings, body and labels were one colour and nearly one size; a broken font shorthand made buttons 13px. *Hierarchy by size, weight and colour: body 17, h3 20, h2 28, h1 36; labels small and grey; buttons take the page font.*
+- 2026-12-03 · wireframes · Every section had a rule under it and the same padding. *Space separates sections, not lines; more space above a heading than below.*
+- 2026-12-03 · wireframes · Bands and info boxes were outlined like buttons. *Only what can be clicked gets an outline; information is tinted, no border.*
+- 2026-12-03 · wireframes · The groups table had half-empty columns, a Language column repeating the line under the name, and "Waitlist" in the date column. *Patchy data is a list, not a table; drop columns that are empty or repeat; a status never sits in a date column.*
+- 2026-12-03 · wireframes · Four identical filled buttons competed. *Button weight follows state: Register filled, Join the waitlist outlined.*
+- 2026-12-03 · wireframes · Register sat in the last column, far from the group's name. *An action sits next to the thing it acts on.*
+- 2026-12-03 · wireframes · Past calendar days could be clicked and entries were 20px tall. *Past days are not clickable; every target is at least 24px (WCAG 2.5.8).*
+- 2026-12-03 · wireframes · The motto showed twice and a "Groups" subheading repeated its section. *Nothing twice on a page: no subheading repeats its section heading.*
+- 2026-12-03 · wireframes · On tablet "Before you join" pushed the groups below the fold. *What people came for comes first; a side box under it lays its lists in two columns.*
