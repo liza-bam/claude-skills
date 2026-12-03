@@ -80,7 +80,7 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 
 ## When the evidence is inconclusive
 
-How many sorters it takes: 5 sorters match the final result only at a correlation of 0.75; 15 reach 0.90 and 30 reach 0.95 (Tullis and Wood, via Nielsen Norman Group: https://www.nngroup.com/articles/card-sorting-how-many-users-to-test/). About 10 to 15 already estimate the similarity matrix well (Journal of Classification, 2018: https://doi.org/10.1007/s00357-018-9292-8), and a small, simple card set needs fewer than a large one (UXtweak research: https://arxiv.org/abs/2509.03232). So fewer than 10 real sorters is inconclusive, and 10 (the free plan's cap) gives a draft, not a final structure.
+How many sorters it takes: 5 sorters match the final result only at a correlation of 0.75; 15 reach 0.90 and 30 reach 0.95 (Tullis and Wood, via Nielsen Norman Group: https://www.nngroup.com/articles/card-sorting-how-many-users-to-test/). About 10 to 15 already estimate the similarity matrix well (Journal of Classification: https://doi.org/10.1007/s00357-018-9292-8), and a small, simple card set needs fewer than a large one (UXtweak research: https://arxiv.org/abs/2509.03232). So fewer than 10 real sorters is inconclusive, and 10 (the free plan's cap) gives a draft, not a final structure.
 
 When it's inconclusive, do all three, in this order:
 1. **Simulated sorts and comparable websites, right away.** Simulated sorts sit next to the real ones, labelled "simulated", never added into the count. Comparable sites (organizations serving the same people) show the menu patterns people already know; mark each finding with its source.
