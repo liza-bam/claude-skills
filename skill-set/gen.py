@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # Builds board.html: Sandy's skill set, from starting a project to wireframes,
 # with each step's deliverables and where each one is kept.
-UX, DISC, DIAG, SANDY, REC = '#e3eefb', '#dcf5ee', '#fde6da', '#edf2f8', '#fff3c4'
-L, S, M, D, O = (40, 520), (700, 600), (1520, 380), (2100, 380), (2700, 440)
+UX, DISC, DIAG, SANDY, REC, USER = '#e3eefb', '#dcf5ee', '#fde6da', '#edf2f8', '#fff3c4', '#f9fafa'
+L, U, S, M, D, O = (40, 520), (710, 600), (1720, 600), (2540, 380), (3120, 380), (3720, 440)
+ULANE = (680, 660)  # the users lane: frame left and width
 W = O[0] + O[1] + 40
 GAP, PAD, LH = 150, 24, 40
 
@@ -56,8 +57,8 @@ C = {
  'mapnow': ('account_tree.svg', 'site-map', ['Maps the', 'current site'], [f'{GD}Current site map']),
  'prof': ('groups.svg', 'user-profiles', ['Profiles of each audience,', 'then their tasks'],
           [f'{GD}Profiles', f'{GD}User tasks, main ones marked', f'{GD}Profiles board']),
- 'nav': ('style.svg', 'navigation-sort', ['Cards from the main tasks,', 'sorters from the profiles'],
-         [f'{TA}User card sort, a UXtweak study', f'{GD}Navigation proposal, with labels']),
+ 'nav': ('style.svg', 'navigation-sort', ['Reads the card sort,', 'proposes the navigation'],
+         [f'{GD}Navigation proposal, with labels']),
  'tasks': ('devices.svg', 'task-priorities', ['Each task at each breakpoint,', 'page by page'], [f'{GD}Task priorities']),
  'jour': ('directions_walk.svg', 'user-journeys', ['As-is, one per profile,', 'before, on and after the site'], [f'{GD}As-is journey maps']),
  'blue': ('schema.svg', 'service-blueprint', ['As-is, the layer', 'under each journey'], [f'{GD}As-is blueprints']),
@@ -69,6 +70,13 @@ C = {
  'wire': ('web.svg', 'wireframes', ['Template in code,', 'at four breakpoints'], [f'{CO}Wireframes, a repo and a page']),
  'cdesign': ('logo-claude.svg', 'Claude Design', ['The wireframes as artboards,', 'for layout, flow and UX'], [f'{CL}Wireframes canvas']),
  'dm': ('draw.svg', 'diagram-maker', ['Draws every', 'diagram'], []),
+ # what users do, in their own lane
+ 'iv': ('record_voice_over.svg', 'Interviews', ['Real people, about', 'their needs'], []),
+ 'cs': ('dashboard_customize.svg', 'Card sort', ['Cards from the main tasks,', 'sorters from the profiles'], [f'{TA}User card sort, a UXtweak study']),
+ 'ct': ('ink_highlighter.svg', 'Content test', ['Key texts marked', 'clear or confusing'], []),
+ 'wt': ('ads_click.svg', 'Wireframe testing', ['Tasks from the journeys,', 'on the wireframes'], []),
+ 'pt': ('preview.svg', 'Prototype testing', ['Per feature, from the flows', 'and the wireframe results'], []),
+ 'uat': ('verified.svg', 'UAT', ['On the built site,', 'before launch'], []),
 }
 H = {k: height(v[2], v[3]) for k, v in C.items()}
 
@@ -84,7 +92,7 @@ y += PAD; rj = row(H['jour']); rb = row(H['blue']); y += PAD
 r6 = row(H['nav']); r7 = row(H['tasks'])
 y += PAD; rtj = row(H['tojour']); rt = row(H['tobe']); y += PAD
 y += PAD; rm = row(H['mapnew']); rf = row(H['flows']); y += PAD
-rc = row(H['content']); r9 = row(H['wire']); r10 = row(H['cdesign'])
+rc = row(H['content']); r9 = row(H['wire']); r10 = row(H['cdesign']); r11 = row(H['uat'])
 
 def vband(id, top, bottom):
     x, w = S[0] - PAD, S[1] + 2 * PAD
@@ -129,8 +137,18 @@ cards = [
     c('mapnew', S, rm, H['mapnew'], UX), c('flows', S, rf, H['flows'], UX),
     c('content', S, rc, H['content'], UX), c('wire', S, r9, H['wire'], UX), c('cdesign', S, r10, H['cdesign'], UX),
     c('dm', D, dtop, dbot - dtop, DIAG), cv, dr,
-    rec('prefs', r9 + (H['wire'] - 3 * LH - 36) // 2, 'logo-claude.svg', ['Design preferences', 'from the client,', 'in the brief']).__getitem__(0).replace(f'left:{O[0]}px', f'left:{L[0]}px').replace(f'width:{O[1]}px', f'width:{L[1] - 60}px'),
+    rec('prefs', r9 + (H['wire'] - 3 * LH - 36) // 2, 'logo-claude.svg', ['Design preferences', 'from the client,', 'in the brief']).__getitem__(0).replace(f'left:{O[0]}px', f'left:{M[0]}px').replace(f'width:{O[1]}px', f'width:{L[1] - 60}px'),
+    c('iv', U, rd, H['iv'], USER), c('cs', U, r6, H['cs'], USER), c('ct', U, rc, H['ct'], USER),
+    c('wt', U, r9, H['wt'], USER), c('pt', U, r10, H['pt'], USER), c('uat', U, r11, H['uat'], USER),
 ] + heads
+
+# the users lane: what users do, beside the step it serves
+LT = rd - 130
+lane = (f'<div class="dg-lane dg-lane--people" style="position:absolute;left:{ULANE[0]}px;top:{LT}px;width:{ULANE[1]}px;height:{r11 + H["uat"] + 40 - LT}px">'
+        f'<div class="dg-lane-title" style="position:absolute;left:41px;top:39px">Users</div></div>')
+def pair(main, user, top, go, back):  # one arrow each way, inside the user card's height
+    return [link(main, user, go, kind='people', at=top + 45, label_width=300),
+            link(user, main, back, kind='people', at=top + 116, label_width=300)]
 
 YES = ''
 links = [
@@ -162,7 +180,9 @@ links = [
     link('flows', 'dm', 'Flows', kind='system', label_width=260),
     link('dm', 'canvas', 'Live original', kind='system', label_width=150),
     link('dm', 'drive', 'PDF', kind='system', label_width=150),
-]
+] + pair('disc', 'iv', rd, 'Questions', 'What people said') + pair('nav', 'cs', r6, 'Cards and sorters', 'Results') \
+  + pair('content', 'ct', rc, 'Key texts', 'Clear or confusing') + pair('wire', 'wt', r9, 'The wireframes', 'What to fix') \
+  + pair('cdesign', 'pt', r10, 'Prototypes', 'What to fix') + [link('pt', 'uat', 'After the build', kind='people', label_width=300, label_class='dg-label--in-lane')]
 
 # Legend, in the empty corner beside the last two steps
 gx, gy, ch = 40, 24, 100
@@ -172,8 +192,8 @@ arrow = lambda col: f'<svg width="64" height="20" style="flex:none"><path d="M2 
 cells = [
     (sw(UX), 'UX family'), (sw(DISC), 'Discovery family'),
     (sw(DIAG), 'Diagrams family'), (sw(REC), 'Deliverables'),
-    (sw('#f2f3f3', '2.5px solid #7f8487'), 'Made together'),
-    (arrow('#4a7fd0'), 'Sandy at one end'), (arrow('#333638'), 'Between skills'),
+    (sw('#f2f3f3', '2.5px solid #7f8487'), 'Made together'), (sw('#edf2f8', '2.5px dashed #07498f'), 'Done by users'),
+    (arrow('#4a7fd0'), 'Sandy or users at one end'), (arrow('#333638'), 'Between skills'),
     (im('logo-claude.svg'), 'Claude Docs, Claude Design'),
     (im('logo-googledrive.svg'), 'Google Drive'), (im('touch_app.svg'), 'UXtweak (no logo)'),
     (im('code.svg'), 'Code, published page'),
@@ -182,20 +202,21 @@ LX, LW, cols = 40, W - 80, 4
 cw = (LW - 64 - (cols - 1) * gx) // cols
 rowsn = -(-len(cells) // cols)
 lh = 32 + 46 + 24 + rowsn * ch + (rowsn - 1) * gy + 32
-leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r10 + H["cdesign"] + 80}px;width:{LW}px;height:{lh}px">',
+leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r11 + H["uat"] + 80}px;width:{LW}px;height:{lh}px">',
        '<div class="dg-legend-title" style="position:absolute;left:32px;top:32px">Legend:</div>']
 for i, (pic, word) in enumerate(cells):
     x0, y0 = 32 + (i % cols) * (cw + gx), 32 + 46 + 24 + (i // cols) * (ch + gy)
     leg.append(f'<div class="dg-legend-text" style="position:absolute;left:{x0}px;top:{y0}px;width:{cw}px;height:{ch}px;'
                f'display:flex;align-items:center;gap:20px;white-space:nowrap">{pic}<span style="color:#333638">{word}</span></div>')
 leg.append('</div>')
-HT = r10 + H['cdesign'] + 80 + lh + 40
+HT = r11 + H['uat'] + 80 + lh + 40
 
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Sandy's skill set</title>
 <link rel="stylesheet" href="board.css">
 <style>body{{margin:0;background:#fff}}</style></head><body>
 <div class="dg-board" id="board" style="width:{W}px;height:{HT}px">
+{lane}
 {band('stepA', r4, h4)}
 {vband('stepJ', rj, rb + H['blue'])}
 {vband('stepT', rtj, rt + H['tobe'])}
@@ -205,7 +226,7 @@ html = f'''<!DOCTYPE html>
 {chr(10).join(cards)}
 {chr(10).join(leg)}
 </div>
-<p class="dg-caption" style="margin:24px 40px;width:{W - 80}px">How Sandy's skills run a design project. Discovery, for every project: discovery, an audit when something exists, profiles and their tasks, and as-is journeys with a blueprint under each. Design: card sort, task priorities, to-be journeys with a blueprint under each, the planned site map with process flows, the content table, and wireframes, which also take the client's design preferences from the brief; once published, the wireframes go into Claude Design. diagram-maker draws every map; each step lists its deliverables and where each is kept. Any step can be skipped.</p>
+<p class="dg-caption" style="margin:24px 40px;width:{W - 80}px">How Sandy's skills run a design project. Discovery, for every project: discovery, an audit when something exists, profiles and their tasks, and as-is journeys with a blueprint under each. Design: the navigation from the card sort, task priorities, to-be journeys with a blueprint under each, the planned site map with process flows, the content table, and wireframes, which also take the client's design preferences from the brief; once published, the wireframes go into Claude Design. Users, in their own lane: interviews in discovery, the card sort, a content test, wireframe testing, prototype testing per feature, and UAT on the built site. diagram-maker draws every map; each step lists its deliverables and where each is kept. Any step can be skipped.</p>
 <script src="board.js"></script>
 </body></html>'''
 open('board.html', 'w').write(html)
