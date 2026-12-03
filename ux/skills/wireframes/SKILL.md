@@ -17,10 +17,12 @@ The last design step in `ux-process`; usable on its own. Follow the shared rules
 
 ## 2. Content
 
-- The product's own text, word for word, in every language it has, in one data file. Nothing summarised.
-- Missing facts are invented as plausible samples; dynamic data (dates, times, spots, joining details) is sample data. No [to confirm] markers and no question lists: a wireframe is a rough sample of how it will look.
-- Write for the user: plain verbs, sentence case. No strings joined with middle dots, no all-caps labels, no arrows in links or buttons.
-- The home page opens by saying what the service is, then the main action.
+- **Read the live site first,** in the built-in browser: every page, every pop-up and hidden section, every language, the page titles and descriptions. Earlier notes are no substitute.
+- **Take the text as it is, with no exceptions.** Word for word, nothing summarised, nothing reworded.
+- **Never invent anything.** A number, a field, a name, a role, a quote, a price, a date: if the site does not have it, skip it. The row, the column or the block is left out, not filled with a sample or a placeholder.
+- Dynamic data counts too: sessions come from the schedule the site states; what it does not state (spots left, a time it leaves to the booking page) is skipped.
+- Interface words (buttons, headings, labels) are the only words you write: plain verbs, sentence case. They never claim anything about the organisation. No strings joined with middle dots, no all-caps labels, no arrows in links or buttons.
+- The home page opens by saying what the service is, in the site's own words, then the main action. Never the same sentence twice on one screen.
 
 ## 3. Look
 
@@ -60,7 +62,7 @@ Run `scripts/measure.py` on every page, every variant (each group, each role) an
 ## Checks before handing over
 
 - Every page and pop-up of the site map and forms board is built, and nothing else.
-- The text is the product's own, word for word; every invented value is plausible.
+- The text is the site's own, word for word; nothing is invented; whatever the site lacks is skipped.
 - `measure.py` reports nothing at any breakpoint, variant or language.
 - The repo is private and pushed; the page is published; both are linked in the brief.
 
@@ -69,9 +71,11 @@ Run `scripts/measure.py` on every page, every variant (each group, each role) an
 - 2026-12-02 · wireframes · The calendar ran off the screen and card fields spilled on a phone; Sandy found them. *Measure every page, pop-up and breakpoint before sending.*
 - 2026-12-02 · wireframes · The preview scaled the page down to fit, then showed a full-width view. *Show real fixed widths only.*
 - 2026-12-02 · wireframes · Desktop was set at 1440 with no laptop size. *Four breakpoints: phone, tablet, small display 1200, desktop 1440.*
-- 2026-12-02 · wireframes · Missing facts were flagged [to confirm] and listed for the client. *Invent them; dynamic data is sample data.*
+- 2026-12-02 · wireframes · Missing facts were flagged [to confirm] and listed for the client. *No placeholders and no question lists in wireframes.*
 - 2026-12-02 · wireframes · Blocks stacked with holes beside them, short lists stretched across the page, filters took three rows. *A scalable grid, blocks sized to content, no holes, compact controls.*
 - 2026-12-02 · wireframes · Only part of the site's text was used. *Put in the actual content, all of it.*
+- 2026-12-03 · wireframes · Team roles, two partners, a quote, an EIN, impact numbers and donation amounts were invented, though the site had the real partners. *Absolutely zero fantasies: take the content from the site as it is; a missing number or field is skipped.*
+- 2026-12-03 · wireframes · The home page was built from old notes and missed the site's own title line. *Read the live site before building.*
 - 2026-12-03 · wireframes · Home opened with "Book a call" and never said what the service is; the top bar repeated the opening sentence. *Describe the service first; never say the same thing twice on one screen.*
 - 2026-12-03 · wireframes · Said Claude Design could not take the wireframes from memory, hedging. *Read a tool's instructions before saying what it cannot do.*
 - 2026-12-03 · wireframes · Waited for the operator to create the repo. *Create it in the built-in browser when the session cannot.*
