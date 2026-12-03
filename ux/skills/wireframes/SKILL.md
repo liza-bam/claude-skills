@@ -1,34 +1,42 @@
 ---
 name: wireframes
-description: Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a private repo and a published page.
+description: Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a private repo and a published page, then into Claude Design.
 ---
 
 # Wireframes
 
 The last design step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a private repo `<project>-wireframes` and a published page of it, both linked in the brief.
+**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a private repo `<project>-wireframes`, a published page of it and a Claude Design canvas made from it, all linked in the brief.
 
-## 1. Before building
+Do the steps in this order. Each step is done when its last line holds.
 
-- Read every input above. Pages and pop-ups come from the site map and the forms board, no more and no fewer; what each page holds, and in what order, comes from the task priorities.
-- Load `frontend-design` and follow it for layout and copy. The look stays plain (step 3).
+## 1. Read the inputs
+
+- Read the site map, the forms board, the task priorities, the content table and the brief.
+- List the pages and pop-ups to build: those on the site map and the forms board, no more and no fewer.
+- For each page, write down its blocks in the task priorities' order, per breakpoint.
+- Load `frontend-design` and follow it for layout and copy; the look stays plain (step 6).
 - Say in one line what will be built: the pages, the pop-ups, the breakpoints.
 
-## 2. Content
+Done when every page and pop-up has its list of blocks.
 
-- **Read the live site first,** in the built-in browser: every page, every pop-up and hidden section, every language, the page titles and descriptions. Earlier notes are no substitute.
-- **Take the text as it is, with no exceptions.** Word for word, nothing summarised, nothing reworded.
-- **Never invent anything.** A number, a field, a name, a role, a quote, a price, a date: if the site does not have it, skip it. The row, the column or the block is left out, not filled with a sample or a placeholder.
-- Dynamic data counts too: sessions come from the schedule the site states; what it does not state (spots left, a time it leaves to the booking page) is skipped.
-- Interface words (buttons, headings, labels) are the only words you write: plain verbs, sentence case. They never claim anything about the organisation. No strings joined with middle dots, no all-caps labels, no arrows in links or buttons.
-- The home page opens by saying what the service is, in the site's own words, then the main action. Never the same sentence twice on one screen.
+## 2. Read the live site
 
-## 3. Look
+- Open every page in the built-in browser: every pop-up, hidden section and script-rendered block, every language, every page title and description. Earlier notes are no substitute.
 
-Default and plain: greys, one blue for actions (`#07498f`, white text on it), a system sans. No palette or brand until the design system. Never dark text on a dark fill.
+Done when every page of the site has been opened in every language.
 
-## 4. Grid and breakpoints
+## 3. Put in the content
+
+- Copy the site's text into `data.js`, all of it, word for word, in every language. Nothing summarised, nothing reworded, nothing left out.
+- Never invent anything: a number, a field, a name, a role, a quote, a partner, an ID, a price, an amount, a date. If the site does not have it, the row, column or block is left out. No sample values, no placeholders, no [to confirm], no question lists.
+- Dynamic data comes from what the site states: sessions from the schedule it gives. What it does not state (spots left, a time it leaves to the booking page) is skipped.
+- Interface words (buttons, headings, labels) are the only words you write, kept apart from the site's text: plain verbs, sentence case, no claims about the organisation, no strings joined with middle dots, no all-caps labels, no arrows in links or buttons.
+
+Done when every text on every page comes from `data.js` and every value in it is on the live site.
+
+## 4. Set up the grid
 
 | Breakpoint | Width | Preview at | Columns |
 |---|---|---|---|
@@ -37,34 +45,83 @@ Default and plain: greys, one blue for actions (`#07498f`, white text on it), a 
 | Small display | 1200–1439 | 1200 | 12 |
 | Desktop | 1440 and up | 1440, content 1200 | 12 |
 
-- The grid is set by tokens (columns, gap, margin, maximum width) in one place, so it scales.
-- Every block says how many columns it takes at each breakpoint, sized to its content: short lists 3–4 columns, running text 6–7 (lines under about 72 characters), tables and calendars 12.
-- No row half empty: a short block shares its row; two columns end close together (move a block, or widen the longer column by one).
-- Lists that grow (groups, roles, sessions) are dense tables or rows, built for many more items than today, not a grid of identical cards.
-- Controls are compact: filters as a few selects in the toolbar they filter, not rows of chips.
+- Put the grid tokens (columns, gap, margin, maximum width) first in `style.css`, in one place, so the grid scales.
 
-## 5. Build
+Done when changing one token changes every page.
+
+## 5. Lay out each page
+
+Top to bottom in the task priorities' order, at each breakpoint:
+
+- **What the page is for comes first.** The home page opens by saying what the service is, in the site's own words, then the main action. The hero holds one heading, one line and one main action, with the booking box aligned beside it.
+- **Nothing twice.** No sentence twice on one screen; no subheading repeats its section heading.
+- **Blocks sized to content.** Every block says how many columns it takes at each breakpoint: short lists 3–4 columns, running text 6–7 (lines under about 72 characters), tables and calendars 12.
+- **No holes.** No row half empty: a short block shares its row; two columns end close together (move a block, or widen the longer column by one).
+- **Lists that grow** (groups, roles, sessions) are rows built for many more items than today (4 today: design for 20), not a grid of identical cards. Patchy data is a list, not a table; drop a column that is empty or repeats a line already shown; a status never sits in a date column.
+- **An action sits next to the thing it acts on.**
+- **Compact controls.** Filters are a few selects in the toolbar they filter, not rows of chips.
+- **A side box** goes under the main content on tablet, its lists in two columns.
+
+Done when every block of step 1's list is placed at all four breakpoints.
+
+## 6. Style it plain
+
+- Greys, one blue for actions (`#07498f`, white text on it), a system sans. Never dark text on a dark or coloured fill.
+- Hierarchy by size, weight and colour: body 17, h3 20, h2 28, h1 36; labels small and grey. Buttons take the page font.
+- Space separates sections, not lines; more space above a heading than below it.
+- Only what can be clicked gets an outline; information is tinted, with no border.
+- Button weight follows state: the open action filled (Register), the others outlined (Join the waitlist).
+- Every target is at least 24px (WCAG 2.5.8). Past days in a calendar are shown, not clickable.
+- No palette, logo or brand font. Wireframes carry no brand, so they are never the source of a design system: a design system is built from the brand's own sources (logo, colours, fonts, the live site).
+
+Done when no colour, size or border breaks a line above.
+
+## 7. Build
 
 - Files: `index.html`, `style.css` (grid tokens first), `data.js` (the content), `app.js` (pages, pop-ups, preview bar).
 - The preview bar picks the page and the breakpoint at its real width: Phone 390, Tablet 834, Small display 1200, Desktop 1440. It opens at the largest that fits. Never scale the page down to fit, and no full-width option.
 - Every pop-up and in-place element on the forms board works: it opens, holds what the board says, and its buttons lead where the board says.
 
-## 6. Measure, then send
+Done when every page and pop-up opens from the preview bar and its links.
 
-Run `scripts/measure.py` on every page, every variant (each group, each role) and every language, at all four breakpoints. It reports anything outside the page and any row with a hole (cells differing by more than 100 px and 25%). Fix until it reports nothing, then look at the screenshots yourself. Never send before this.
+## 8. Measure
 
-## 7. Ship
+- Run `scripts/measure.py` on every page, every variant (each group, each role) and every language, at all four breakpoints. It reports anything outside the page and any row with a hole (cells differing by more than 100 px and 25%).
+- Fix until it reports nothing, then look at the screenshots yourself.
+
+Done when `measure.py` reports nothing and the screenshots show no overflow or hole. Never send before this.
+
+## 9. Review
+
+- A fresh agent checks the output against the live site, the inputs, the checks below and the shared checks in `ux-process`. Fix every failed check and rerun it.
+
+Done when the review returns nothing.
+
+## 10. Ship
 
 - **Repo:** a new private repo `<project>-wireframes` under the operator's account, with a short README naming the files. If this session cannot create repos, create it in the built-in browser at https://github.com/new (private, no README), then attach it and push. Never a public repo, and never the skills repo (no client names there).
-- **Page:** publish the same files as one page and link both the repo and the page in the brief's files table, replacing an earlier version's row.
-- **Claude Design:** its canvas makes working, interactive boards (links between boards, pop-ups, fluid page boards). When the operator wants the wireframes there, convert the pages to its board format; read the Design type's instructions before saying what it can or cannot do.
+- **Page:** publish the same files as one page (`style.css`, `data.js` and `app.js` inlined into `index.html`) and link both the repo and the page in the brief's files table, replacing an earlier version's row.
+
+Done when the repo is pushed, the page is published and both are linked in the brief.
+
+## 11. Move into Claude Design
+
+- After the page is published, the wireframes go into Claude Design: one canvas, `<Project> wireframes`, with every page and pop-up as an artboard. Artboards are code (`.dc.html`), so the wireframes move as code.
+- Read the Design type's instructions before building, and before saying what it can or cannot do.
+- Link the canvas in the brief's files table.
+
+Done when every page and pop-up is an artboard on the canvas and the canvas is linked in the brief.
+
+## 12. Hand over
+
+- Say what was made and where, and that the next step waits for Sandy's yes. Write this step's lessons below.
 
 ## Checks before handing over
 
 - Every page and pop-up of the site map and forms board is built, and nothing else.
 - The text is the site's own, word for word; nothing is invented; whatever the site lacks is skipped.
 - `measure.py` reports nothing at any breakpoint, variant or language.
-- The repo is private and pushed; the page is published; both are linked in the brief.
+- The repo is private and pushed; the page is published; the Claude Design canvas holds every page and pop-up; all three are linked in the brief.
 
 ## Lessons
 
@@ -89,3 +146,5 @@ Run `scripts/measure.py` on every page, every variant (each group, each role) an
 - 2026-12-03 · wireframes · Past calendar days could be clicked and entries were 20px tall. *Past days are not clickable; every target is at least 24px (WCAG 2.5.8).*
 - 2026-12-03 · wireframes · The motto showed twice and a "Groups" subheading repeated its section. *Nothing twice on a page: no subheading repeats its section heading.*
 - 2026-12-03 · wireframes · On tablet "Before you join" pushed the groups below the fold. *What people came for comes first; a side box under it lays its lists in two columns.*
+- 2026-12-03 · wireframes · The handoff named a design system "made from the wireframes" and Claude started building it. *Wireframes carry no brand; a design system is built from the brand's own sources, never from wireframes.*
+- 2026-12-03 · wireframes · Claude Design was written as optional, though the flow is content and priorities, wireframes, published, then Claude Design. *After publishing, the wireframes always go into Claude Design.*
