@@ -62,7 +62,7 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
      - **Respondent identification: Anonymous** for a public link. Asking everyone for an email before they start makes people leave, above all people in a hard time; those who want to help again leave an email in the optional last question, saved with their sort. The cost: someone sorting twice isn't caught, so watch for two near-identical sorts in a row. **Email address** only for a known list (the team, partners).
      - **Closing rule: Closing date.** The operator picks the date (a few days to a week); the results must be read within 14 days of it. The same date goes in the invitation. Not Respondent limit: the free plan stops at 10 anyway.
      - No password, video recording off.
-   - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
+   - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). After the last label, click outside the field instead of Enter, or it isn't saved. Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
    - Messages: turn on "Privacy information & Consent". Replace the Instructions text with ours (its keyboard select-all doesn't work: select the editor's contents in a script, delete, type, then turn bold off).
    - Questionnaire: turn on Post-study questions; Q1 is the optional question, single line text, Answer required off. Tick "Questions in this study collect personal data" and pick Q1.
    - Read every field back after a reload.
@@ -111,4 +111,5 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · The operator asked whether Anonymous was right. *Anonymous for a public link, Email address only for a known list; explain each setting's reason to the operator as you set it up.*
 - 2026-12-02 · nonprofit site · The operator asked what to put in Closing rule, then chose 3 days. *Closing date is the operator's pick; the same date in the invitation; no respondent limit on the free plan.*
 - 2026-12-02 · nonprofit site · The operator asked whether she must look at the screen or stay signed in all the time. *Say it plainly up front: Claude reads the results as text; she keeps nothing open except the desktop app on the reading day.*
+- 2026-12-02 · nonprofit site · The last card's label wasn't saved, and Launch stopped on "Issue with card 18". *Click outside the field after the last label; reload and read every card back before Launch.*
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
