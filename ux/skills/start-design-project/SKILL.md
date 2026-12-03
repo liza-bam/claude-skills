@@ -26,10 +26,11 @@ Then create one Claude Doc named after the project, outside any claude.ai Projec
 2. Goals and what success looks like
 3. Audiences, in the client's words
 4. Scope: kind of project, what already exists that the work has to fit into (if anything), and what is out of scope
-5. Constraints: technical (the current platform, and the platform for the new site), business (time, budget for tools), design (brand, accessibility). Only the client's constraints, never our own working decisions.
+5. Constraints: technical (the current platform, and the platform for the new site), business (time, budget for tools). Only the client's constraints, never our own working decisions.
 6. Stakeholders, and who gives the yes
 7. Existing research and data (analytics, earlier studies, assets), with links
 8. Schedule and deadlines
+9. Design preferences: what the client likes and dislikes, in their words; sites or apps they point to as examples, with links; the brand (colours, fonts, logo, or none); the accessibility level. Wireframes read it.
 
 A gap is a [to confirm] placeholder. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
 
@@ -64,3 +65,4 @@ Put a PDF of the Brief tab in the Discovery folder, "Brief (version N, <date>).p
 - 2026-12-02 · start · The operator wants to see the brief as it's written. *Open the doc the moment it exists and keep it open.*
 - 2026-12-02 · start · An editable copy of the brief in Drive could be changed by hand and drift from the Brief tab. *The copy is a PDF: edits happen only in the Brief tab.*
 - 2026-12-02 · start · Only a Discovery subfolder was made, so later deliverables had nowhere to go. *Make every stage's folder at the start: Discovery, Navigation and content, Wireframes. Navigation and content share one folder: each feeds the other.*
+- 2026-12-02 · start · The client's design wishes sat inside the constraints, where wireframes wouldn't look. *Design preferences are their own brief section, and wireframes read it.*

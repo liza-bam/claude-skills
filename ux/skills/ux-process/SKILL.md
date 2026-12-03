@@ -18,7 +18,7 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 | Stage | Steps, in order |
 |---|---|
 | Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
-| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes |
+| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes, from the content table, the task priorities and the brief's design preferences |
 
 Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.
 
@@ -78,7 +78,7 @@ Every step reads its input from files and writes its output to files, so any ste
 
 | File | Written by | Read by |
 |---|---|---|
-| The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
+| The brief (Brief tab of the project doc): the nine sections (the ninth, design preferences, feeds wireframes), chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map with process-flows (planned) | navigation-sort, content-table, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, wireframes |
@@ -88,7 +88,7 @@ Every step reads its input from files and writes its output to files, so any ste
 | To-be journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in design | site-map (planned), process-flows, content-table, wireframes |
 | Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
-| Wireframe template (code; published page) | wireframes | the client |
+| Wireframe template (code; published page), built from the content table, the task priorities and the brief's design preferences | wireframes | the client |
 
 ### Content table columns (shared by all steps)
 
