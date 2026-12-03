@@ -7,7 +7,7 @@ description: Researches each audience of a product and writes profiles (who they
 
 A step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** the audiences the client names, `ux/brief.md` and the content table if they exist. **Out:** a profiles doc (Claude Docs) and a profiles board (`diagram-maker`).
+**In:** the audiences the client names, the brief and the content table if they exist. **Out:** a profiles doc (Claude Docs) and a profiles board (`diagram-maker`).
 
 ## Steps
 

@@ -7,7 +7,7 @@ description: Lists each audience's tasks on phone, tablet and desktop, marks wha
 
 A step in `ux-process`, after `user-profiles`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** the profiles, `ux/brief.md`, the content table, analytics if there are any. **Out:** a task priorities doc (Claude Docs), linked in the brief.
+**In:** the profiles, the brief, the content table, analytics if there are any. **Out:** a task priorities doc (Claude Docs), linked in the brief.
 
 ## The rule
 

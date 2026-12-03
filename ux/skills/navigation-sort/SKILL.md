@@ -7,7 +7,7 @@ description: Runs card sorts for a product's navigation: a team sort in FigJam, 
 
 A step in `ux-process`, after `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. FigJam is reached through the Figma connector: load `figma-use` and `figma-use-figjam` before the first `use_figma` call.
 
-**In:** the profiles, the task priorities, the content table, `ux/brief.md`. **Out:** the FigJam board, a navigation proposal (Claude Docs), new labels proposed in the content table, and the planned site map (`site-map`).
+**In:** the profiles, the task priorities, the content table, the brief. **Out:** the FigJam board, a navigation proposal (Claude Docs), new labels proposed in the content table, and the planned site map (`site-map`).
 
 ## Three kinds of sort, each in its own place
 

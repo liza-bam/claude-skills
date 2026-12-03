@@ -7,7 +7,7 @@ description: Collects what already exists in a product (site, app or client mate
 
 Step 1 of most recipes in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** a URL, an app, or the client's materials. **Out:** `ux/brief.md`, the content table (Claude Sheets), the site map (from `site-map`).
+**In:** a URL, an app, or the client's materials. **Out:** findings added to the brief, the content table (Claude Sheets), the site map (from `site-map`).
 
 ## Steps
 
@@ -24,7 +24,7 @@ Step 1 of most recipes in `ux-process`; usable on its own. Follow the shared rul
 ## Write
 
 - **Content table** in Claude Sheets with the columns in `ux-process`. Fill Key, Page and block, Full text, Source URL, Language and Status now; the short versions come later in `content-table`. One row per block per language.
-- **`ux/brief.md`**: product, audiences, client requirements, facts, gaps as questions, analytics, links to every file.
+- **The brief** (made by `start-design-project`): add what the audit found (facts, gaps as questions, analytics, links to every file) to its sections; never start a second brief.
 - **Site map:** run `site-map` on the inventory from steps 1–4; it draws with `diagram-maker`. For an app or materials without pages, map the screens or sections the same way.
 
 End with what was collected, the questions for the client, and the next step from the recipe.

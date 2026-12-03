@@ -1,6 +1,6 @@
 ---
 name: start-design-project
-description: Starts a UX design project: makes the project's Google Drive folder with a Discovery subfolder, collects the brief, and starts the case study as a Claude Doc. The first skill under the UX umbrella.
+description: Starts a UX design project: makes the project's Google Drive folder with a Discovery subfolder, writes the brief and starts the case study in one Claude Doc, and copies the brief into Drive. The first skill under the UX umbrella.
 ---
 
 # Start a design project
@@ -14,27 +14,41 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 - Claude creates them itself: the connector can usually change only files it made, so a folder made by hand could be read but not written to.
 - Client-facing deliverables are saved here.
 
-## 2. The brief
+## 2. The project doc: Brief tab
 
-What the brief includes is still being decided. For now, ask in one short message only what isn't known yet:
-- What kind of project: redesign of a site, new site, new feature in a product, or one step only ("just profiles").
-- The client and the product (URL, app, or materials if nothing exists yet).
-- The audiences the client names, and the client's requirements in their words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
-- Is there analytics access (device split, entry pages)?
+Create one Claude Doc named after the project, outside any claude.ai Project (a doc made in a Project opens only for people in that Project). It is the operator's alone; nobody else is invited. Its first tab is **Brief**, with these sections (what templates agree on: UXPin, Salesforce Trailhead, InVision, Dovetail):
+1. Client, product and contacts
+2. Goals and what success looks like
+3. Audiences, in the client's words
+4. Scope: kind of project (redesign of a site, new site, new feature, one step) and what is out of scope
+5. Constraints: technical (platform), business (time, budget for tools), design (brand, accessibility)
+6. Stakeholders, and who gives the yes
+7. Existing research and data (analytics, earlier studies, assets), with links
+8. Schedule and deadlines
 
-## 3. The case study
+Ask in one short message only what isn't known yet. A gap is a [to confirm] placeholder. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
 
-- Create a Claude Doc named "<Project>: case study", outside any claude.ai Project (a doc made in a Project opens only for people in that Project).
-- It is for the operator's portfolio and workshops: each entry gives the date, the step, a link to the deliverable, how it was done, what changed, and the lesson. Newest first.
-- Add entries; never rewrite the whole doc.
+The brief rules every later document: see "The brief rules" in `ux-process`.
+
+## 3. The project doc: Case study tab
+
+- The second tab of the same doc is **Case study**, for the operator's portfolio and workshops.
+- Each entry gives the date, the step, a link to the deliverable, how it was done, what changed, and the lesson. Newest first.
+- Add entries; never rewrite the whole tab.
+
+## 4. A copy of the brief in Drive
+
+Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of version N, <date>)", for sharing with the client. It is a copy: edits happen in the Brief tab, and the copy is replaced each time the brief changes.
 
 ## Checks
 
 - The folder and its Discovery subfolder exist and were created through the connector.
-- The brief's answers are recorded; gaps are [to confirm] placeholders.
-- The case study doc exists outside any Project.
+- The project doc exists outside any Project, with the Brief tab first and the Case study tab second.
+- Every brief section is filled or marked [to confirm].
+- The Drive copy of the brief names the version it copies.
 
 ## Lessons
 
 - 2026-12-02 · start · Discovery work (a kickoff, stakeholder interviews, recruiting) was offered as part of the start. *Those are project steps. The start is the folder, the brief and the case study only.*
 - 2026-12-02 · start · The questions about project type, client, audiences and analytics sat in ux-process. *They are the brief: they live here, not in the umbrella skill.*
+- 2026-12-02 · start · The brief has to rule the documents after it, and change them when it changes. *It lives in a Claude Doc tab, where Claude can read exactly what changed since its last read; Drive gets a copy.*

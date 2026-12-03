@@ -37,6 +37,15 @@ Add a recipe here when a new kind of project comes up. Wireframes always come af
 - **Build templates, not one-offs.** Theme, data and layout are kept apart so the next client changes data and theme only.
 - **Open links in Claude's own built-in browser**, not Sandy's Chrome.
 
+### The brief rules
+
+The brief is the Brief tab of the project doc (made by `start-design-project`). Every later document is built from it and follows it.
+- **Each document says what it is built on**, in its first line: "Built on brief version N (<date>): <the brief sections it uses>".
+- **Each step reads the brief fresh** before it starts, asking for only what changed since Claude's last read.
+- **When the brief changed**, at the start of a step or when the operator says "the brief changed": list the documents built on the changed sections, show what would change in each, update them with the operator's yes, and move their "built on" line to the new version. Then replace the Drive copy of the brief.
+- **What already ran can't be changed silently** (a launched study, a sent invitation): mark it "built on an older brief" and ask whether to redo it.
+- **A step never contradicts the brief.** If the work shows the brief is wrong, say so and ask the operator to change the brief first.
+
 ## Checks before handing over
 
 Every step ends with a review before Sandy sees its output.
@@ -55,11 +64,11 @@ Every step ends with a review before Sandy sees its output.
 
 ## 4. Project files
 
-Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Keep them in the claude.ai Project of the client, under `ux/`, and keep `ux/brief.md` current: it lists every file and link below.
+Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Two places: the **project doc** (Claude Doc, the operator's alone: Brief and Case study tabs) and the project's **Google Drive folder** (client-facing deliverables and the copy of the brief). The brief lists every file and link below.
 
 | File | Written by | Read by |
 |---|---|---|
-| `ux/brief.md`: product, client requirements, audiences, analytics, chosen diagram style, links to everything, open questions | product-audit (or ux-process when there is no audit) | all |
+| The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), navigation-sort (planned) | navigation-sort, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | task-priorities, navigation-sort, wireframes |
@@ -83,5 +92,6 @@ After each step, write the lesson where it applies: in the step skill it concern
 
 - 2026-12-02 · all · Building wireframes before the feature list made us rebuild them twice (missing site text, then growth). *Order: profiles, tasks, navigation, content, then wireframes.*
 - 2026-12-02 · all · "Канва" was read as the Claude Design canvas when Sandy meant the Canva app. *Say Canva, canvas or Claude Design exactly.*
+- 2026-12-02 · all · Changing the brief left the documents built on it out of date. *The brief rules: each document names the brief version it's built on, and a brief change updates them with the operator's yes.*
 - 2026-12-02 · all · The start questions lived here and would have been asked twice. *The start is its own skill, start-design-project; the umbrella only points to it.*
 - 2026-12-02 · all · Each group or service gets its own page; booking a first free step can sit on the home page. *People arrive from a link in a chat and must land on the thing itself.*
