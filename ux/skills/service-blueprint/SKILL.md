@@ -41,5 +41,5 @@ Run with the shared checks in `ux-process`:
 
 ## Lessons
 
-- 2026-12-02 · all · The blueprint was first paired with the site map from memory. *It belongs under the journey: made with the journeys; the site map follows and is checked against it.*
+- 2026-12-02 · all · The blueprint was first paired with the site map from memory. *It belongs under the journey, from the business's side: made with the journeys, as-is and to-be.*
 - 2026-12-02 · all · One blueprint step after the journeys mixed today with tomorrow. *As-is in discovery under each journey; to-be in design, compiled from profiles, prioritized tasks and the as-is journeys.*

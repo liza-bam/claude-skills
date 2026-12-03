@@ -25,7 +25,7 @@ A step in `ux-process`; usable on its own. Follow the shared rules in `ux-proces
 5. **User tasks doc**, derived from the profiles: for each profile, what this person comes to do, one short line each in the product's own words (book a call, join a group, donate), the main ones marked **Main**. Each task names the line of its profile it comes from; nothing is invented. It is short on purpose: every design step takes its tasks from it as written, and the card sort takes its cards from the Main tasks, so each must be something a person looks for, not a page name.
 6. **Profiles board** with `diagram-maker`: the profiles side by side, the same rows for each (main tasks first, then who, numbers, path from arrival to action with its choices as diamonds, page must answer, stops them, makes them act, offered today), a legend and the sources in the caption. Use the diagram style saved in the brief.
 
-End with the two docs and the board, the open questions, and the next step from the recipe.
+End with the two docs and the board, the open questions, and the next step from the stages.
 
 ## Checks before handing over
 
@@ -39,6 +39,6 @@ Run with the shared checks in `ux-process`:
 
 - 2026-12-02 · nonprofit site · "It is not necessarily Ukrainian" and "there can be other support seekers". *Confirm the breadth of each audience before researching it.*
 - 2026-12-02 · nonprofit site · Profiles were written before the site's own text was collected, so they missed detail the site already had. *Run product-audit first when a product exists.*
-- 2026-12-02 · all · The card sort needs cards, and the profiles had questions and needs but no task list. *Each profile lists its tasks, main ones marked; they become the cards.*
-- 2026-12-02 · all · Tasks sat sixth in the profile. *Tasks come first: they are what the next steps (card sort, task priorities, content) look for.*
+- 2026-12-02 · all · The card sort needs cards, and the profiles had questions and needs but no task list. *Each profile's tasks are derived into a tasks list, main ones marked; the main ones become the cards.*
+- 2026-12-02 · all · Tasks sat sixth in the profile. *Tasks come first wherever they appear (the board's first row): they are what the next steps look for.*
 - 2026-12-02 · all · Tasks were a section inside the profile. *They are their own deliverable, derived from the profiles: research stays readable, and design has one clean list.*
