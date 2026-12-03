@@ -66,7 +66,8 @@ C = {
  'mapnew': ('account_tree.svg', 'site-map', ['Maps the planned site'], [f'{GD}Planned site map']),
  'flows': ('flowchart.svg', 'process-flows', ['One per main task'], [f'{GD}Process flows']),
  'content': ('table_view.svg', 'content-table', ['Every text, every key,', 'for each breakpoint'], [f'{GD}Content table']),
- 'wire': ('web.svg', 'wireframes', ['Template in code,', 'at three breakpoints'], [f'{CO}Wireframe template, a page']),
+ 'wire': ('web.svg', 'wireframes', ['Template in code,', 'at four breakpoints'], [f'{CO}Wireframes, a repo and a page']),
+ 'cdesign': ('logo-claude.svg', 'Claude Design', ['The wireframes as artboards,', 'for layout, flow and UX'], [f'{CL}Wireframes canvas']),
  'dm': ('draw.svg', 'diagram-maker', ['Draws every', 'diagram'], []),
 }
 H = {k: height(v[2], v[3]) for k, v in C.items()}
@@ -83,7 +84,7 @@ y += PAD; rj = row(H['jour']); rb = row(H['blue']); y += PAD
 r6 = row(H['nav']); r7 = row(H['tasks'])
 y += PAD; rtj = row(H['tojour']); rt = row(H['tobe']); y += PAD
 y += PAD; rm = row(H['mapnew']); rf = row(H['flows']); y += PAD
-rc = row(H['content']); r9 = row(H['wire'])
+rc = row(H['content']); r9 = row(H['wire']); r10 = row(H['cdesign'])
 
 def vband(id, top, bottom):
     x, w = S[0] - PAD, S[1] + 2 * PAD
@@ -126,7 +127,7 @@ cards = [
     c('prof', S, r5, H['prof'], UX), c('jour', S, rj, H['jour'], UX), c('blue', S, rb, H['blue'], UX),
     c('nav', S, r6, H['nav'], UX), c('tasks', S, r7, H['tasks'], UX), c('tojour', S, rtj, H['tojour'], UX), c('tobe', S, rt, H['tobe'], UX),
     c('mapnew', S, rm, H['mapnew'], UX), c('flows', S, rf, H['flows'], UX),
-    c('content', S, rc, H['content'], UX), c('wire', S, r9, H['wire'], UX),
+    c('content', S, rc, H['content'], UX), c('wire', S, r9, H['wire'], UX), c('cdesign', S, r10, H['cdesign'], UX),
     c('dm', D, dtop, dbot - dtop, DIAG), cv, dr,
     rec('prefs', r9 + (H['wire'] - 3 * LH - 36) // 2, 'logo-claude.svg', ['Design preferences', 'from the client,', 'in the brief']).__getitem__(0).replace(f'left:{O[0]}px', f'left:{L[0]}px').replace(f'width:{O[1]}px', f'width:{L[1] - 60}px'),
 ] + heads
@@ -148,6 +149,7 @@ links = [
     link('stepT', 'stepM', YES),
     link('stepM', 'content', YES),
     link('content', 'wire', YES),
+    link('wire', 'cdesign', YES),
     link('prefs', 'wire', 'Feeds', kind='system', label_width=120),
     link('audit', 'mapnow', 'Current site', kind='system', label_width=150, label_class='dg-label--in-lane'),
     link('mapnow', 'dm', 'The map', kind='system', label_width=150),
@@ -180,14 +182,14 @@ LX, LW, cols = 40, W - 80, 4
 cw = (LW - 64 - (cols - 1) * gx) // cols
 rowsn = -(-len(cells) // cols)
 lh = 32 + 46 + 24 + rowsn * ch + (rowsn - 1) * gy + 32
-leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r9 + H["wire"] + 80}px;width:{LW}px;height:{lh}px">',
+leg = [f'<div class="dg-lane dg-lane--legend" style="position:absolute;left:{LX}px;top:{r10 + H["cdesign"] + 80}px;width:{LW}px;height:{lh}px">',
        '<div class="dg-legend-title" style="position:absolute;left:32px;top:32px">Legend:</div>']
 for i, (pic, word) in enumerate(cells):
     x0, y0 = 32 + (i % cols) * (cw + gx), 32 + 46 + 24 + (i // cols) * (ch + gy)
     leg.append(f'<div class="dg-legend-text" style="position:absolute;left:{x0}px;top:{y0}px;width:{cw}px;height:{ch}px;'
                f'display:flex;align-items:center;gap:20px;white-space:nowrap">{pic}<span style="color:#333638">{word}</span></div>')
 leg.append('</div>')
-HT = r9 + H['wire'] + 80 + lh + 40
+HT = r10 + H['cdesign'] + 80 + lh + 40
 
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Sandy's skill set</title>
@@ -203,7 +205,7 @@ html = f'''<!DOCTYPE html>
 {chr(10).join(cards)}
 {chr(10).join(leg)}
 </div>
-<p class="dg-caption" style="margin:24px 40px;width:{W - 80}px">How Sandy's skills run a design project. Discovery, for every project: discovery, an audit when something exists, profiles and their tasks, and as-is journeys with a blueprint under each. Design: card sort, task priorities, to-be journeys with a blueprint under each, the planned site map with process flows, the content table, and wireframes, which also take the client's design preferences from the brief. diagram-maker draws every map; each step lists its deliverables and where each is kept. Any step can be skipped.</p>
+<p class="dg-caption" style="margin:24px 40px;width:{W - 80}px">How Sandy's skills run a design project. Discovery, for every project: discovery, an audit when something exists, profiles and their tasks, and as-is journeys with a blueprint under each. Design: card sort, task priorities, to-be journeys with a blueprint under each, the planned site map with process flows, the content table, and wireframes, which also take the client's design preferences from the brief; once published, the wireframes go into Claude Design. diagram-maker draws every map; each step lists its deliverables and where each is kept. Any step can be skipped.</p>
 <script src="board.js"></script>
 </body></html>'''
 open('board.html', 'w').write(html)
