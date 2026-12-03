@@ -1,13 +1,13 @@
 ---
 name: wireframes
-description: Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a private repo and a published page, then into Claude Design.
+description: Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a repo deployed with GitHub Pages, then into Claude Design.
 ---
 
 # Wireframes
 
 The last design step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
 
-**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a private repo `<project>-wireframes`, a published page of it and a Claude Design canvas made from it, all linked in the brief.
+**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a repo `<project>-wireframes`, its GitHub Pages deployment and a Claude Design canvas made from it, all linked in the brief.
 
 Do the steps in this order. Each step is done when its last line holds.
 
@@ -99,14 +99,15 @@ Done when the review returns nothing.
 
 ## 10. Ship
 
-- **Repo:** a new private repo `<project>-wireframes` under the operator's account, with a short README naming the files. If this session cannot create repos, create it in the built-in browser at https://github.com/new (private, no README), then attach it and push. Never a public repo, and never the skills repo (no client names there).
-- **Page:** publish the same files as one page (`style.css`, `data.js` and `app.js` inlined into `index.html`) and link both the repo and the page in the brief's files table, replacing an earlier version's row.
+- **Repo:** a new repo `<project>-wireframes` under the operator's account, created only with the operator's yes. If this session cannot create repos, create it in the built-in browser at https://github.com/new (no README), then attach it and push. Never the skills repo (no client names there).
+- **Deployment:** turn on GitHub Pages for the repo (Settings, Pages: deploy from the `main` branch, root). Add an empty `.nojekyll` file so GitHub serves the files as they are; if the first build doesn't start, pushing that file starts it. From then on every push to `main` deploys. Open the address in the built-in browser and check every page loads with no errors.
+- **Where the links go:** the README opens with the deployment link, and the deployment is set as the repo's website on GitHub. Both links are key links: the brief, the handoff, the Project's instructions and account memory (`ux-process`, "Key links, where every chat finds them"), replacing an earlier version's links.
 
-Done when the repo is pushed, the page is published and both are linked in the brief.
+Done when the repo is pushed, the deployment loads every page with no errors, and both links are in the brief and the handoff.
 
 ## 11. Move into Claude Design
 
-- After the page is published, the wireframes go into Claude Design: one canvas, `<Project> wireframes`, with every page and pop-up as an artboard. Artboards are code (`.dc.html`), so the wireframes move as code.
+- After the deployment is live, the wireframes go into Claude Design: one canvas, `<Project> wireframes`, with every page and pop-up as an artboard. Artboards are code (`.dc.html`), so the wireframes move as code.
 - Read the Design type's instructions before building, and before saying what it can or cannot do.
 - Link the canvas in the brief's files table.
 
@@ -121,7 +122,7 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - Every page and pop-up of the site map and forms board is built, and nothing else.
 - The text is the site's own, word for word; nothing is invented; whatever the site lacks is skipped.
 - `measure.py` reports nothing at any breakpoint, variant or language.
-- The repo is private and pushed; the page is published; the Claude Design canvas holds every page and pop-up; all three are linked in the brief.
+- The repo is pushed and deployed with GitHub Pages; the deployment loads every page; the Claude Design canvas holds every page and pop-up; all three are linked in the brief, and the repo and deployment are in the handoff too.
 
 ## Lessons
 
@@ -148,3 +149,4 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - 2026-12-03 · wireframes · On tablet "Before you join" pushed the groups below the fold. *What people came for comes first; a side box under it lays its lists in two columns.*
 - 2026-12-03 · wireframes · The handoff named a design system "made from the wireframes" and Claude started building it. *Wireframes carry no brand; a design system is built from the brand's own sources, never from wireframes.*
 - 2026-12-03 · wireframes · Claude Design was written as optional, though the flow is content and priorities, wireframes, published, then Claude Design. *After publishing, the wireframes always go into Claude Design.*
+- 2026-12-03 · wireframes · The wireframes went to a one-file artifact page and a private repo; then they were deployed with GitHub Pages, and the first build only started after a push. *Deploy the repo with GitHub Pages, add `.nojekyll`, check every page loads, and put the repo and deployment links in the brief and the handoff.*

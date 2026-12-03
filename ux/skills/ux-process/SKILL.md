@@ -88,7 +88,7 @@ Every step reads its input from files and writes its output to files, so any ste
 | To-be journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in design | site-map (planned), process-flows, content-table, wireframes |
 | Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
-| Wireframes (code in a private repo `<project>-wireframes`, and a published page), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
+| Wireframes (code in a repo `<project>-wireframes`, deployed with GitHub Pages), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
 
 ### Key links, where every chat finds them
 
