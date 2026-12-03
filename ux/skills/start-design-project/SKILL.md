@@ -5,7 +5,7 @@ description: Starts a UX design project: makes the project's Google Drive folder
 
 # Start a design project
 
-The first skill under `ux-process`, run when the operator says "I want to start a project" or the like. It does three things, in this order, and nothing else.
+The first skill under `ux-process`, run when the operator says "I want to start a project" or the like. It does four things, in this order, and nothing else.
 
 ## 1. Google Drive folder
 
