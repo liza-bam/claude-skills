@@ -58,7 +58,10 @@ UXtweak is the one tool for user sorts. Its free plan: 20 cards and 10 responses
 2. **The operator signs up** at https://www.uxtweak.com with their own account. With their OK, Claude sets the study up in its own browser; nothing is launched.
 3. **Set up, in this order:**
    - New study: Card Sorting, Unmoderated, Open.
-   - General: the study name; devices Desktop and Mobile. The operator sets Closing rule, Closing date, and puts the same date in the invitation.
+   - General: the study name; devices Desktop and Mobile. Tell the operator what to set, with the reason, so they learn it:
+     - **Respondent identification: Anonymous** for a public link. Asking everyone for an email before they start makes people leave, above all people in a hard time; those who want to help again leave an email in the optional last question, saved with their sort. The cost: someone sorting twice isn't caught, so watch for two near-identical sorts in a row. **Email address** only for a known list (the team, partners).
+     - **Closing rule: Closing date**, about a week out, early enough to read the results within the 14 days. The same date goes in the invitation. Not Respondent limit: the free plan stops at 10 anyway.
+     - No password, video recording off.
    - Cards: type each label, press Enter and wait a second before typing the next (typing straight on runs the labels into one card). Keep "Randomize the order of cards" on and "Require respondents to sort all cards" off, so people can leave a card out.
    - Messages: turn on "Privacy information & Consent". Replace the Instructions text with ours (its keyboard select-all doesn't work: select the editor's contents in a script, delete, type, then turn bold off).
    - Questionnaire: turn on Post-study questions; Q1 is the optional question, single line text, Answer required off. Tick "Questions in this study collect personal data" and pick Q1.
@@ -105,3 +108,5 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · UXtweak's message editor ignored select-all and kept the old text bold. *Select its contents in a script, delete, type, turn bold off, read it back.*
 - 2026-12-02 · nonprofit site · The optional question asks for an email. *Turn on the consent screen and mark the question as personal data.*
 - 2026-12-02 · nonprofit site · UXtweak's free plan has no export and shows results for 14 days. *Read the results in the browser into a file before day 14.*
+- 2026-12-02 · nonprofit site · The operator asked whether Anonymous was right. *Anonymous for a public link, Email address only for a known list; explain each setting's reason to the operator as you set it up.*
+- 2026-12-02 · nonprofit site · The operator asked what to put in Closing rule. *Closing date about a week out, the same date in the invitation; no respondent limit on the free plan.*
