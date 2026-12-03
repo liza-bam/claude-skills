@@ -92,6 +92,7 @@ After each step, write the lesson where it applies: in the step skill it concern
 
 - 2026-12-02 · all · Building wireframes before the feature list made us rebuild them twice (missing site text, then growth). *Order: profiles, tasks, navigation, content, then wireframes.*
 - 2026-12-02 · all · "Канва" was read as the Claude Design canvas when Sandy meant the Canva app. *Say Canva, canvas or Claude Design exactly.*
+- 2026-12-02 · all · The brief's file list missed deliverables made in other chats and files sent only in chat. *Every deliverable, from any chat, goes in the brief's list the moment it's made; a file goes into the Drive folder at once, so it has a link.*
 - 2026-12-02 · all · Changing the brief left the documents built on it out of date. *The brief rules: each document names the brief version it's built on, and a brief change updates them with the operator's yes.*
 - 2026-12-02 · all · The start questions lived here and would have been asked twice. *The start is its own skill, start-design-project; the umbrella only points to it.*
 - 2026-12-02 · all · Each group or service gets its own page; booking a first free step can sit on the home page. *People arrive from a link in a chat and must land on the thing itself.*
