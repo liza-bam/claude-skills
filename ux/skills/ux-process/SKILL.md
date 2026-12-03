@@ -17,10 +17,14 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 
 | Stage | Steps, in order |
 |---|---|
-| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them |
-| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each device, on the sorted pages); user-journeys and service-blueprint, together (the journey on top, the blueprint as the layer underneath, one pair per profile); site-map of the planned site, checked against the blueprints; content-table; process-flows (one per main task); wireframes |
+| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
+| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be service-blueprint, compiled from the profiles, the prioritized tasks and the as-is journeys, its top lane the to-be journey; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes |
 
 Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.
+
+**Every step, and every part of a step, can be skipped.** The operator says so, or Claude proposes it when a part doesn't fit the project (a blueprint for an all-digital service, a card sort with nobody to ask). Say in one line what the later steps lose, use what exists instead, and never invent the missing input. Record the skip in the brief.
+
+Why this order: as-is maps first, then the to-be is layered on them (Jim Kalbach, *Mapping Experiences*; Stickdorn and others, *This Is Service Design Doing*; Adaptive Path, *A Guide to Service Blueprinting*); information architecture and interaction design (site map and process flows) are one plane, and wireframes build on them (Jesse James Garrett, *The Elements of User Experience*).
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
 
@@ -76,14 +80,14 @@ Every step reads its input from files and writes its output to files, so any ste
 |---|---|---|
 | The brief (Brief tab of the project doc): the eight sections, chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
-| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map after content-table (planned) | navigation-sort, wireframes |
-| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | navigation-sort, task-priorities, user-journeys, wireframes |
-| User tasks, derived from the profiles, main ones marked | user-profiles | navigation-sort, task-priorities, user-journeys, content-table, process-flows, wireframes |
-| Task × device table | task-priorities | user-journeys, site-map (planned), service-blueprint, content-table, wireframes |
-| Journey maps, one per profile (diagram-maker) | user-journeys, with the blueprints | service-blueprint, site-map (planned), process-flows |
-| Service blueprints, one under each journey (diagram-maker) | service-blueprint, with the journeys | site-map (planned), content-table, process-flows, wireframes |
-| Process flows, one per main task (diagram-maker) | process-flows | wireframes |
-| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, content-table, site-map (planned), wireframes |
+| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map with process-flows (planned) | navigation-sort, content-table, wireframes |
+| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, wireframes |
+| User tasks, derived from the profiles, main ones marked | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, process-flows, content-table, wireframes |
+| Task × device table | task-priorities | service-blueprint (to-be), site-map (planned), process-flows, content-table, wireframes |
+| As-is journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in discovery | service-blueprint (to-be), navigation-sort |
+| To-be service blueprints, the to-be journey as their top lane (diagram-maker) | service-blueprint, in design | site-map (planned), process-flows, content-table, wireframes |
+| Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
+| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
 | Wireframe template (code; published page) | wireframes | the client |
 
 ### Content table columns (shared by all steps)
@@ -125,3 +129,5 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · After Sandy said to leave the project alone, it was still about to be changed. *Her word on the project overrides the apply-at-once rule.*
 - 2026-12-02 · all · The service blueprint was paired with the site map from memory; the sources put it under the journey, from the business's side. *Look the method up and cite it before deciding where it goes.*
 - 2026-12-02 · all · Fixed: the blueprint is made with the journeys, as the layer underneath each one; the planned site map comes after both and is checked against them. *A blueprint maps the operations under a journey, from the business's side (Victoria government: https://www.vic.gov.au/service-blueprint; Nielsen Norman Group: https://www.nngroup.com/articles/service-blueprinting-faq/).*
+- 2026-12-02 · all · Journeys and blueprints were placed from memory. *As-is journeys and blueprints are discovery, assumption-based where there's no research yet, marked as such; the to-be blueprint is compiled from the profiles, the prioritized tasks and the as-is journeys; the site map and process flows are made together, before the content table and wireframes. Sources: Kalbach, Stickdorn, Adaptive Path, Garrett.*
+- 2026-12-02 · all · A step that didn't fit the project had no way out. *Every step and every part can be skipped; say what the later steps lose; never invent the missing input.*
