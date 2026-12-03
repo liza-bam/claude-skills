@@ -21,7 +21,7 @@ Create one Claude Doc named after the project, outside any claude.ai Project (a 
 2. Goals and what success looks like
 3. Audiences, in the client's words
 4. Scope: kind of project (redesign of a site, new site, new feature, one step) and what is out of scope
-5. Constraints: technical (platform), business (time, budget for tools), design (brand, accessibility)
+5. Constraints: technical (the current platform, and the platform for the new site), business (time, budget for tools), design (brand, accessibility). Only the client's constraints, never our own working decisions.
 6. Stakeholders, and who gives the yes
 7. Existing research and data (analytics, earlier studies, assets), with links
 8. Schedule and deadlines
@@ -52,3 +52,4 @@ Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of ve
 - 2026-12-02 · start · Discovery work (a kickoff, stakeholder interviews, recruiting) was offered as part of the start. *Those are project steps. The start is the folder, the brief and the case study only.*
 - 2026-12-02 · start · The questions about project type, client, audiences and analytics sat in ux-process. *They are the brief: they live here, not in the umbrella skill.*
 - 2026-12-02 · start · The brief has to rule the documents after it, and change them when it changes. *It lives in a Claude Doc tab, where Claude can read exactly what changed since its last read; Drive gets a copy.*
+- 2026-12-02 · start · The brief listed "the site runs on Squarespace" and "built in code" as constraints. *In a redesign the current platform isn't the new one: record both, the second as [to confirm]. How we work isn't the client's constraint and stays out.*
