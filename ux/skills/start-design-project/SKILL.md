@@ -18,7 +18,7 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 
 Right after the folders, ask the operator in one short message only what isn't known yet: the client, the product, the audiences, the scope, the constraints, who gives the yes, existing research and data, and the deadlines.
 
-Then create one Claude Doc named after the project, outside any claude.ai Project (a doc made in a Project opens only for people in that Project). It is the operator's alone; nobody else is invited. Its first tab is **Brief**, with these sections (what templates agree on: UXPin, Salesforce Trailhead, InVision, Dovetail):
+Then create one Claude Doc named after the project, outside any claude.ai Project (a doc made in a Project opens only for people in that Project). It is the operator's alone; nobody else is invited. Open it for the operator as soon as it exists and leave it open, so they watch the brief fill in. Its first tab is **Brief**, with these sections (what templates agree on: UXPin, Salesforce Trailhead, InVision, Dovetail):
 1. Client, product and contacts
 2. Goals and what success looks like
 3. Audiences, in the client's words
@@ -57,3 +57,4 @@ Copy the Brief tab into the Discovery folder as a Google Doc, "Brief (copy of ve
 - 2026-12-02 · start · The brief listed "the site runs on Squarespace" and "built in code" as constraints. *In a redesign the current platform isn't the new one: record both, the second as [to confirm]. How we work isn't the client's constraint and stays out.*
 - 2026-12-02 · start · The Drive copy of the brief was left for later. *Make it in the same run, as the fourth step, and every time the brief changes.*
 - 2026-12-02 · start · What comes right after the folders wasn't said. *One short message with the brief questions, then the Brief tab.*
+- 2026-12-02 · start · The operator wants to see the brief as it's written. *Open the doc the moment it exists and keep it open.*
