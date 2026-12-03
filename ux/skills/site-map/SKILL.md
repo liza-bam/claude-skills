@@ -7,7 +7,7 @@ description: Draws a site map with diagram-maker: every page of a current site (
 
 A step in `ux-process`, called by `product-audit` (the current site) and `navigation-sort` (the planned site); usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in the brief), and follow its rules. This skill decides what goes on the map.
 
-**In:** a URL (current site), or the navigation from `navigation-sort` (planned site). **Out:** the map in four files from `diagram-maker` (PPTX, SVG, PNG, PDF), linked in the brief.
+**In:** a URL (current site), or the navigation from `navigation-sort` (planned site). **Out:** the map from `diagram-maker`: the live original on the project's canvas and a PDF in the Drive folder, both linked in the brief.
 
 ## 1. Inventory: crawl the whole site, every level
 
@@ -40,7 +40,7 @@ A planned site: the inventory is the navigation and page list from `navigation-s
 
 ## 3. After drawing
 
-Run `diagram-maker`'s checks and send all four files. Then, in the reply, list what needs fixing (broken links, unlinked copies and drafts, placeholder pages) and what was substituted. Add the findings to the brief.
+Run `diagram-maker`'s checks and send the PDF. Then, in the reply, list what needs fixing (broken links, unlinked copies and drafts, placeholder pages) and what was substituted. Add the findings to the brief.
 
 When Sandy points out a wrong fact on the map, check it and correct it without asking first.
 

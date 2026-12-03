@@ -37,7 +37,7 @@ Before showing a board, run `python3 check.py board.html`. It checks the whole b
 
 ## Export
 
-Every board ships as four files, written by `export.py` in one run:
+Every board ships as a PDF. `export.py` writes four files in one run; the PPTX, SVG and PNG go out only when asked for:
 
 ```
 pip install playwright python-pptx pillow    # once; then `playwright install chromium`, or set CHROME to an installed Chrome

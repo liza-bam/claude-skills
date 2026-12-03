@@ -27,3 +27,4 @@ The 53 corrections made from 2026-11-28 to 2026-12-01, and the rules from drawin
 - 2026-12-02 · flow · A step that calls another skill as its own part (an audit that draws its site map) shares one grey band with it, and the next arrow leaves the band. *The arrow from the step card alone read as if the next step started before the part was done.*
 - 2026-12-02 · flow · Each step lists its deliverables in a block of its own (record colour, "Deliverables", one line each with where it is kept). *Deliverables written as small lines inside the step card weren't seen as deliverables.*
 - 2026-12-02 · flow · When every step waits for the same approval, don't mark it on every arrow, neither words nor an icon. *"It IS the manual flow": the mark repeated on each arrow says nothing new.*
+- 2026-12-02 · all · Send the PDF only; PPTX, SVG and PNG on request. *Four files per diagram crowded the project folder; the live original on the canvas covers editing.*
