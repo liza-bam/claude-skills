@@ -16,6 +16,7 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [task-priorities](ux/skills/task-priorities/) | Lists each audience's tasks on phone, tablet and desktop and turns them into page-by-page rules for three breakpoints. |
 | | [user-journeys](ux/skills/user-journeys/) | Maps one journey per profile, as-is in discovery and to-be in design, before, on and after the site, with diagram-maker. |
 | | [service-blueprint](ux/skills/service-blueprint/) | Draws what happens behind each journey (staff, volunteers, systems): as-is in discovery, to-be in design. |
+| | [client-input](ux/skills/client-input/) | Takes in what a client sends after the start, compares it with the brief and the work, and lists gaps, changes, contradictions, questions and decisions; applies only what is ticked. |
 
 The UX family is new and still growing: content table comes next. Its skills use diagram-maker for their pictures, so install both families.
 

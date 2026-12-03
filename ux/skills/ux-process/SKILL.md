@@ -90,6 +90,15 @@ Every step reads its input from files and writes its output to files, so any ste
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
 | Wireframes (code in a repo `<project>-wireframes`, deployed with GitHub Pages), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
 
+### Originals and copies: Claude and Drive in sync
+
+- **One original per deliverable**, edited only there. Originals made in Claude (docs, sheets, canvases, design systems) live in the project's folder on the Artifacts page, named after the project; each goes in the moment it's made. The wireframes' original is their repo.
+- **Drive holds copies**, in the stage subfolders: a PDF of each Claude original (nobody edits it; the client can comment). Wireframes get a one-line Google Doc with the repo and deployment links. A file the client writes into (content they owe us) is a Google Doc or Sheet in Drive, and that file is the original.
+- **The brief's files table is the sync table:** Deliverable · Step · Original · Drive copy · Sync (Claude to Drive, Drive only, Link only, Outside tool, Dropped) · Last copied (the original's version and date).
+- **Copy in place.** Make copies through the Drive connector (it can change only files it made) and replace a copy's content in the same file, so its link never changes. If Drive refuses, make a new file and change the row.
+- **Sync check**, at the end of every step and when the operator says "sync": for each row, compare the original's version now with Last copied, and list what is missing, stale or unknown. Before replacing a copy, collect its open comments as client input (`client-input`); a copy with comments not yet carried back is never overwritten.
+- **Drive to Claude** is client input only: comments on copies, and edits in the client's own Drive files, go through `client-input`.
+
 ### Key links, where every chat finds them
 
 A project's key links are the project doc, the Drive folder, the diagrams canvas, and for wireframes the repo and its deployment. Each one, the moment it exists, goes into four places:
@@ -139,6 +148,7 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · After Sandy said to leave the project alone, it was still about to be changed. *Her word on the project overrides the apply-at-once rule.*
 - 2026-12-02 · all · The service blueprint was paired with the site map from memory; the sources put it under the journey, from the business's side. *Look the method up and cite it before deciding where it goes.*
 - 2026-12-03 · all · The wireframes links were "saved everywhere" but missing from the Project where they would be asked for: each Project has its own handoff and memory. *Key links go into the brief, the handoff, the Project's instructions and account memory; say exactly where a link could not be saved.*
+- 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
 - 2026-12-02 · all · Journeys and blueprints were placed from memory. *As-is journeys and blueprints are discovery, assumption-based where there's no research yet, marked as such; the to-be blueprint is compiled from the profiles, the prioritized tasks and the as-is journeys; the site map and process flows are made together, before the content table and wireframes. Sources: Kalbach, Stickdorn, Adaptive Path, Garrett.*
 - 2026-12-02 · all · A step that didn't fit the project had no way out. *Every step and every part can be skipped; say what the later steps lose; never invent the missing input.*
 - 2026-12-02 · all · The to-be journey was hidden inside the to-be blueprint. *Journeys come twice, as-is and to-be, each its own step with a blueprint under it.*

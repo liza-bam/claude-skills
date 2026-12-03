@@ -5,7 +5,7 @@ description: Starts a UX design project: makes the project's Google Drive folder
 
 # Start a design project
 
-The first skill under `ux-process`, run when the operator says "I want to start a project" or the like. It does five things, in this order, and nothing else.
+The first skill under `ux-process`, run when the operator says "I want to start a project" or the like. It does six things, in this order, and nothing else.
 
 ## 1. Google Drive folder
 
@@ -47,7 +47,11 @@ The brief rules every later document: see "The brief rules" in `ux-process`.
 
 Put a PDF of the Brief tab in the Discovery folder, "Brief (version N, <date>).pdf", for sharing with the client. N is the doc's revision when copied. A PDF, so nobody edits the copy by hand: edits happen only in the Brief tab. Make it from the tab's full text (headings, lists, the files table with its links), upload it through the Drive connector, and open it once to check. Each time the brief changes, the new PDF replaces the old one.
 
-## 5. Key links
+## 5. The project's Artifacts folder
+
+On the Artifacts page of claude.ai, make a folder named after the project and put the project doc in it. Every artifact of the project goes in it the moment it's made (`ux-process`, "Originals and copies").
+
+## 6. Key links
 
 Start the brief's "Key links" list with the project doc and the Drive folder, and follow "Key links, where every chat finds them" in `ux-process`: the same list opens `claude/handoff.md` in the project's claude.ai Project; give the operator the lines to paste into the Project's instructions and the line to save to account memory from a chat outside any Project.
 
@@ -57,6 +61,8 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 - The project doc exists outside any Project, with the Brief tab first and the Case study tab second.
 - Every brief section is filled or marked [to confirm].
 - The Drive copy of the brief is a PDF and names the version it copies.
+- The project's Artifacts folder exists and holds the project doc.
+- The brief's files table has the sync columns: Original, Drive copy, Sync, Last copied.
 - The key links are at the top of the brief and of the handoff, and the operator has the lines for the Project's instructions and account memory.
 
 ## Lessons
@@ -73,3 +79,4 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 - 2026-12-02 · start · The client's design wishes sat inside the constraints, where wireframes wouldn't look. *Design preferences are their own brief section, and wireframes read it.*
 - 2026-12-02 · start · The client's example site was poor design, but two things in it mattered: the calendar and the palette. *For each example, write what to take and what not; take nothing else.*
 - 2026-12-03 · start · Links saved in one claude.ai Project were invisible from the other. *Key links go into the brief, the handoff, the Project's instructions and account memory from the start.*
+- 2026-12-03 · start · A project's artifacts were scattered across the Artifacts page. *The start makes a folder named after the project, and every artifact goes in it.*
