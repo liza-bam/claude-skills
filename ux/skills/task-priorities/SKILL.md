@@ -42,3 +42,9 @@ End with the doc, the open questions, and the next step from the stages (usually
 - 2026-12-02 · nonprofit site · Apple Pay was marked phone-only. *Check what the platform really limits before marking "only here"; often only the order changes.*
 - 2026-12-02 · nonprofit site · The top bar said "Online" where the site says "remote". *Shorten the product's words, never swap them.*
 - 2026-12-02 · nonprofit site · "Volunteers find roles on a phone and apply at a desk" was written as fact. *Mark assumptions and add them to the open questions.*
+
+## Changelog
+
+- 2026-12-02 · First version, written while redesigning a nonprofit support site.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

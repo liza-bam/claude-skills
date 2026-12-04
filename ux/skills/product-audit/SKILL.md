@@ -43,3 +43,10 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · A fetch summary said a page listed no volunteer roles; the live page had eight. *Script-rendered content needs the live page.*
 - 2026-12-02 · nonprofit site · Group leaders' bios lived only in pop-ups. *Parse the HTML for hidden blocks too.*
 - 2026-12-02 · nonprofit site · One region served was named on one page only. *Note where each fact appears; inconsistent facts are findings.*
+
+## Changelog
+
+- 2026-12-02 · First version, written while redesigning a nonprofit support site.
+- 2026-12-02 · Checks before handing over, run by a separate reviewer.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

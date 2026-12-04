@@ -63,3 +63,10 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · planned site · The planned map came out as boxes of section lists, not a site map. *A planned map takes the same form as the current one: home on top, the menu as a tree, one card per page with its rows, buttons and where they lead, outside services with logos, on the same canvas. Low fidelity means fewer details, never another form.*
 - 2026-12-02 · planned site · Leader pages were made up and Who we are, the team and partners had no place. *Derive the planned map from the user tasks; check every Main task has a place before sending.*
 - 2026-12-02 · planned site · Forms and pop-ups were missing from the map. *Map them on a second board.*
+
+## Changelog
+
+- 2026-12-02 · First version, written while redesigning a nonprofit support site.
+- 2026-12-02 · Checks before handing over, run by a separate reviewer.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

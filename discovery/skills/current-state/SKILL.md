@@ -74,3 +74,9 @@ When the pain points need ranking or stakeholders disagree on them, the list goe
 ## Lessons
 
 (none yet)
+
+## Changelog
+
+- 2026-12-03 · First version: walkthrough, tools and data, pain points with sources, what needs people, growth; no research instruments; flags a missing brief or purpose; hands pain points to the workshop.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

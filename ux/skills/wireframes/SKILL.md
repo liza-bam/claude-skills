@@ -150,3 +150,13 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - 2026-12-03 · wireframes · The handoff named a design system "made from the wireframes" and Claude started building it. *Wireframes carry no brand; a design system is built from the brand's own sources, never from wireframes.*
 - 2026-12-03 · wireframes · Claude Design was written as optional, though the flow is content and priorities, wireframes, published, then Claude Design. *After publishing, the wireframes always go into Claude Design.*
 - 2026-12-03 · wireframes · The wireframes went to a one-file artifact page and a private repo; then they were deployed with GitHub Pages, and the first build only started after a push. *Deploy the repo with GitHub Pages, add `.nojekyll`, check every page loads, and put the repo and deployment links in the brief and the handoff.*
+
+## Changelog
+
+- 2026-12-03 · First version: grid, breakpoints, content, measure script, repo and page.
+- 2026-12-03 · Content only from the live site, as it is; nothing invented; what is missing is skipped.
+- 2026-12-03 · Lessons from the Hugspace home page critique.
+- 2026-12-03 · Exact steps with done-when checks; Claude Design is the fixed step after publishing.
+- 2026-12-03 · Ships to a repo deployed with GitHub Pages: .nojekyll, every page checked, links in the brief and the handoff.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

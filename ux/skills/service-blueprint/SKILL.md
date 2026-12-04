@@ -45,3 +45,13 @@ Run with the shared checks in `ux-process`:
 
 - 2026-12-02 · all · The blueprint was first paired with the site map from memory. *It belongs under the journey, from the business's side: made with the journeys, as-is and to-be.*
 - 2026-12-02 · all · One blueprint step after the journeys mixed today with tomorrow. *As-is in discovery under each journey; to-be in design, compiled from profiles, prioritized tasks and the as-is journeys.*
+
+## Changelog
+
+- 2026-12-02 · First version: the service blueprint as its own skill, in the new order with user tasks from profiles, journeys and the site map.
+- 2026-12-02 · The blueprint goes with the journeys; the planned site map follows it and is checked against it.
+- 2026-12-02 · As-is and to-be blueprints; the site map comes with process flows.
+- 2026-12-02 · Each journey, as-is and to-be, has a blueprint under it.
+- 2026-12-02 · Lessons brought up to date with the current order.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

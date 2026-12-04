@@ -128,3 +128,7 @@ Every role, object, attribute, relationship and action has a `source` (the profi
 - `check_model.py` reports nothing.
 
 ## Lessons
+
+## Changelog
+
+- 2026-12-04 · First version, the step between journeys and wireframes for applications · the application recipe in ux-process needed it.

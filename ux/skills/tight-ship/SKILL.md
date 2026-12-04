@@ -16,6 +16,7 @@ Every skill exists in three places that must say the same thing: her Claude acco
 5. **No client names in the repo.** Describe the client ("a seed startup with three products").
 6. **Every UX skill starts the project when there isn't one yet** (`start-design-project`).
 7. **Read before changing.** Read the skill's current text in the account (the synced copy, or the skill itself) before proposing edits; propose changes as edits, not a rewrite.
+8. **Check your own work before showing it.** Constant awareness: before anything reaches Sandy (a page, a board, a card, a text), go through her rules against it yourself: no all-caps labels, space between heading and text, no holes, plain titles, facts kept apart from assumptions, nothing said twice, looked at full size. Fix what fails first; never wait for her to find it.
 
 ## Steps when a skill changes
 
@@ -45,3 +46,4 @@ End with one line per skill touched: account (proposed or saved), repo (updated 
 ## Changelog
 
 - 2026-12-04 · First version · Sandy asked for a tight ship: account, repo and changelog kept matched.
+- 2026-12-04 · Rule 8, check your own work before showing it · result cards went out with all-caps titles, no spacing and holes, found by Sandy ("we need some proactivity here, constant awareness").

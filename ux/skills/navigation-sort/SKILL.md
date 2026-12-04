@@ -125,3 +125,12 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · nonprofit site · Answers were given for the project only, in chat. *We are writing the skill: every answer that would hold for the next project goes into the skill too.*
 - 2026-12-02 · nonprofit site · FigJam stayed in the skill after we agreed not to use it. *No FigJam: users sort in UXtweak; the simulated sorts and the results live in the navigation proposal doc. A decision goes into the skill the moment it's made.*
 - 2026-12-02 · nonprofit site · The labels were to go into the content table, which doesn't exist yet at this step. *Labels go into the navigation proposal; the content table takes them from there.*
+
+## Changelog
+
+- 2026-12-02 · First version: FigJam card sort with an editable participants list, invitations, reminders, read-back and analysis.
+- 2026-12-02 · Simulated sorters built from the profiles, for when there is nobody to ask yet; kept apart from real sorts.
+- 2026-12-02 · Team sort in FigJam, user sort through a card-sorting tool link, simulated sorters; cards from the profiles' main tasks, about 20 at most; no participants list or emails.
+- 2026-12-02 · One-question start form; research panel from the user sort, kept by the client.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

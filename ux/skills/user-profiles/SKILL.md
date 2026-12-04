@@ -42,3 +42,10 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · all · The card sort needs cards, and the profiles had questions and needs but no task list. *Each profile's tasks are derived into a tasks list, main ones marked; the main ones become the cards.*
 - 2026-12-02 · all · Tasks sat sixth in the profile. *Tasks come first wherever they appear (the board's first row): they are what the next steps look for.*
 - 2026-12-02 · all · Tasks were a section inside the profile. *They are their own deliverable, derived from the profiles: research stays readable, and design has one clean list.*
+
+## Changelog
+
+- 2026-12-02 · First version, written while redesigning a nonprofit support site.
+- 2026-12-02 · Checks before handing over, run by a separate reviewer.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

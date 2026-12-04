@@ -42,5 +42,5 @@ How to use each skill is in its own folder, for example [Diagram maker: How to u
 ## How this repository works
 
 - **ZIPs are built, not stored.** On every push to `main`, a GitHub Action runs `make-zips.sh` and uploads one ZIP per skill to the `skills` release. To build them locally: `sh make-zips.sh` (they land in `dist/`, which git ignores).
-- **Each skill keeps a `CHANGELOG.md`** and its own lessons. Lessons describe clients without naming them.
+- **Each skill keeps its own Changelog and Lessons** as sections of its SKILL.md. Lessons describe clients without naming them.
 - **Outside the skills:** `diagrams/gallery/` holds a PDF with one diagram of each of 42 kinds drawn with Diagram maker (https://github.com/liza-bam/claude-skills/blob/main/diagrams/gallery/diagram-gallery-2026-11-30.pdf). `diagrams/icon-library/` holds the originals of the drawn icon sets: the default set as SVGs with a description of each picture, and lilac-ink, red-blue and textured-print as full-size PNGs, 92 icons each. Lilac-ink is no longer in the skill; the simple set in the skill is Material Symbols. They stay out of the skill ZIPs, which carry each set as one sheet.

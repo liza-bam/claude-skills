@@ -82,3 +82,25 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 - 2026-12-02 · start · The client's example site was poor design, but two things in it mattered: the calendar and the palette. *For each example, write what to take and what not; take nothing else.*
 - 2026-12-03 · start · Links saved in one claude.ai Project were invisible from the other. *Key links go into the brief, the handoff, the Project's instructions and account memory from the start.*
 - 2026-12-03 · start · A project's artifacts were scattered across the Artifacts page. *The start makes a folder named after the project, and every artifact goes in it.*
+
+## Changelog
+
+- 2026-12-02 · First version: the start moves out of ux-process into its own skill.
+- 2026-12-02 · The brief lives in the project doc and rules every later document.
+- 2026-12-02 · Four steps.
+- 2026-12-02 · Constraints are the client's only; the current and the new platform kept apart.
+- 2026-12-02 · How to copy the brief to Drive.
+- 2026-12-02 · The brief questions are asked right after the folders.
+- 2026-12-02 · The brief is opened for the operator and kept open.
+- 2026-12-02 · The start is the case study's first entry.
+- 2026-12-02 · The brief's scope says whether there is something existing to fit into.
+- 2026-12-02 · The brief copy in Drive is a PDF; brief changes reach Drive files as suggestions, never overwrites.
+- 2026-12-02 · A Drive subfolder per stage (Discovery, Navigation, Content, Wireframes).
+- 2026-12-02 · One folder for navigation and content.
+- 2026-12-02 · Folders match the new order (journeys, blueprints).
+- 2026-12-02 · Design preferences: a brief section of their own, read by wireframes.
+- 2026-12-02 · For each example site, what to take from it and what not.
+- 2026-12-03 · Key links: in the brief, the handoff, the Project's instructions and account memory.
+- 2026-12-03 · The project's Artifacts folder for the originals.
+- 2026-12-03 · Brief section 10, Open questions: one list every step adds to.
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

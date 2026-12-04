@@ -85,3 +85,9 @@ Done when every ticked item is applied and marked, and the sync check finds noth
 ## Lessons
 
 - 2026-12-03 · client-input · The client's brief arrived as a file in a chat and never reached Drive. *Save the client's own file in Drive first.*
+
+## Changelog
+
+- 2026-12-03 · First version: catch, compare, sort, the client update doc, questions, apply what is ticked.
+- 2026-12-03 · Marks the brief's open questions answered; adds new questions to that list.
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

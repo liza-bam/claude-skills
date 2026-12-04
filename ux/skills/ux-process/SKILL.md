@@ -182,3 +182,17 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-03 · all · The wireframes links were "saved everywhere" but missing from the Project where they would be asked for: each Project has its own handoff and memory. *Key links go into the brief, the handoff, the Project's instructions and account memory; say exactly where a link could not be saved.*
 - 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
 - 2026-12-04 · all · Applications don't fit a page-based recipe: their screens are views of objects that change with role and state. *Ask website or application at the start; applications run the model-based recipe (section 2a).*
+
+## Changelog
+
+- 2026-12-02 · First version, written while redesigning a nonprofit support site.
+- 2026-12-02 · Checks before handing over, run by a separate reviewer.
+- 2026-12-02 · Participants list and card sort board added to project files.
+- 2026-12-02 · Rules: lean by default, one way per action. Card sorts replace the participants list in project files.
+- 2026-12-03 · Key links in four places (brief, handoff, Project instructions, account memory); one claude.ai Project per client project.
+- 2026-12-03 · Originals and copies: the project's Artifacts folder, PDF copies in Drive replaced in place, the sync table and the sync check.
+- 2026-12-03 · Discovery is its own skill, sized to the case.
+- 2026-12-03 · One open-questions list, in the brief: every step adds to it; sent after the operator's yes; answered through client-input.
+- 2026-12-03 · Every skill starts the project when there isn't one; only client-input needs one already started.
+- 2026-12-04 · Application recipe: website-or-application question at the start; model-based stages (product model, navigation from the model with a tree test, story map, wireframes, wireflows, coverage check, ship); application files.
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.

@@ -55,3 +55,10 @@ Run with the shared checks in `ux-process`:
 ## Lessons
 
 - 2026-12-03 · discovery · The first version put every activity in one skill and gave a redesign all of them. *One skill per activity; each case runs its core, and an add-on only when its condition holds.*
+
+## Changelog
+
+- 2026-12-03 · First version: four cases (new product, redesign, new feature, process), eight activities, three workshop scenarios, the growing question.
+- 2026-12-03 · Lead of the Discovery family: each case runs its core skills, add-ons only when their condition holds; workshop B also when pain points need ranking.
+- 2026-12-03 · Starts the project if there isn't one (start-design-project first).
+- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
