@@ -5,7 +5,7 @@ description: Collects what already exists in a product (site, app or client mate
 
 # Product audit
 
-Step 1 of most recipes in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
+Step 1 of most recipes in `ux-process`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **In:** a URL, an app, or the client's materials. **Out:** findings added to the brief, the content table (Claude Sheets), the site map (from `site-map`).
 

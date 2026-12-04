@@ -5,7 +5,7 @@ description: Draws a site map with diagram-maker: every page of a current site (
 
 # Site map
 
-A step in `ux-process`, called by `product-audit` (the current site), and, for the planned site, made together with `process-flows` after the to-be `service-blueprint`; usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in the brief), and follow its rules. This skill decides what goes on the map.
+A step in `ux-process`, called by `product-audit` (the current site), and, for the planned site, made together with `process-flows` after the to-be `service-blueprint`; usable on its own ("draw me a site map of example.org"). Follow the shared rules in `ux-process`. The drawing itself is done by `diagram-maker`: load it, use its style chosen for this project (saved in the brief), and follow its rules. This skill decides what goes on the map. Starts the project if there isn't one (see `ux-process`).
 
 **In:** a URL (current site), or, for the planned site, the navigation proposal, the task priorities (what each page holds, in order) and the to-be blueprints (where people come in, what they meet on the site). **Out:** the map from `diagram-maker`: the live original on the project's canvas and a PDF in the Drive folder, both linked in the brief.
 

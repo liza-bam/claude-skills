@@ -5,7 +5,7 @@ description: Finds how a product, service or process works today and where it br
 
 # Current state
 
-A step in `discovery`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `discovery`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **When:** core for a redesign (the whole product), a new feature (that area only) and a process (the whole process, with shadowing). Skipped for a new product: nothing exists yet.
 
@@ -20,7 +20,7 @@ Do the steps in this order. Each step is done when its last line holds.
 
 ## 1. Walk through it
 
-- No brief or no `product-purpose`: say so first. When what the product is and does is obvious from the product itself, write them (`start-design-project` for the brief, `product-purpose` for the purpose) and show them to the operator; otherwise stop and tell the operator to do them first.
+- No `product-purpose`: when what the product does is obvious from the product itself, write it (`product-purpose`) and show it to the operator; otherwise ask the operator to do it first.
 - List the main tasks from the brief and `product-purpose`, in the client's words. Tasks taken from the product's own menu and buttons are marked "from the site, not confirmed" until the brief confirms them.
 - Do each one in the live product, in the built-in browser, step by step, with a screenshot per step.
 - Note every dead end, workaround, wait, repeated entry and step that happens outside the product (an email, a phone call, a paper form).

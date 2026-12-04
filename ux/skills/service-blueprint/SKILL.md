@@ -5,6 +5,8 @@ description: Draws service blueprints with diagram-maker: as-is ones under each 
 
 # Service blueprint
 
+Starts the project if there isn't one (see `ux-process`).
+
 A step in `ux-process`, in two places, each usable on its own and skippable:
 - **As-is**, in discovery, made together with `user-journeys`: the layer under each as-is journey.
 - **To-be**, in design, under each to-be journey (made with `user-journeys` after `task-priorities`). Follow the shared rules in `ux-process`.

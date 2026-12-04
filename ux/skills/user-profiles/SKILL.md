@@ -5,7 +5,7 @@ description: Researches each audience of a product and writes profiles (who they
 
 # User profiles
 
-A step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **In:** the audiences the client names, the brief and the content table if they exist. **Out:** a profiles doc (Claude Docs), a user tasks doc derived from it, and a profiles board (`diagram-maker`).
 

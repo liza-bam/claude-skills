@@ -5,7 +5,7 @@ description: Collects what a product is and why, in the client's own words: visi
 
 # Product purpose
 
-A step in `discovery`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `discovery`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **When:** core for a new product; for a redesign only when the purpose itself is in question (a repositioning, a new audience); for a process when the process exists to serve a stated goal.
 

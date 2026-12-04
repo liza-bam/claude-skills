@@ -5,7 +5,7 @@ description: Runs card sorts for a product's navigation: a user sort through a U
 
 # Navigation sort
 
-A step in `ux-process`, after `user-profiles` and before `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. No FigJam: users sort in UXtweak, and everything else lives in the navigation proposal doc.
+A step in `ux-process`, after `user-profiles` and before `task-priorities`; usable on its own. Follow the shared rules in `ux-process`. No FigJam: users sort in UXtweak, and everything else lives in the navigation proposal doc. Starts the project if there isn't one (see `ux-process`).
 
 **In:** the user tasks (the cards), the profiles (who sorts) and the brief. **Out:** a navigation proposal (Claude Docs) with the simulated sorts, the results and the proposed labels. There is no content table yet: it comes later and takes the labels from the proposal, and the planned site map comes after it.
 

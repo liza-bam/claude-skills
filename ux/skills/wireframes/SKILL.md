@@ -5,7 +5,7 @@ description: Builds a product's wireframes in code: every page of the planned si
 
 # Wireframes
 
-The last design step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`.
+The last design step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a repo `<project>-wireframes`, its GitHub Pages deployment and a Claude Design canvas made from it, all linked in the brief.
 

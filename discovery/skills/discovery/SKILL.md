@@ -5,7 +5,7 @@ description: Leads the discovery of a UX project: picks the case (new product, r
 
 # Discovery
 
-The lead skill of the Discovery family, run right after `start-design-project`; usable on its own. Follow the shared rules in `ux-process`.
+The lead skill of the Discovery family, run right after `start-design-project`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **In:** the brief (its scope says what kind of project this is), whatever the client has sent, the live product if there is one. **Out:** the case and its skills recorded in the brief, the documents each skill leaves, and the direction from `discovery-synthesis`.
 

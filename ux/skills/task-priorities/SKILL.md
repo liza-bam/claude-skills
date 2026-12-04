@@ -5,7 +5,7 @@ description: Lists each audience's tasks on phone, tablet and desktop, marks wha
 
 # Task priorities
 
-A step in `ux-process`, after `navigation-sort`; usable on its own. Follow the shared rules in `ux-process`.
+A step in `ux-process`, after `navigation-sort`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
 **In:** the user tasks (the rows), the navigation proposal (its categories and pages), the profiles (who uses which device, when), the brief, analytics if there are any. **Out:** a task priorities doc (Claude Docs), linked in the brief.
 

@@ -5,6 +5,8 @@ description: Maps one journey per profile, twice: as-is in discovery (research-b
 
 # User journeys
 
+Starts the project if there isn't one (see `ux-process`).
+
 A step in `ux-process`, in two places, each usable on its own and skippable:
 - **As-is**, in discovery, after `user-profiles`, with the as-is `service-blueprint` under each journey.
 - **To-be**, in design, after `task-priorities`, compiled from the profiles, the prioritized tasks and the as-is journeys, with the to-be `service-blueprint` under each. Follow the shared rules in `ux-process`.
