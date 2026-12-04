@@ -7,7 +7,7 @@ description: Builds a product's wireframes in code: every page of the planned si
 
 The last design step in `ux-process`; usable on its own. Follow the shared rules in `ux-process`. Starts the project if there isn't one (see `ux-process`).
 
-**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a repo `<project>-wireframes`, its GitHub Pages deployment and a Claude Design canvas made from it, all linked in the brief.
+**In:** the planned site map and the forms and pop-ups board (`site-map`), the task priorities (what each page holds, in order, per breakpoint), the content (the content table, or the site's text when there is no table), and the brief's design preferences. **Out:** a repo `<project>-wireframes` and its GitHub Pages deployment, both linked in the brief and the handoff, and a ready prompt for a Claude Design "Design in codebase" project on the repo.
 
 Do the steps in this order. Each step is done when its last line holds.
 
@@ -100,18 +100,34 @@ Done when the review returns nothing.
 ## 10. Ship
 
 - **Repo:** a new repo `<project>-wireframes` under the operator's account, created only with the operator's yes. If this session cannot create repos, create it in the built-in browser at https://github.com/new (no README), then attach it and push. Never the skills repo (no client names there).
+- **Public repo:** on a free GitHub plan, Pages works only on a public repo, so the client's wireframes and site text become public. Say so and ask before making it public. GitHub then asks for an email code that only the operator can enter: open the page in the built-in browser and hand that one step over, then carry on.
 - **Deployment:** turn on GitHub Pages for the repo (Settings, Pages: deploy from the `main` branch, root). Add an empty `.nojekyll` file so GitHub serves the files as they are; if the first build doesn't start, pushing that file starts it. From then on every push to `main` deploys. Open the address in the built-in browser and check every page loads with no errors.
 - **Where the links go:** the README opens with the deployment link, and the deployment is set as the repo's website on GitHub. Both links are key links: the brief, the handoff, the Project's instructions and account memory (`ux-process`, "Key links, where every chat finds them"), replacing an earlier version's links.
 
 Done when the repo is pushed, the deployment loads every page with no errors, and both links are in the brief and the handoff.
 
-## 11. Move into Claude Design
+## 11. Hand over to Claude Design
 
-- After the deployment is live, the wireframes go into Claude Design: one canvas, `<Project> wireframes`, with every page and pop-up as an artboard. Artboards are code (`.dc.html`), so the wireframes move as code.
-- Read the Design type's instructions before building, and before saying what it can or cannot do.
-- Link the canvas in the brief's files table.
+- Claude doesn't build a canvas itself. The operator opens Claude Design and starts a **Design in codebase** project on the repo.
+- Once the deployment is live, give the operator in one message: the repo link, the deployment link, the project's Drive folder link, the offer to open Claude Design in Design in codebase, and the prompt below, filled in, in a code block to copy.
+- The design documents it names are the Drive copies (`ux-process`, "Originals and copies"); check the copies are current first (the sync check).
+- When the operator shares the Claude Design project, link it in the brief's files table.
 
-Done when every page and pop-up is an artboard on the canvas and the canvas is linked in the brief.
+```
+Turn these wireframes into a best-practice design of layout, content flow and tasks.
+
+Code: <repo link> (live: <deployment link>)
+Design documents (Google Drive): <link to each: the brief with its design preferences, the profiles, the user tasks, the task priorities, the to-be journeys, the planned site map, the forms and pop-ups board, the process flows>
+
+- Layout: a professional grid and hierarchy at all four breakpoints (390, 834, 1200, 1440).
+- Content flow: what each profile came for comes first; one main action per screen; nothing said twice.
+- Tasks: every main task in the task priorities can be done in the fewest steps, on every breakpoint.
+- No visual styling: no brand colours, logo or fonts.
+- Keep every text word for word. Add or invent nothing.
+- Work only from this repo and these documents.
+```
+
+Done when the operator has the repo, deployment and Drive folder links and the filled prompt.
 
 ## 12. Hand over
 
@@ -122,7 +138,7 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - Every page and pop-up of the site map and forms board is built, and nothing else.
 - The text is the site's own, word for word; nothing is invented; whatever the site lacks is skipped.
 - `measure.py` reports nothing at any breakpoint, variant or language.
-- The repo is pushed and deployed with GitHub Pages; the deployment loads every page; the Claude Design canvas holds every page and pop-up; all three are linked in the brief, and the repo and deployment are in the handoff too.
+- The repo is pushed and deployed with GitHub Pages; the deployment loads every page; the repo and deployment are linked in the brief and the handoff; the operator has the Claude Design hand-over message with the filled prompt.
 
 ## Lessons
 
@@ -150,6 +166,8 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - 2026-12-03 · wireframes · The handoff named a design system "made from the wireframes" and Claude started building it. *Wireframes carry no brand; a design system is built from the brand's own sources, never from wireframes.*
 - 2026-12-03 · wireframes · Claude Design was written as optional, though the flow is content and priorities, wireframes, published, then Claude Design. *After publishing, the wireframes always go into Claude Design.*
 - 2026-12-03 · wireframes · The wireframes went to a one-file artifact page and a private repo; then they were deployed with GitHub Pages, and the first build only started after a push. *Deploy the repo with GitHub Pages, add `.nojekyll`, check every page loads, and put the repo and deployment links in the brief and the handoff.*
+- 2026-12-03 · wireframes · Pages on a free GitHub plan needed the repo made public, and GitHub stopped for an email code only Sandy could enter. *Say the repo becomes public and ask first; hand over the code step instead of stopping.*
+- 2026-12-03 · wireframes · Claude moved the wireframes onto a canvas itself. *Sandy opens Claude Design's Design in codebase on the repo; Claude gives the links and a ready prompt.*
 
 ## Changelog
 
@@ -160,3 +178,4 @@ Done when every page and pop-up is an artboard on the canvas and the canvas is l
 - 2026-12-03 · Ships to a repo deployed with GitHub Pages: .nojekyll, every page checked, links in the brief and the handoff.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
 - 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Step 11 is a hand-over: links and a prompt for Claude Design's Design in codebase, no canvas built by Claude; Ship says the repo becomes public · Sandy's flow: wireframes in the repo, Drive holds the documents, Claude Design works from both.
