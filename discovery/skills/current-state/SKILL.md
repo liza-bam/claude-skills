@@ -32,7 +32,10 @@ Done when every main task is walked or marked not seen.
 
 For every system involved (site, CRM, forms, spreadsheets, email, payments, calendars): who uses it, what goes in, what comes out, and where data is typed again by hand. Take this from what you can see and what the client says, never from a guess about how such systems usually work.
 
-Done when every tool in the walkthrough is listed with its users and data.
+- Mark each tool by how much of it was seen (fully, up to a point, link only).
+- Every hand-over between tools that can't be seen (where a form's message lands, how a phone booking gets into the schedule, whether one system's data is typed into another) becomes a question for the client.
+
+Done when every tool in the walkthrough is listed with its users, its data and how much of it was seen, and every unseen hand-over is a question.
 
 ## 3. Evidence of pain
 
