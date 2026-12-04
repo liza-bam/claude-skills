@@ -32,7 +32,9 @@ Then create one Claude Doc named after the project, outside any claude.ai Projec
 8. Schedule and deadlines
 9. Design preferences: what the client likes and dislikes, in their words; sites or apps they point to as examples, with links, and for each exactly what to take from it and what not (an example is never copied whole; colours are read from its code, as hex values); the brand (colours, fonts, logo, or none); the accessibility level. Wireframes read it.
 
-A gap is a [to confirm] placeholder. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
+10. Open questions: one list for the whole project, each with the step that raised it, the date and, later, the answer. Every step adds to it (see `ux-process`).
+
+A gap is a [to confirm] placeholder and a line in Open questions. The client's requirements go in their own words (for example: dense, cards, calendar, language switch, "people leave because they can't find what they need").
 
 The brief rules every later document: see "The brief rules" in `ux-process`.
 

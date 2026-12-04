@@ -24,7 +24,7 @@ Do the steps in this order. Each step is done when its last line holds.
 - List the main tasks from the brief and `product-purpose`, in the client's words. Tasks taken from the product's own menu and buttons are marked "from the site, not confirmed" until the brief confirms them.
 - Do each one in the live product, in the built-in browser, step by step, with a screenshot per step.
 - Note every dead end, workaround, wait, repeated entry and step that happens outside the product (an email, a phone call, a paper form).
-- A step you can't reach (behind a sign-in or a payment) is marked as not seen and goes to the questions.
+- A step you can't reach (behind a sign-in or a payment) is marked as not seen and goes to the brief's Open questions.
 
 Done when every main task is walked or marked not seen.
 
@@ -33,7 +33,7 @@ Done when every main task is walked or marked not seen.
 For every system involved (site, CRM, forms, spreadsheets, email, payments, calendars): who uses it, what goes in, what comes out, and where data is typed again by hand. Take this from what you can see and what the client says, never from a guess about how such systems usually work.
 
 - Mark each tool by how much of it was seen (fully, up to a point, link only).
-- Every hand-over between tools that can't be seen (where a form's message lands, how a phone booking gets into the schedule, whether one system's data is typed into another) becomes a question for the client.
+- Every hand-over between tools that can't be seen (where a form's message lands, how a phone booking gets into the schedule, whether one system's data is typed into another) becomes a question in the brief's Open questions.
 
 Done when every tool in the walkthrough is listed with its users, its data and how much of it was seen, and every unseen hand-over is a question.
 

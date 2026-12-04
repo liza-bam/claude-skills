@@ -31,7 +31,7 @@ Done when every claim about what it does has a source, and the gaps are listed.
 ## 3. Where they differ
 
 - Compare the sources: the site, the documents, each stakeholder. Where they describe the purpose, the audience or the main service differently, list each version side by side, with who said it.
-- These go to `stakeholder-interviews` as questions and to `stakeholder-workshop` as conflicts.
+- These go to the brief's Open questions, to `stakeholder-interviews` as questions and to `stakeholder-workshop` as conflicts.
 
 Done when every difference is listed with both sides.
 

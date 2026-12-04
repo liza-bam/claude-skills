@@ -31,7 +31,8 @@ Any step can also run alone. Change the recipes when a real project shows they d
 ## 3. Rules every step follows
 
 - **Text from the product is taken word for word**, every page, every language, hidden pop-ups and script-rendered blocks included. Never summarise it into the deliverable.
-- **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the list of questions for the client. No invented persona names or labels.
+- **No invented facts.** A missing fact (price, tax ID, time, amount, count) is a visible placeholder like [to confirm] and goes on the open-questions list. No invented persona names or labels.
+- **One open-questions list, in the brief.** Every step writes its questions there, never in its own document only: each with the step that raised it and the date. The list goes to the client only after the operator's yes; answers come back through `client-input`, which marks each question answered and updates what it touches.
 - **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
 - **Decisions rest on references.** Before deciding what a method is, where a step goes or what it holds, look it up (Nielsen Norman Group, government service manuals, the method's own sources) and cite it in the reply; never decide from memory.
 - **A question is not a yes.** When Sandy asks ("yeah?", "WDYT?", "it is what it is"), answer it and wait; change nothing until she says to.
@@ -78,7 +79,7 @@ Every step reads its input from files and writes its output to files, so any ste
 
 | File | Written by | Read by |
 |---|---|---|
-| The brief (Brief tab of the project doc): the nine sections (the ninth, design preferences, feeds wireframes), chosen diagram style, links to everything, open questions | start-design-project, extended by every step | all |
+| The brief (Brief tab of the project doc): the ten sections (the ninth, design preferences, feeds wireframes; the tenth, open questions, is the one list every step adds to), chosen diagram style, links to everything | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
 | Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map with process-flows (planned) | navigation-sort, content-table, wireframes |
 | Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, wireframes |

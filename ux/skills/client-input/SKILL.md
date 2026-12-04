@@ -30,7 +30,7 @@ Done when every document the input touches has been read as it stands now.
 ## 3. Sort every point
 
 Each point the client makes goes into one of these, in the client's own words:
-- **Gaps it fills:** a [to confirm] in the brief or in the work that the input answers, fully or partly.
+- **Gaps it fills:** a [to confirm] or an open question in the brief that the input answers, fully or partly.
 - **Changes:** something we built that would change. What the client says, what we have now (with a link to the file and line), what it would become, and how big the change is.
 - **Contradictions:** a point that disagrees with what the client said before, with the research, or with the live site. Quote both sides. Never settle one yourself.
 - **New requests:** anything outside the brief's scope.
@@ -46,10 +46,12 @@ One Claude Doc, "Client update: <what the input is>", in the project's Artifacts
 3. **Changes:** a table: number, the client says, what we have now, would become, size.
 4. **Contradictions:** a table: topic, the client now, what we were told before, what it touches.
 5. **New requests:** each with why it is outside the scope and what new work it would mean.
-6. **Questions for the client:** numbered, ready to send, the contradictions first. Name who gives the yes, from the brief.
+6. **Questions for the client:** numbered, ready to send, the contradictions first, then the brief's unanswered open questions. Name who gives the yes, from the brief. New questions are added to the brief's Open questions too.
 7. **Decisions needed:** a checklist. "Tick what we go ahead with. Nothing changes until it is ticked."
 
 Add a row for the doc and for the client's own file in the brief's sync table, and run the sync check (`ux-process`).
+
+When the operator ticks what goes ahead, mark the questions the input answered as answered in the brief's Open questions, with the answer and its source.
 
 Done when the doc is open for the operator and both rows are in the sync table.
 
