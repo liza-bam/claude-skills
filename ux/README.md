@@ -5,7 +5,7 @@ A UX process in steps. Start with [ux-process](skills/ux-process/): it picks the
 | Step | Skill |
 | --- | --- |
 | Start a project: Drive folder, the project doc (brief and case study) | [start-design-project](skills/start-design-project/) |
-| Discovery, sized to the case (new product, redesign, new feature, process): what it is and why, how it works today, competitors, stakeholders, interviews, a workshop, user research, synthesis | [discovery](skills/discovery/) |
+| Discovery, sized to the case (new product, redesign, new feature, process): what it is and why, how it works today, competitors, stakeholders, interviews, a workshop, user research, synthesis | [discovery](../discovery/skills/discovery/) (Discovery family) |
 | Collect what exists | [product-audit](skills/product-audit/) |
 | Map the site, current or planned | [site-map](skills/site-map/) |
 | Profiles of each audience, and the user tasks derived from them | [user-profiles](skills/user-profiles/) |

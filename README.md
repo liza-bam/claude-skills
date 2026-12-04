@@ -9,7 +9,6 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | [Diagrams](diagrams/) | [diagram-maker](diagrams/skills/diagram-maker/) | Draws explanatory diagrams (service blueprints, flows, system maps, problem-to-decision maps) with real pictures instead of boxes, and learns from every correction. |
 | [UX](ux/) | [ux-process](ux/skills/ux-process/) | Runs a UX project (redesign, new site, new feature): picks the recipe, keeps the shared rules and files, proposes the steps one at a time. |
 | | [start-design-project](ux/skills/start-design-project/) | Starts a project: the Google Drive folder with Discovery inside, and one doc with the brief and the case study; the brief rules every document after it. |
-| | [discovery](ux/skills/discovery/) | Runs discovery sized to the case (new product, redesign, new feature, process): stakeholders with risks and tools, interviews, a workshop from three scenarios, user research, and the direction for design. |
 | | [product-audit](ux/skills/product-audit/) | Collects what already exists: every page, all text word for word in every language, forms, services, broken links, analytics, the brief. |
 | | [site-map](ux/skills/site-map/) | Draws a site map, current or planned, with diagram-maker: every page, what is on it, where every button leads. |
 | | [user-profiles](ux/skills/user-profiles/) | Researches each audience and writes profiles, then a profiles board with diagram-maker. |
@@ -18,8 +17,11 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [user-journeys](ux/skills/user-journeys/) | Maps one journey per profile, as-is in discovery and to-be in design, before, on and after the site, with diagram-maker. |
 | | [service-blueprint](ux/skills/service-blueprint/) | Draws what happens behind each journey (staff, volunteers, systems): as-is in discovery, to-be in design. |
 | | [client-input](ux/skills/client-input/) | Takes in what a client sends after the start, compares it with the brief and the work, and lists gaps, changes, contradictions, questions and decisions; applies only what is ticked. |
+| [Discovery](discovery/) | [discovery](discovery/skills/discovery/) | Leads discovery sized to the case (new product, redesign, new feature, process): runs the case's core skills, and the others only when their condition holds. |
+| | [product-purpose](discovery/skills/product-purpose/) | Collects what the product is and why, in the client's own words, with a source for every line. |
+| | [current-state](discovery/skills/current-state/) | Finds how it works today and where it breaks: tasks walked step by step, tools and data, pain points with sources. |
 
-The UX family is new and still growing: content table comes next. Its skills use diagram-maker for their pictures, so install both families.
+The UX family is new and still growing: content table comes next. Its skills use diagram-maker for their pictures, so install both families. The Discovery family follows the UX rules and is still being written.
 
 ## Install a skill
 
@@ -29,6 +31,7 @@ The UX family is new and still growing: content table comes next. Its skills use
   /plugin marketplace add liza-bam/claude-skills
   /plugin install diagrams@sandy-tayts-skills
   /plugin install ux@sandy-tayts-skills
+  /plugin install discovery@sandy-tayts-skills
   ```
   Or copy one skill's folder into `~/.claude/skills/`.
 
