@@ -9,3 +9,4 @@
 - 0.7.0 · 2026-12-03 · Discovery is its own skill, sized to the case.
 - 0.8.0 · 2026-12-03 · One open-questions list, in the brief: every step adds to it; sent after the operator's yes; answered through client-input.
 - 0.9.0 · 2026-12-03 · Every skill starts the project when there isn't one; only client-input needs one already started.
+- 0.10.0 · 2026-12-04 · Application recipe: website-or-application question at the start; model-based stages (product model, navigation from the model with a tree test, story map, wireframes, wireflows, coverage check, ship); application files.

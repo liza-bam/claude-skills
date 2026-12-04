@@ -7,7 +7,7 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | Family | Skill | What it does |
 | --- | --- | --- |
 | [Diagrams](diagrams/) | [diagram-maker](diagrams/skills/diagram-maker/) | Draws explanatory diagrams (service blueprints, flows, system maps, problem-to-decision maps) with real pictures instead of boxes, and learns from every correction. |
-| [UX](ux/) | [ux-process](ux/skills/ux-process/) | Runs a UX project (redesign, new site, new feature): picks the recipe, keeps the shared rules and files, proposes the steps one at a time. |
+| [UX](ux/) | [ux-process](ux/skills/ux-process/) | Runs a UX project (redesign, new site, new feature, application): picks the recipe, keeps the shared rules and files, proposes the steps one at a time. |
 | | [start-design-project](ux/skills/start-design-project/) | Starts a project: the Google Drive folder with Discovery inside, and one doc with the brief and the case study; the brief rules every document after it. |
 | | [product-audit](ux/skills/product-audit/) | Collects what already exists: every page, all text word for word in every language, forms, services, broken links, analytics, the brief. |
 | | [site-map](ux/skills/site-map/) | Draws a site map, current or planned, with diagram-maker: every page, what is on it, where every button leads. |
@@ -16,6 +16,8 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [task-priorities](ux/skills/task-priorities/) | Lists each audience's tasks on phone, tablet and desktop and turns them into page-by-page rules for three breakpoints. |
 | | [user-journeys](ux/skills/user-journeys/) | Maps one journey per profile, as-is in discovery and to-be in design, before, on and after the site, with diagram-maker. |
 | | [service-blueprint](ux/skills/service-blueprint/) | Draws what happens behind each journey (staff, volunteers, systems): as-is in discovery, to-be in design. |
+| | [product-model](ux/skills/product-model/) | For applications: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. |
+| | [tight-ship](ux/skills/tight-ship/) | Keeps the skills in sync across the Claude account, this repository and each skill's changelog. |
 | | [client-input](ux/skills/client-input/) | Takes in what a client sends after the start, compares it with the brief and the work, and lists gaps, changes, contradictions, questions and decisions; applies only what is ticked. |
 | [Discovery](discovery/) | [discovery](discovery/skills/discovery/) | Leads discovery sized to the case (new product, redesign, new feature, process): runs the case's core skills, and the others only when their condition holds. |
 | | [product-purpose](discovery/skills/product-purpose/) | Collects what the product is and why, in the client's own words, with a source for every line. |

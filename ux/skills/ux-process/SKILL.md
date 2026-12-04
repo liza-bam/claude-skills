@@ -1,19 +1,23 @@
 ---
 name: ux-process
-description: Runs Sandy's UX process on a project (website redesign, new site, new feature): picks the recipe, keeps the shared rules and files, and proposes the step skills one at a time.
+description: Runs Sandy's UX process on a project (website redesign, new site, new feature, application): picks the recipe, keeps the shared rules and files, and proposes the step skills one at a time.
 ---
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`. Client input after the start goes through `client-input`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`, and for applications `product-model` and `story-map`. Client input after the start goes through `client-input`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
 
 ## 1. Start
 
-Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. Then one question, answered from the brief or asked: **Is there something existing the work has to fit into?** (a site to redesign, a product a new feature goes into). It decides only whether discovery includes the audit; say the steps in one line.
+Every project begins with `start-design-project`: the Google Drive folder, the brief and the case study. Then two questions, answered from the brief or asked:
+1. **Is it a website or an application?** An application is something people sign into, with roles, where they create and change things. It picks the recipe: website (section 2) or application (section 2a).
+2. **Is there something existing the work has to fit into?** (a site to redesign, a product a new feature goes into). It decides only whether discovery includes the audit.
 
-## 2. Stages
+Say the steps in one line.
+
+## 2. Stages: website
 
 | Stage | Steps, in order |
 |---|---|
@@ -27,6 +31,25 @@ Discovery documents are research people read; they live in the Discovery folder.
 Why this order: as-is maps first, then the to-be is layered on them (Jim Kalbach, *Mapping Experiences*; Stickdorn and others, *This Is Service Design Doing*; Adaptive Path, *A Guide to Service Blueprinting*); information architecture and interaction design (site map and process flows) are one plane, and wireframes build on them (Jesse James Garrett, *The Elements of User Experience*).
 
 Any step can also run alone. Change the recipes when a real project shows they don't fit. Wireframes always come after task priorities and the content table: building them first means rebuilding them.
+
+## 2a. Stages: application
+
+An application is built from a model of its objects, not from pages. The same skills run with application settings: navigation comes from the model instead of a site map and card sort, screens are templates per object view instead of pages, and roles are variants.
+
+1. **Discovery**: profiles, tasks, and as-is journeys with their blueprints, as in the website recipe (`discovery`, `product-audit` when something exists, `user-profiles`, `user-journeys`, `service-blueprint`).
+2. **Task priorities** (`task-priorities`): what each role needs first, on each device. Its page-by-page part is skipped: there are no pages yet; the order on each screen comes from the attribute ranks in the model.
+3. **To-be journeys and blueprints**, one per role (`user-journeys`, `service-blueprint`).
+4. **Product model** (`product-model`): objects, relationships, attributes, actions by role, screens as templates, and flows, drafted from steps 1 to 3 and corrected by Sandy.
+5. **Navigation, generated from the model**: top-level objects go in the menu, and the rest is reached through nested objects. A tree test then checks it (`navigation-sort`, tree test in UXtweak). This step replaces the site map and card sort.
+6. **Story map** (`story-map`): the PO cuts release 1 here, and the slices mark which parts of the model ship first.
+7. **Wireframes in code, built from the model** (`wireframes`): templates per object view, a role switcher, every state (empty, loading, error, no permission), and four breakpoints.
+8. **Wireflows**, rendered from the same code for each main task (`wireframes`).
+9. **Coverage check**: every journey step lands on a built screen and state, every action in the role matrix appears on a screen, and no object is a dead end (`wireframes`, on top of the model's own check).
+10. **Ship**: repo, GitHub Pages, then Claude Design (`wireframes`).
+
+Not in this recipe: card sort, planned site map, process flows, content table. The model's navigation, flows and attributes do their jobs.
+
+Why this order: objects, relationships, calls to action and attributes before screens (Sophia Prater, Object-Oriented UX, ORCA: https://ooux.com); a conceptual model before the interface (Jeff Johnson and Austin Henderson, *Conceptual Models*); a tree test checks a proposed hierarchy (Nielsen Norman Group, https://www.nngroup.com/articles/tree-testing/); a story map's backbone is the users' activities in order, cut into release slices (Jeff Patton, *User Story Mapping*); wireflows document apps with few screens whose content changes (Page Laubheimer, Nielsen Norman Group, *Wireflows*).
 
 ## 3. Rules every step follows
 
@@ -91,6 +114,10 @@ Every step reads its input from files and writes its output to files, so any ste
 | Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
 | Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
 | Wireframes (code in a repo `<project>-wireframes`, deployed with GitHub Pages), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
+| Application only: product model (`model/product-model.json` in the `<project>-wireframes` repo) and its board (diagram-maker) | product-model | navigation, story-map, wireframes |
+| Application only: tree test (UXtweak link) and its results | navigation-sort | product-model (navigation), wireframes |
+| Application only: story map with release slices | story-map | wireframes |
+| Application only: wireflows, one per main task, rendered from the wireframes' code | wireframes | the client |
 
 ### Originals and copies: Claude and Drive in sync
 
@@ -154,3 +181,4 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · The to-be journey was hidden inside the to-be blueprint. *Journeys come twice, as-is and to-be, each its own step with a blueprint under it.*
 - 2026-12-03 · all · The wireframes links were "saved everywhere" but missing from the Project where they would be asked for: each Project has its own handoff and memory. *Key links go into the brief, the handoff, the Project's instructions and account memory; say exactly where a link could not be saved.*
 - 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
+- 2026-12-04 · all · Applications don't fit a page-based recipe: their screens are views of objects that change with role and state. *Ask website or application at the start; applications run the model-based recipe (section 2a).*
