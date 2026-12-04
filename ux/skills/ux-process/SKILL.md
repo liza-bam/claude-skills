@@ -17,7 +17,7 @@ Every project begins with `start-design-project`: the Google Drive folder, the b
 
 | Stage | Steps, in order |
 |---|---|
-| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
+| Discovery, every project | discovery, sized to the case it picks (new product, redesign, new feature, process); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
 | Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes, from the content table, the task priorities and the brief's design preferences |
 
 Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.

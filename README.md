@@ -9,6 +9,7 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | [Diagrams](diagrams/) | [diagram-maker](diagrams/skills/diagram-maker/) | Draws explanatory diagrams (service blueprints, flows, system maps, problem-to-decision maps) with real pictures instead of boxes, and learns from every correction. |
 | [UX](ux/) | [ux-process](ux/skills/ux-process/) | Runs a UX project (redesign, new site, new feature): picks the recipe, keeps the shared rules and files, proposes the steps one at a time. |
 | | [start-design-project](ux/skills/start-design-project/) | Starts a project: the Google Drive folder with Discovery inside, and one doc with the brief and the case study; the brief rules every document after it. |
+| | [discovery](ux/skills/discovery/) | Runs discovery sized to the case (new product, redesign, new feature, process): stakeholders with risks and tools, interviews, a workshop from three scenarios, user research, and the direction for design. |
 | | [product-audit](ux/skills/product-audit/) | Collects what already exists: every page, all text word for word in every language, forms, services, broken links, analytics, the brief. |
 | | [site-map](ux/skills/site-map/) | Draws a site map, current or planned, with diagram-maker: every page, what is on it, where every button leads. |
 | | [user-profiles](ux/skills/user-profiles/) | Researches each audience and writes profiles, then a profiles board with diagram-maker. |

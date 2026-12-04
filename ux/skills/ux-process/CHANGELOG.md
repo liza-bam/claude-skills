@@ -6,3 +6,4 @@
 - 0.4.0 · 2026-12-02 · Rules: lean by default, one way per action. Card sorts replace the participants list in project files.
 - 0.5.0 · 2026-12-03 · Key links in four places (brief, handoff, Project instructions, account memory); one claude.ai Project per client project.
 - 0.6.0 · 2026-12-03 · Originals and copies: the project's Artifacts folder, PDF copies in Drive replaced in place, the sync table and the sync check.
+- 0.7.0 · 2026-12-03 · Discovery is its own skill, sized to the case.
