@@ -18,7 +18,7 @@
     {
       "name": "discovery",
       "source": "./discovery",
-      "description": "Discovery sized to the case (new product, redesign, new feature, process): a lead skill and one skill per activity."
+      "description": "UX discovery: vision and mission, what it does, competitors, the ecosystem, stakeholder research, interviews and a workshop."
     }
   ]
 }

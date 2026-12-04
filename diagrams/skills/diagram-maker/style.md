@@ -13,7 +13,7 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 - **Tell it in order.** In the order things really happened, taken from the source, split into numbered steps (StepHeading).
 - **Say what each thing is.** Every card says what someone does or what something is ("Listing sites: tourism boards and managers"), never a vague name. Group cards by where they live (on a laptop, on the web).
 - **Nothing leads nowhere.** Every card and record is joined to what writes, reads or uses it.
-- **Dense and readable.** Type as large as possible: the smallest text at least 1/100 of the board's width. Columns close, no empty fields, arrow labels on two lines rather than wide gaps. A diagram that grows too wide turns top to bottom. Start a scale from the part that matters (a funnel starts at the trials when visitors would flatten every bar).
+- **Dense and readable.** Type as large as possible, judged where the diagram will be shown: shrink the board to the width it will have on the page, in the case or the deck, and the smallest text must still read easily there. Start from the largest text the content allows and make the layout denser before making the text smaller; there is no fixed size. Columns close, no empty fields, arrow labels on two lines rather than wide gaps. A diagram that grows too wide turns top to bottom. Start a scale from the part that matters (a funnel starts at the trials when visitors would flatten every bar).
 - **Beautiful, not only correct.** Everything aligned and evenly spaced.
 - **The thing itself.** No comparisons with competitors, and no before and after unless there really was a before.
 - **Name it underneath.** The diagram's name is a caption under the board, never a title on top (except boards in a set: `SKILL.md`, On a page).
@@ -35,13 +35,13 @@ The style was set on one diagram, **A bad update · 2026** (a laptop update brea
 
 **Accessibility.** WCAG 2 AA: text 4.5:1 against what is behind it; lines, borders, icons and swatches 3:1. Colour is never alone: every colour has a word, a shape or an icon. White text only on fills dark enough for 4.5:1.
 
-**Type.** Inter Tight for cards and titles, Inter for everything you read along a line (Google Fonts). Card text 32/40 semibold (`card`); line labels, legend words and the caption 32/40 regular in `label` grey; step titles 44/56 extra-bold uppercase; step text 34/48; lane titles 46 bold uppercase with 0.04em tracking.
+**Type.** Inter Tight for cards and titles, Inter for everything you read along a line (Google Fonts). The sizes in `board.css` (card text 32/40 semibold; line labels, legend words and the caption 32/40 regular in `label` grey; step titles 44/56 extra-bold uppercase; step text 34/48; lane titles 46 bold uppercase with 0.04em tracking) are a floor, not the size to use: go larger wherever the layout allows (Dense and readable).
 
 **Lines.** Cards: 2.5px solid ink border, radius 10px. Lanes: 2.5px dashed border, radius 10px. Arrows: 4px, round caps, a small filled head (component Arrow for the exact marker).
 
 **Space.** Board margin 40px. Margins inside every box the same on all sides, at least 20px across; only a badge meant to overhang (a check, a question mark) may cross the edge. People lane on top, the message band (about 324px) below it, then the System lane, then the Legend. Cards in one row share one height and one top edge. Nothing touches or overlaps: at least 24px (`space-row`) between any two things.
 
-**Alignment.** Everything is on a line with something else. Story columns line up from step heading to person to system. An arrow leaves the middle of a card's edge, or lines up with the card it points to. A line runs from node to node and never passes through another node or through text; labels never cover an arrowhead, a cell or another label. Draw an axis only in the gaps between the parts it joins. Parallel arrows keep even gaps. Labels sit centred on their arrow; on a short arrow, above the line.
+**Alignment.** Everything is on a line with something else. Story columns line up from step heading to person to system. An arrow leaves the middle of a card's edge, or lines up with the card it points to. A line runs from node to node and never passes through another node or through text; labels never cover an arrowhead, a cell or another label. Draw an axis only in the gaps between the parts it joins. Lines that merge (several sources into one card) meet in the gap between the parts, never along a lane's or a band's border. Parallel arrows keep even gaps. Labels sit centred on their arrow; on a short arrow, above the line.
 
 ## Cards at a glance
 

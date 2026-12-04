@@ -13,7 +13,7 @@ The first skill under `ux-process`, run when the operator says "I want to start 
 - Through the Google Drive connector, create a folder named after the project in the operator's Drive, with one subfolder per stage, all at once:
   - **Discovery**: the brief PDF, discovery, the audit, the current site map, profiles, user tasks, as-is journeys and blueprints
   - **Navigation and content**: the card sort (cards, instruction, invitation), the navigation proposal, task priorities, to-be journeys and blueprints, the planned site map, process flows, the content table; together, because the card sort gives the content table its labels and the content table's rows go into the navigation's categories
-  - **Wireframes**: the wireframe template and its notes
+- No Wireframes folder: the wireframes live in their repo (`wireframes`).
 - Claude creates them itself: the connector can usually change only files it made, so a folder made by hand could be read but not written to.
 - Client-facing deliverables are saved here.
 
@@ -59,7 +59,7 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 
 ## Checks
 
-- The folder and its three stage subfolders (Discovery, Navigation and content, Wireframes) exist and were created through the connector.
+- The folder and its two stage subfolders (Discovery, Navigation and content) exist and were created through the connector; there is no Wireframes folder.
 - The project doc exists outside any Project, with the Brief tab first and the Case study tab second.
 - Every brief section is filled or marked [to confirm].
 - The Drive copy of the brief is a PDF and names the version it copies.
@@ -82,6 +82,7 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 - 2026-12-02 · start · The client's example site was poor design, but two things in it mattered: the calendar and the palette. *For each example, write what to take and what not; take nothing else.*
 - 2026-12-03 · start · Links saved in one claude.ai Project were invisible from the other. *Key links go into the brief, the handoff, the Project's instructions and account memory from the start.*
 - 2026-12-03 · start · A project's artifacts were scattered across the Artifacts page. *The start makes a folder named after the project, and every artifact goes in it.*
+- 2026-12-03 · start · The Wireframes folder in Drive muddied where the wireframes live. *Two stage folders only; the wireframes live in their repo.*
 
 ## Changelog
 
@@ -103,4 +104,5 @@ Start the brief's "Key links" list with the project doc and the Drive folder, an
 - 2026-12-03 · Key links: in the brief, the handoff, the Project's instructions and account memory.
 - 2026-12-03 · The project's Artifacts folder for the originals.
 - 2026-12-03 · Brief section 10, Open questions: one list every step adds to.
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · No Wireframes subfolder in Drive · Sandy: wireframes are in the repo.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

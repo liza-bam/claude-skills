@@ -19,9 +19,9 @@ They come in families. Each family is a folder with its skills under `skills/`, 
 | | [product-model](ux/skills/product-model/) | For applications: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. |
 | | [tight-ship](ux/skills/tight-ship/) | Keeps the skills in sync across the Claude account, this repository and each skill's changelog. |
 | | [client-input](ux/skills/client-input/) | Takes in what a client sends after the start, compares it with the brief and the work, and lists gaps, changes, contradictions, questions and decisions; applies only what is ticked. |
-| [Discovery](discovery/) | [discovery](discovery/skills/discovery/) | Leads discovery sized to the case (new product, redesign, new feature, process): runs the case's core skills, and the others only when their condition holds. |
-| | [product-purpose](discovery/skills/product-purpose/) | Collects what the product is and why, in the client's own words, with a source for every line. |
-| | [current-state](discovery/skills/current-state/) | Finds how it works today and where it breaks: tasks walked step by step, tools and data, pain points with sources. |
+| [Discovery](discovery/) | [discovery](discovery/skills/discovery/) | Runs UX discovery: vision and mission, what it does, competitors, the ecosystem, then stakeholder research, interviews and a workshop. |
+| | [product-purpose](discovery/skills/product-purpose/) | Draft, not yet in the account: what the product is and why, in the client's own words. |
+| | [current-state](discovery/skills/current-state/) | Draft, not yet in the account: how it works today and where it breaks. |
 
 The UX family is new and still growing: content table comes next. Its skills use diagram-maker for their pictures, so install both families. The Discovery family follows the UX rules and is still being written.
 

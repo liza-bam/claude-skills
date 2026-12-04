@@ -1,6 +1,6 @@
 ---
 name: product-model
-description: "Builds an application's product model from the profiles, tasks and to-be journeys: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. The step between journeys and wireframes for apps."
+description: Builds an application's product model from the profiles, tasks and to-be journeys: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. The step between journeys and wireframes for apps.
 ---
 
 # Product model

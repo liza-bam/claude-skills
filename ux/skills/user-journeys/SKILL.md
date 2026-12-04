@@ -1,15 +1,15 @@
 ---
 name: user-journeys
-description: "Maps one journey per profile, twice: as-is in discovery (research-based where there is research, assumption-based and marked where there isn't; for a new product, an experience map of the problem) and to-be in design, compiled from the profiles, the prioritized tasks and the as-is journeys; drawn with diagram-maker, each with a service blueprint under it."
+description: Maps one journey per profile, twice: as-is in discovery (research-based where there is research, assumption-based and marked where there isn't; for a new product, an experience map of the problem) and to-be in design, compiled from the profiles, the prioritized tasks and the as-is journeys; drawn with diagram-maker, each with a service blueprint under it.
 ---
 
 # User journeys
 
+Starts the project if there isn't one (see `ux-process`).
+
 A step in `ux-process`, in two places, each usable on its own and skippable:
 - **As-is**, in discovery, after `user-profiles`, with the as-is `service-blueprint` under each journey.
 - **To-be**, in design, after `task-priorities`, compiled from the profiles, the prioritized tasks and the as-is journeys, with the to-be `service-blueprint` under each. Follow the shared rules in `ux-process`.
-
-Starts the project if there isn't one (see `ux-process`).
 
 **In:** the profiles, the user tasks, the audit (when there is one), stakeholder and user research from discovery, the brief. **Out:** one journey map per profile, as-is and to-be, drawn by `diagram-maker` (kind: journey map), live on the project's canvas and a PDF in the stage's folder (Discovery for as-is, Navigation and content for to-be), linked in the brief.
 
@@ -56,5 +56,5 @@ End with the maps, the open questions, and the next step from the stages.
 - 2026-12-02 · As-is journeys in discovery; to-be journeys from the profiles, the prioritized tasks and the as-is journeys; every step skippable.
 - 2026-12-02 · Each journey, as-is and to-be, has a blueprint under it.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
-- 2026-12-04 · Sample journey paragraph, screens under the journey with shared pain point numbers, wireflows from real taps, like-for-like devices · rules used on a seed startup case that never reached the skill.
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Sample journey paragraph, screens under the journey with shared pain point numbers, wireflows from real taps, like-for-like devices.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

@@ -19,6 +19,8 @@ In the built-in browser, before drawing anything:
 - Every language version.
 - Pages that are live but that no link on the site leads to. Before calling one unlinked, check the outside entry points too (booking pages, social bios). Say it plainly: "live, but no link on the site leads to it".
 - Broken links: the button, the page it sits on, and the address it leads to.
+- Crawl from inside the built-in browser: the workspace can't reach outside sites. One script on the open page loads each address and lists its links.
+- Run short checks and say what each one found as you go; never one long silent run.
 
 A planned site starts from the user tasks: every Main task gets a place on the map, and no page exists that no task asks for. The inventory is the page list from the navigation proposal, what each page holds in the order task priorities sets, and the entry points from the to-be blueprints. Make it with the process flows: the map says where things are, the flows how each main task moves through them (information architecture and interaction design, one plane: Jesse James Garrett, *The Elements of User Experience*).
 
@@ -30,7 +32,7 @@ A planned site starts from the user tasks: every Main task gets a place on the m
   - button (as a button) and text link, each with where it leads: the page name, or the outside address marked as another site;
   - embedded calendar or booking, with the service's logo;
   - form, with its fields in one line;
-  - a short note where needed ("6 team profiles, each in a pop-up").
+  - a short note where needed ("6 team profiles, each in a pop-up"), as plain text: only real links are underlined.
 - **What is on every page** (header, footer: contacts, socials, partners, newsletter, legal pages) once, in its own band, not repeated on every card.
 - **Live, but not linked:** a separate lane with those pages, each with its address.
 - **Broken:** the red cross on the button that leads nowhere, with the missing address.
@@ -41,7 +43,7 @@ A planned site starts from the user tasks: every Main task gets a place on the m
 
 ## 3. After drawing
 
-Run `diagram-maker`'s checks and send the PDF. Then, in the reply, list what needs fixing (broken links, unlinked copies and drafts, placeholder pages) and what was substituted. Add the findings to the brief.
+Build the map on the project's canvas from the start, not as files first. Run `diagram-maker`'s checks and send the PDF. Then, in the reply, list what needs fixing (broken links, unlinked copies and drafts, placeholder pages) and what was substituted. Add the findings to the brief.
 
 When Sandy points out a wrong fact on the map, check it and correct it without asking first.
 
@@ -63,10 +65,14 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · planned site · The planned map came out as boxes of section lists, not a site map. *A planned map takes the same form as the current one: home on top, the menu as a tree, one card per page with its rows, buttons and where they lead, outside services with logos, on the same canvas. Low fidelity means fewer details, never another form.*
 - 2026-12-02 · planned site · Leader pages were made up and Who we are, the team and partners had no place. *Derive the planned map from the user tasks; check every Main task has a place before sending.*
 - 2026-12-02 · planned site · Forms and pop-ups were missing from the map. *Map them on a second board.*
+- 2026-12-04 · nonprofit site · Sandy stopped two long checks because nothing came back. *Short checks, reported as you go.*
+- 2026-12-04 · nonprofit site · The map was made as files and the canvas link was needed later. *Build on the canvas from the start.*
+- 2026-12-04 · nonprofit site · A note was drawn as a text link. *Underline only real links.*
 
 ## Changelog
 
 - 2026-12-02 · First version, written while redesigning a nonprofit support site.
 - 2026-12-02 · Checks before handing over, run by a separate reviewer.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Crawl from the built-in browser; short checks reported as you go; canvas from the start; only real links underlined · Lessons from the nonprofit site map.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

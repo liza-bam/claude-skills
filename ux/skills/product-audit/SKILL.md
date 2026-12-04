@@ -49,4 +49,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · First version, written while redesigning a nonprofit support site.
 - 2026-12-02 · Checks before handing over, run by a separate reviewer.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

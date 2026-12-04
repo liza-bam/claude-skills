@@ -1,5 +1,5 @@
 ---
-name: diagram-maker
+name: "diagram-maker"
 description: Draws explanatory diagrams (service blueprints, flows, architecture and system maps, problem-to-decision maps, sequences, before and after) in Sandy Tayts's style, with real pictures instead of boxes, and learns from every correction. Before drawing it always asks first, in a panel in the chat, what the diagram should show and which style and icons to use. Use when someone asks for a diagram, a blueprint, a flow, a chart or an architecture picture.
 ---
 
@@ -49,9 +49,10 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 
 1. Read `style.md`, `building.md`, `lessons.md` and the parts you will use in `components.md` and `kinds.md`.
 2. Say in one or two lines what the diagram will show and its caption.
-3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet) and `board.js`: cards absolutely positioned, arrows declared by their two ends (`building.md`). If the session can make a Claude Design canvas, build there the same way.
+3. Build one HTML board from `template.html` with `board.css` (and the chosen style sheet) and `board.js`: cards absolutely positioned, arrows declared by their two ends (`building.md`). If the session can make a Claude Design canvas, build there the same way. Google Fonts doesn't load in the workspace: get the look's font from npm (`@fontsource/<font>`) and link it with `@font-face`.
 4. Use the pictures as they are: never redraw, recolour or crop them. A real system gets its real logo. If the chosen set has no picture for something, take the closest and say which you used; if nothing is close, ask.
-5. Run `check.py` until it finds nothing, go through the checklist in `building.md`, look at the PNG, then send the PDF from `export.py`. It also writes the PPTX, SVG and PNG: send those only when asked.
+5. A link is drawn as a link and a button as a button: never a link shaped like a button. No arrow next to a link or a button, inside or beside it.
+6. Run `check.py` until it finds nothing, go through the checklist in `building.md`, look at the PNG, then send the PDF from `export.py`. It also writes the PPTX, SVG and PNG: send those only when asked. The PNG is at most 3000 px on its longer side (this replaces the 8000 px in `building.md`).
 
 ## 5. Correct
 
@@ -75,3 +76,9 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 - The caption, a figure title and the text never repeat each other. If the page has a figure title, export without the caption.
 - Titles and captions are plain and descriptive, never a slogan or wordplay.
 - In a set or a gallery, every board gets a title on top: the kind in bold, the topic after a dot ("Funnel · From free trial to paying"). The caption under the board still says what is drawn. A single diagram on a page keeps the caption only.
+
+## Changelog
+
+- 2026-12-04 · PNG at most 3000 px on its longer side · 8000 px was far too large.
+- 2026-12-04 · Links drawn as links, buttons as buttons, no arrows next to either · Sandy's standing rule, not yet in the skill.
+- 2026-12-04 · Fonts from @fontsource on npm · Google Fonts doesn't load in the workspace, so the board fell back to another font.

@@ -33,3 +33,7 @@ The 53 corrections made from 2026-11-28 to 2026-12-01, and the rules from drawin
 - 2026-12-02 · flow · A process with stages gets a stage heading in the free column beside the stage's first step (DISCOVERY, DESIGN), with one line of what the stage is. *The reader sees where one stage ends and the next begins.*
 - 2026-12-02 · flow · Two steps that each make a diagram (journeys, then blueprints) were drawn side by side with one arrow to the maker. *They follow each other, stacked in the flow, and each gets its own arrow to the tool that draws it.*
 - 2026-12-03 · all · A Claude Design artboard is at most 8000 px tall; a taller board is cut off at the bottom. Keep board and caption within 8000 (put the legend in an empty corner, or tighten rows). *The skill set board grew to 8350 px and its legend was cut.*
+- 2026-12-04 · all · "Text AS LARGE AS POSSIBLE, so it doesn't get too small in the cases"; no exact number. *A fixed 1/100 of the width made boards unreadable once shrunk into a case page; size for the final width instead.*
+- 2026-12-04 · swimlane · "Dense", "work on max density", no exact numbers. *A nine-column onboarding left 18 px gaps and wrapped every card; stacking two steps and dropping the label column fixed it.*
+- 2026-12-04 · architecture · Merging data lines ran along the backend band's dashed border: "ugly". *Merge in the gap, outside the band.*
+- 2026-12-04 · flow · Hand-drawn wireflow arrows crossed their own labels; `check.py` checked only `board.js` arrows. *check.py now checks every line against every text.*

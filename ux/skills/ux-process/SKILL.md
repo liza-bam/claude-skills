@@ -21,7 +21,7 @@ Say the steps in one line.
 
 | Stage | Steps, in order |
 |---|---|
-| Discovery, every project | discovery, sized to the case it picks (new product, redesign, new feature, process); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
+| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
 | Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes, from the content table, the task priorities and the brief's design preferences |
 
 Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.
@@ -60,6 +60,7 @@ Why this order: objects, relationships, calls to action and attributes before sc
 - **Instructions are literal.** Do exactly what Sandy says, the first time: no substitute for what she named (a picture or a link for the thing itself), no shortcut, no question when the instruction is already clear, nothing stopped halfway and called done.
 - **Decisions rest on references.** Before deciding what a method is, where a step goes or what it holds, look it up (Nielsen Norman Group, government service manuals, the method's own sources) and cite it in the reply; never decide from memory.
 - **A question is not a yes.** When Sandy asks ("yeah?", "WDYT?", "it is what it is"), answer it and wait; change nothing until she says to.
+- **Ask where before searching again.** When Sandy says she saw something Claude can't find (a link, a page, a file), ask where she saw it before checking again.
 - **Think the whole chain through before changing one step**, then give the simplest version: what changes in each step it touches, in a few lines.
 - **A skill change reaches the current project at once,** unless Sandy says to leave the project as it is. When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
@@ -99,7 +100,7 @@ Every step ends with a review before Sandy sees its output.
 
 ## 4. Project files
 
-Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Two places: the **project doc** (Claude Doc, the operator's alone: Brief and Case study tabs) and the project's **Google Drive folder** (client-facing deliverables and the brief PDF), with a subfolder per stage: Discovery, Navigation and content, Wireframes. Each deliverable goes into its stage's folder the moment it's made. The brief lists every file and link below.
+Every step reads its input from files and writes its output to files, so any step can be rerun alone or picked up in a new chat. Two places: the **project doc** (Claude Doc, the operator's alone: Brief and Case study tabs) and the project's **Google Drive folder** (client-facing deliverables and the brief PDF), with a subfolder per stage: Discovery, and Navigation and content. No Wireframes folder: the wireframes live in their repo. Each deliverable goes into its stage's folder the moment it's made. The brief lists every file and link below.
 
 | File | Written by | Read by |
 |---|---|---|
@@ -122,7 +123,7 @@ Every step reads its input from files and writes its output to files, so any ste
 ### Originals and copies: Claude and Drive in sync
 
 - **One original per deliverable**, edited only there. Originals made in Claude (docs, sheets, canvases, design systems) live in the project's folder on the Artifacts page, named after the project; each goes in the moment it's made. The wireframes' original is their repo.
-- **Drive holds copies**, in the stage subfolders: a PDF of each Claude original (nobody edits it; the client can comment). Wireframes get a one-line Google Doc with the repo and deployment links. A file the client writes into (content they owe us) is a Google Doc or Sheet in Drive, and that file is the original.
+- **Drive holds copies**, in the stage subfolders: a PDF of each Claude original (nobody edits it; the client can comment). Wireframes get no Drive copy: they live in their repo, and the repo and deployment are key links. A file the client writes into (content they owe us) is a Google Doc or Sheet in Drive, and that file is the original.
 - **The brief's files table is the sync table:** Deliverable · Step · Original · Drive copy · Sync (Claude to Drive, Drive only, Link only, Outside tool, Dropped) · Last copied (the original's version and date).
 - **Copy in place.** Make copies through the Drive connector (it can change only files it made) and replace a copy's content in the same file, so its link never changes. If Drive refuses, make a new file and change the row.
 - **Sync check**, at the end of every step and when the operator says "sync": for each row, compare the original's version now with Last copied, and list what is missing, stale or unknown. Before replacing a copy, collect its open comments as client input (`client-input`); a copy with comments not yet carried back is never overwritten.
@@ -180,8 +181,11 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · all · A step that didn't fit the project had no way out. *Every step and every part can be skipped; say what the later steps lose; never invent the missing input.*
 - 2026-12-02 · all · The to-be journey was hidden inside the to-be blueprint. *Journeys come twice, as-is and to-be, each its own step with a blueprint under it.*
 - 2026-12-03 · all · The wireframes links were "saved everywhere" but missing from the Project where they would be asked for: each Project has its own handoff and memory. *Key links go into the brief, the handoff, the Project's instructions and account memory; say exactly where a link could not be saved.*
-- 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
 - 2026-12-04 · all · Applications don't fit a page-based recipe: their screens are views of objects that change with role and state. *Ask website or application at the start; applications run the model-based recipe (section 2a).*
+- 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
+- 2026-12-04 · all · Sandy said she saw links Claude couldn't find; several long checks ran before anyone asked where. *Ask where she saw it first.*
+- 2026-12-03 · all · A link went into the brief's table by counting rows and landed in the wrong row. *Find a table row by its id or its text, never by counting; read the change back.*
+- 2026-12-03 · all · A Wireframes folder in Drive muddied where the wireframes live. *Wireframes live in their repo only; Drive holds the documents.*
 
 ## Changelog
 
@@ -191,8 +195,10 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-02 · Rules: lean by default, one way per action. Card sorts replace the participants list in project files.
 - 2026-12-03 · Key links in four places (brief, handoff, Project instructions, account memory); one claude.ai Project per client project.
 - 2026-12-03 · Originals and copies: the project's Artifacts folder, PDF copies in Drive replaced in place, the sync table and the sync check.
-- 2026-12-03 · Discovery is its own skill, sized to the case.
 - 2026-12-03 · One open-questions list, in the brief: every step adds to it; sent after the operator's yes; answered through client-input.
 - 2026-12-03 · Every skill starts the project when there isn't one; only client-input needs one already started.
 - 2026-12-04 · Application recipe: website-or-application question at the start; model-based stages (product model, navigation from the model with a tree test, story map, wireframes, wireflows, coverage check, ship); application files.
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Added the rule "Ask where before searching again" and its log line · Long checks ran before asking where Sandy saw the links.
+- 2026-12-04 · No Wireframes folder or Drive copy; two log lines (rows by id, wireframes in the repo) · Sandy: wireframes are in the repo, no unlinked copies.
+- 2026-12-04 · Rule: ask where before searching again · Sandy said she saw links Claude couldn't find.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

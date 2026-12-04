@@ -133,4 +133,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · Team sort in FigJam, user sort through a card-sorting tool link, simulated sorters; cards from the profiles' main tasks, about 20 at most; no participants list or emails.
 - 2026-12-02 · One-question start form; research panel from the user sort, kept by the client.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
-- 2026-12-04 · Changelog moved into the skill as its last section, from CHANGELOG.md · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.

@@ -11,6 +11,7 @@ Diagrams differ. "A bad update · 2026" is a swimlane story; other questions nee
 - People cards in the People lane, system and agent cards in the System lane, under the moment they act.
 - Blue arrows cross the message band; black arrows stay inside the System lane.
 - Notification icons where something breaks, someone is told, a human must act, or it is done.
+- Maximum density, for every swimlane: no empty columns; a column only as wide as its cards and labels; steps that don't depend on each other share a column; a lane takes a second row before the board gets wider; a decision column is wider and its diamond narrower, so the arrow labels fit; lane titles sit at the top of their lane, not in a column of their own.
 
 ## Flow (process with choices)
 
