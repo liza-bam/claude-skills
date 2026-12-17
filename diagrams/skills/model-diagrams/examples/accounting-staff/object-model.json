@@ -1,0 +1,955 @@
+{
+ "kind": "obj",
+ "title": "Object model \u00b7 accounting staff work",
+ "cardWidth": 860,
+ "caption": "Object model of accounting staff work: the things people work with, what they hold, who acts on each, and how they relate. From a concept prototype and its rebuild.",
+ "legendNote": "Feed items, Actions and Pings are also about one line, bill, invoice or entry. Those links are not drawn.",
+ "labelNote": "Words on a line: the upper object, then what it does to the lower one (\"Account has Bank lines\")",
+ "newLabel": "To add: not in the prototype yet",
+ "oldLabel": "In the prototype today",
+ "areaNote": "Grey areas: objects of one part of the work",
+ "types": [
+  {
+   "id": "setup",
+   "label": "Setup data: what the other records refer to",
+   "fill": "#e2f0e5"
+  },
+  {
+   "id": "money",
+   "label": "Transactions: money moving in the books",
+   "fill": "#fbeed6"
+  },
+  {
+   "id": "work",
+   "label": "Work items: what people and the agent act on",
+   "fill": "#ece8f8"
+  }
+ ],
+ "areas": [
+  {
+   "id": "base",
+   "title": "Companies and users"
+  },
+  {
+   "id": "bank",
+   "title": "Bank and reconciliation"
+  },
+  {
+   "id": "bills",
+   "title": "Bills: what the company owes"
+  },
+  {
+   "id": "invoices",
+   "title": "Invoices: who owes the company"
+  },
+  {
+   "id": "ic",
+   "title": "Intercompany"
+  },
+  {
+   "id": "work",
+   "title": "Work and the agent"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "company",
+   "name": "Company",
+   "desc": "One business in the group, with its own books",
+   "type": "setup",
+   "area": "base",
+   "attrs": [
+    [
+     "name, parent company, logo",
+     false
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "picks a company: every screen narrows to it",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "person",
+   "name": "User",
+   "desc": "Someone who signs in: accounting staff, finance lead, project manager, outside accountant",
+   "type": "setup",
+   "area": "base",
+   "attrs": [
+    [
+     "name",
+     true
+    ],
+    [
+     "role",
+     false
+    ],
+    [
+     "companies they can see",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Primary admin",
+     "invites people, sets what they see",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "account",
+   "name": "Account",
+   "desc": "A line in the chart of accounts: a bank account, a card, income or an expense",
+   "type": "setup",
+   "area": "bank",
+   "attrs": [
+    [
+     "name and number",
+     false
+    ],
+    [
+     "statement and book balance",
+     false
+    ],
+    [
+     "type",
+     true
+    ],
+    [
+     "bank balance, lines to review",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Primary admin",
+     "edits the shared chart of accounts",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "name": "Customer or vendor",
+   "desc": "A business the company buys from or sells to",
+   "type": "setup",
+   "area": "base",
+   "attrs": [
+    [
+     "name",
+     false
+    ],
+    [
+     "pays late on average",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "sets one on a bank line",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "dimension",
+   "name": "Dimension value",
+   "desc": "A reporting tag on a record: a department or a project",
+   "type": "setup",
+   "area": "base",
+   "attrs": [
+    [
+     "dimension and value",
+     false
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting AI",
+     "suggests a value from the purchase order",
+     false
+    ],
+    [
+     "Accounting AI",
+     "finds items missing a dimension",
+     true
+    ],
+    [
+     "Accounting staff",
+     "confirms suggested values",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "rule",
+   "name": "Bank rule",
+   "desc": "A saved rule that categorises matching bank lines",
+   "type": "setup",
+   "area": "bank",
+   "attrs": [
+    [
+     "when the description has",
+     false
+    ],
+    [
+     "category, dimension, companies",
+     false
+    ],
+    [
+     "priority",
+     true
+    ],
+    [
+     "posts on its own: on or off",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "makes a rule",
+     false
+    ],
+    [
+     "Accounting AI",
+     "finds the lines it applies to",
+     false
+    ],
+    [
+     "Accounting staff",
+     "orders rules, turns posting on its own on or off",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "line",
+   "name": "Bank line",
+   "desc": "One transaction from the bank or a connected app",
+   "type": "money",
+   "area": "bank",
+   "attrs": [
+    [
+     "date, description, amount",
+     false
+    ],
+    [
+     "category and dimension",
+     false
+    ],
+    [
+     "status: for review, posted, excluded",
+     false
+    ],
+    [
+     "flag, confidence and reason",
+     false
+    ],
+    [
+     "source: bank, Shopify, Stripe, Procore",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "posts the line",
+     false
+    ],
+    [
+     "Accounting AI",
+     "suggests category and dimension, with the reason",
+     false
+    ],
+    [
+     "Accounting staff",
+     "matches, splits, excludes, attaches a file",
+     true
+    ],
+    [
+     "Accounting AI",
+     "shows past lines like this one",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "receipt",
+   "name": "Receipt",
+   "desc": "A file that backs up a purchase, matched to a bank line",
+   "type": "money",
+   "area": "bank",
+   "attrs": [
+    [
+     "file, date, vendor, amount",
+     true
+    ],
+    [
+     "status: for review, reviewed",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "forwards or uploads, matches to a line",
+     true
+    ],
+    [
+     "Accounting AI",
+     "asks for a missing receipt",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "recon",
+   "name": "Reconciliation",
+   "desc": "The monthly check that an account's books match the bank statement",
+   "type": "money",
+   "area": "bank",
+   "attrs": [
+    [
+     "month",
+     false
+    ],
+    [
+     "statement and book balance, difference",
+     false
+    ],
+    [
+     "status: ready, waiting for the statement",
+     false
+    ],
+    [
+     "statement file",
+     true
+    ],
+    [
+     "beginning and ending balance",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "reconciles, matches, locks the month",
+     false
+    ],
+    [
+     "Accounting staff",
+     "asks the bank for the statement",
+     false
+    ],
+    [
+     "Accounting AI",
+     "matches the lines",
+     false
+    ],
+    [
+     "Accounting staff",
+     "marks lines cleared, uploads the statement, sees past ones",
+     true
+    ],
+    [
+     "Accounting AI",
+     "reads the uploaded statement",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "bill",
+   "name": "Bill",
+   "desc": "A vendor's request to be paid",
+   "type": "money",
+   "area": "bills",
+   "attrs": [
+    [
+     "due date and amount",
+     false
+    ],
+    [
+     "waiting on",
+     false
+    ],
+    [
+     "came in by email",
+     false
+    ],
+    [
+     "bill number",
+     true
+    ],
+    [
+     "allocation across companies",
+     true
+    ],
+    [
+     "repeats",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "approves or rejects",
+     false
+    ],
+    [
+     "Accounting AI",
+     "reads the bill from the email",
+     false
+    ],
+    [
+     "Script",
+     "reminds whoever it waits on",
+     false
+    ],
+    [
+     "Accounting staff",
+     "allocates it, sets it to repeat",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "billpay",
+   "name": "Bill payment",
+   "desc": "Money paid out against a bill",
+   "type": "money",
+   "area": "bills",
+   "attrs": [
+    [
+     "method: ACH or check",
+     true
+    ],
+    [
+     "date and speed: standard or instant",
+     true
+    ],
+    [
+     "status: scheduled, in transit, paid, cancelled",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "pays approved bills",
+     false
+    ],
+    [
+     "Accounting staff",
+     "chooses account, method, date, speed; cancels",
+     true
+    ],
+    [
+     "Finance lead",
+     "releases the payment",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "invoice",
+   "name": "Invoice",
+   "desc": "The company's request to a customer to be paid",
+   "type": "money",
+   "area": "invoices",
+   "attrs": [
+    [
+     "number, terms and due date",
+     false
+    ],
+    [
+     "lines and total",
+     false
+    ],
+    [
+     "status: overdue, open, draft, paid",
+     false
+    ],
+    [
+     "opened by the customer",
+     false
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "creates, sends, sends a reminder",
+     false
+    ],
+    [
+     "Payments AI",
+     "drafts reminders and progress bills",
+     false
+    ],
+    [
+     "Project manager",
+     "gives the progress for a progress bill",
+     false
+    ],
+    [
+     "Accounting staff",
+     "previews, autofills from a file or photo",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "payment",
+   "name": "Payment received",
+   "desc": "Money in from a customer against an invoice",
+   "type": "money",
+   "area": "invoices",
+   "attrs": [
+    [
+     "date, amount, method",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting AI",
+     "matches a deposit to invoices",
+     false
+    ],
+    [
+     "Accounting staff",
+     "records a payment",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "entry",
+   "name": "Intercompany entry",
+   "desc": "Money or cost moved between companies in the group",
+   "type": "money",
+   "area": "ic",
+   "attrs": [
+    [
+     "type: allocation, transfer, journal entry, linked invoice and bill",
+     false
+    ],
+    [
+     "date and amount",
+     false
+    ],
+    [
+     "shares by company",
+     false
+    ],
+    [
+     "mismatch and who it went to",
+     false
+    ],
+    [
+     "journal lines: company, account, debit, credit",
+     true
+    ],
+    [
+     "reference number",
+     true
+    ],
+    [
+     "status: draft, needs review, posted, error",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "creates, approves",
+     false
+    ],
+    [
+     "Accounting AI",
+     "proposes last quarter's split",
+     false
+    ],
+    [
+     "Script",
+     "sends a mismatch to the outside accountant",
+     false
+    ],
+    [
+     "Accounting staff",
+     "changes the split, writes journal lines, fixes an entry that failed to post",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "mapping",
+   "name": "Account mapping",
+   "desc": "Which accounts record what one company owes another",
+   "type": "setup",
+   "area": "ic",
+   "attrs": [
+    [
+     "from and to company",
+     true
+    ],
+    [
+     "due to and due from account",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Lead accountant",
+     "sets the mapping",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "feed",
+   "name": "Feed item",
+   "desc": "Something the agent prepared or did, in the feed",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "about: any line, bill, invoice or entry",
+     false
+    ],
+    [
+     "flag, confidence and note",
+     false
+    ],
+    [
+     "list: ready for review, done automatically",
+     false
+    ],
+    [
+     "agent",
+     true
+    ],
+    [
+     "snoozed until",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "reviews",
+     false
+    ],
+    [
+     "Accounting staff",
+     "snoozes, dismisses",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "action",
+   "name": "Action",
+   "desc": "A to-do card in the Actions column",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "title and button",
+     false
+    ],
+    [
+     "priority: urgent, soon, later",
+     false
+    ],
+    [
+     "company and when",
+     false
+    ],
+    [
+     "about: any record",
+     false
+    ],
+    [
+     "assigned to",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "does it from the card, filters by urgency",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "ping",
+   "name": "Ping",
+   "desc": "A notification",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "text",
+     false
+    ],
+    [
+     "about: any record",
+     false
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "opens one, clears all",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "message",
+   "name": "Agent message",
+   "desc": "One message in the chat with the agent",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "from: the agent or you",
+     false
+    ],
+    [
+     "screen and text",
+     false
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "asks, or asks from search",
+     false
+    ],
+    [
+     "Agent",
+     "answers",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "report",
+   "name": "Report",
+   "desc": "A report a person runs",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "name and group",
+     true
+    ],
+    [
+     "companies and period",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Accounting staff",
+     "runs a report",
+     true
+    ],
+    [
+     "Finance lead, outside accountant",
+     "run consolidated reports",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "bookmark",
+   "name": "Bookmark",
+   "desc": "A page saved to come back to",
+   "type": "work",
+   "area": "work",
+   "attrs": [
+    [
+     "page and order",
+     true
+    ]
+   ],
+   "actions": [
+    [
+     "Everyone",
+     "bookmarks a page, reorders bookmarks",
+     true
+    ]
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "parent": "company",
+   "child": "account",
+   "label": "has",
+   "many": "many"
+  },
+  {
+   "parent": "account",
+   "child": "line",
+   "label": "has",
+   "many": "many"
+  },
+  {
+   "parent": "account",
+   "child": "recon",
+   "label": "is reconciled in",
+   "many": "many"
+  },
+  {
+   "parent": "recon",
+   "child": "line",
+   "label": "clears",
+   "many": "many"
+  },
+  {
+   "parent": "rule",
+   "child": "line",
+   "label": "posts",
+   "many": "many"
+  },
+  {
+   "parent": "dimension",
+   "child": "line",
+   "label": "tags",
+   "many": "many"
+  },
+  {
+   "parent": "contact",
+   "child": "line",
+   "label": "appears on",
+   "many": "many"
+  },
+  {
+   "parent": "line",
+   "child": "receipt",
+   "label": "has",
+   "many": "one"
+  },
+  {
+   "parent": "contact",
+   "child": "bill",
+   "label": "sends",
+   "many": "many"
+  },
+  {
+   "parent": "contact",
+   "child": "invoice",
+   "label": "gets",
+   "many": "many"
+  },
+  {
+   "parent": "person",
+   "child": "bill",
+   "label": "approves",
+   "many": "many"
+  },
+  {
+   "parent": "bill",
+   "child": "billpay",
+   "label": "is paid by",
+   "many": "many"
+  },
+  {
+   "parent": "account",
+   "child": "billpay",
+   "label": "pays",
+   "many": "many"
+  },
+  {
+   "parent": "line",
+   "child": "billpay",
+   "label": "shows",
+   "many": "one"
+  },
+  {
+   "parent": "invoice",
+   "child": "payment",
+   "label": "is paid by",
+   "many": "many"
+  },
+  {
+   "parent": "line",
+   "child": "payment",
+   "label": "shows",
+   "many": "one"
+  },
+  {
+   "parent": "bill",
+   "child": "invoice",
+   "label": "is linked to",
+   "many": "one"
+  },
+  {
+   "parent": "account",
+   "child": "entry",
+   "label": "is posted in",
+   "many": "many"
+  },
+  {
+   "parent": "dimension",
+   "child": "entry",
+   "label": "tags",
+   "many": "many"
+  },
+  {
+   "parent": "account",
+   "child": "mapping",
+   "label": "is mapped in",
+   "many": "many"
+  },
+  {
+   "parent": "person",
+   "child": "action",
+   "label": "is assigned",
+   "many": "many"
+  },
+  {
+   "parent": "person",
+   "child": "bookmark",
+   "label": "keeps",
+   "many": "many"
+  },
+  {
+   "parent": "person",
+   "child": "ping",
+   "label": "gets",
+   "many": "many"
+  },
+  {
+   "parent": "person",
+   "child": "message",
+   "label": "writes",
+   "many": "many"
+  },
+  {
+   "parent": "company",
+   "child": "report",
+   "label": "is covered by",
+   "many": "many",
+   "labelOnTop": true
+  },
+  {
+   "parent": "company",
+   "child": "feed",
+   "label": "has",
+   "many": "many",
+   "labelOnTop": true
+  }
+ ]
+}

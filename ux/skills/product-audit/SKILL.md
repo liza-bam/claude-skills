@@ -1,6 +1,6 @@
 ---
 name: product-audit
-description: Collects what already exists in a product (site, app or client materials): map of pages, all text word for word in every language, forms, embedded services, broken links, analytics and the client brief.
+description: "Collects what already exists in a product (site, app or client materials): map of pages, all text word for word in every language, forms, embedded services, broken links, analytics and the client brief."
 ---
 
 # Product audit

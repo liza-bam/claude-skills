@@ -1,6 +1,6 @@
 ---
 name: start-design-project
-description: Starts a UX design project: makes the project's Google Drive folder with a Discovery subfolder, writes the brief and starts the case study in one Claude Doc, and copies the brief into Drive. The first skill under the UX umbrella.
+description: "Starts a UX design project: makes the project's Google Drive folder with a Discovery subfolder, writes the brief and starts the case study in one Claude Doc, and copies the brief into Drive. The first skill under the UX umbrella."
 ---
 
 # Start a design project

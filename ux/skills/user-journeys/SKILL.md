@@ -1,6 +1,6 @@
 ---
 name: user-journeys
-description: Maps one journey per profile, twice: as-is in discovery (research-based where there is research, assumption-based and marked where there isn't; for a new product, an experience map of the problem) and to-be in design, compiled from the profiles, the prioritized tasks and the as-is journeys; drawn with diagram-maker, each with a service blueprint under it.
+description: "Maps one journey per profile, twice: as-is in discovery (research-based where there is research, assumption-based and marked where there isn't; for a new product, an experience map of the problem) and to-be in design, compiled from the profiles, the prioritized tasks and the as-is journeys; drawn with diagram-maker, each with a service blueprint under it."
 ---
 
 # User journeys

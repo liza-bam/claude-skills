@@ -1,0 +1,41 @@
+/* The page around the app. Its colours and type are these variables; theme.css gives them the design system's values. */
+:root{--p-page:#fff;--p-ground:#f1f3f5;--p-ink:#1d2329;--p-dim:#5b656e;--p-line:#1d2329;--p-main:#1d2329;--p-arrow:#1c6fb5;--p-mark:#f2b705;--p-round:12px;--p-text:system-ui,sans-serif;--p-head:system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid-template-columns:190px minmax(0,1fr) 400px;background:var(--p-ground);color:var(--p-ink);font:500 16px/22px var(--p-text);overflow:hidden}
+button{font:inherit;cursor:pointer}
+.menu{background:var(--p-page);border-right:2px solid var(--p-line);padding:20px 12px;display:flex;flex-direction:column;gap:20px}
+.menu h1{display:grid;gap:8px;margin:0 8px;font:700 26px/30px var(--p-head)}
+#nav{display:grid;gap:6px}
+#nav button{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 12px;border:0;border-radius:var(--p-round);background:none;color:var(--p-ink);text-align:left;font-weight:700}
+#nav button[aria-current=true]{background:var(--p-main);color:#fff}#nav span:empty{display:none}
+#map{min-width:0;overflow:auto;padding:16px;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px}
+.frame{flex:none;overflow:hidden;border-radius:var(--p-round);background:var(--p-page)}
+.b{position:relative;width:1920px;transform-origin:0 0}
+.b>*{position:absolute}.b>svg{left:0;top:0;width:1920px;height:100%;pointer-events:none}
+.ttl{left:48px;top:32px;margin:0;font:700 54px/60px var(--p-head)}
+.b>.name{text-align:center;font:700 27px/38px var(--p-text);white-space:nowrap}
+.lab{text-align:center;font:700 28px/32px var(--p-text);color:var(--p-arrow);text-wrap:balance}.lab.time{color:var(--p-ink)}
+.grp{border-radius:32px;background:var(--p-ground)}.grp b{display:block;padding:12px 10px;text-align:center;font:700 29px/40px var(--p-text);white-space:nowrap}
+.b>svg path{fill:none;stroke:var(--p-arrow);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.b>svg circle{fill:var(--p-arrow)}
+.b>svg path.time{stroke:var(--p-ink);stroke-dasharray:2 12}.b>svg path.tip{stroke-dasharray:none}.b>svg circle.time{fill:var(--p-ink)}
+.slot>div{width:390px;transform-origin:0 0}.slot *{animation:none!important;transition:none!important}
+.node{border:0;padding:0;background:none}.node:hover{box-shadow:0 0 0 8px var(--p-arrow)}.node.on{box-shadow:0 0 0 14px var(--p-mark)}
+.all #map{grid-column:2/-1}.all .play{display:none}
+.play{background:var(--p-page);padding:14px 16px;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:0}
+.say{width:100%;max-width:390px;min-height:70px}.say b{display:block;font:700 19px/25px var(--p-head)}
+.fit{flex:1;min-height:0;width:100%;display:grid;place-items:center;overflow:hidden}
+#phone{width:390px;height:800px;flex:none}
+.bar{display:flex;gap:8px}
+.bar button{min-height:44px;padding:0 18px;border:2px solid var(--p-line);border-radius:var(--p-round);background:var(--p-page);color:var(--p-ink);font-weight:700}
+.bar .go,.bar [aria-pressed=true]{background:var(--p-main);border-color:var(--p-main);color:#fff}
+.bar button:disabled{color:var(--p-dim);border-color:var(--p-dim);cursor:default}
+/* the phone: 390 x 800. .push and .keys go to the bottom */
+.scr{position:relative;width:390px;height:800px;padding:26px 18px 22px;border:5px solid var(--p-line);border-radius:54px;background:var(--p-page);color:var(--p-ink);display:flex;flex-direction:column;gap:14px;overflow:hidden;font:500 17px/24px var(--p-text)}
+.scr h2,.scr p{margin:0}.scr .push,.scr .keys{margin-top:auto}.scr .keys{display:grid;gap:10px}
+.sizing *{transition:none!important}
+.ring{animation:shake .5s 4}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media(max-width:900px),(max-width:1200px) and (orientation:portrait){.menu{padding:10px 12px;gap:8px;border-right:0;border-bottom:2px solid var(--p-line)}.menu h1{display:flex;align-items:center;font-size:24px}#nav{grid-auto-flow:column;grid-auto-columns:1fr}#nav button{justify-content:center;min-height:44px;padding:4px}}
+/* a side panel: the flow on top, the phone under it, its text and keys beside the phone */
+@media(min-width:601px) and (max-width:900px),(min-width:601px) and (max-width:1200px) and (orientation:portrait){body{grid-template:auto auto minmax(0,1fr)/minmax(0,1fr)}.menu{flex-direction:row;align-items:center}.menu h1{white-space:nowrap}#nav{flex:1}#map{padding:12px 16px;overflow:visible}.play{display:grid;grid-template:minmax(0,1fr) auto auto minmax(0,1fr)/minmax(0,1fr) 250px;gap:14px 24px}.fit{grid-row:1/-1;grid-column:1;height:100%;justify-items:end}.say{grid-row:2;grid-column:2;min-height:96px}.bar{grid-row:3;grid-column:2;flex-wrap:wrap}.all{grid-template-rows:auto minmax(0,1fr)}.all #map{grid-column:1;overflow:auto}}
+@media(max-width:600px){body{display:flex;flex-direction:column;height:auto;overflow:auto}#nav button{flex-direction:column;gap:4px;text-align:center}.play{order:2}#map{order:3;overflow:visible}.fit{overflow:visible}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

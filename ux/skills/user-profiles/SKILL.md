@@ -23,7 +23,7 @@ A step in `ux-process`; usable on its own. Follow the shared rules in `ux-proces
    - what the product offers them today (a table where there are several services).
    Then one table: what each profile needs on each page. Then sources. No invented values: an amount or a count not in a source is left out or marked [to confirm].
 5. **User tasks doc**, derived from the profiles: for each profile, what this person comes to do, one short line each in the product's own words (book a call, join a group, donate), the main ones marked **Main**. Each task names the line of its profile it comes from; nothing is invented. It is short on purpose: every design step takes its tasks from it as written, and the card sort takes its cards from the Main tasks, so each must be something a person looks for, not a page name.
-6. **Profiles board** with `diagram-maker`: the profiles side by side, the same rows for each (main tasks first, then who, numbers, path from arrival to action with its choices as diamonds, page must answer, stops them, makes them act, offered today), a legend and the sources in the caption. Use the diagram style saved in the brief.
+6. **Profiles board** with `diagram-maker`, only after Sandy has approved the profiles doc, and drawn from its approved text alone: the profiles side by side, the same rows for each (main tasks first, then who, numbers, path from arrival to action with its choices as diamonds, page must answer, stops them, makes them act, offered today), a legend and the sources in the caption. Use the diagram style saved in the brief.
 
 End with the two docs and the board, the open questions, and the next step from the stages.
 
@@ -42,6 +42,7 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · all · The card sort needs cards, and the profiles had questions and needs but no task list. *Each profile's tasks are derived into a tasks list, main ones marked; the main ones become the cards.*
 - 2026-12-02 · all · Tasks sat sixth in the profile. *Tasks come first wherever they appear (the board's first row): they are what the next steps look for.*
 - 2026-12-02 · all · Tasks were a section inside the profile. *They are their own deliverable, derived from the profiles: research stays readable, and design has one clean list.*
+- 2026-12-04 · application · The board was drawn and patched while the profiles content was still unapproved: "the content of these profile board was not approved". *Approve the profiles doc first; the board takes only its approved text.*
 
 ## Changelog
 
@@ -49,3 +50,4 @@ Run with the shared checks in `ux-process`:
 - 2026-12-02 · Checks before handing over, run by a separate reviewer.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).
 - 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Board only after the profiles doc is approved · a board was built on unapproved content and rejected.

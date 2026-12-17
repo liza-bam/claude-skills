@@ -1,6 +1,6 @@
 ---
 name: site-map
-description: Draws a site map with diagram-maker: every page of a current site (crawled to the last level) or of a planned one, what is on each page, where every button leads, outside services, unlinked pages and broken links.
+description: "Draws a site map with diagram-maker: every page of a current site (crawled to the last level) or of a planned one, what is on each page, where every button leads, outside services, unlinked pages and broken links."
 ---
 
 # Site map

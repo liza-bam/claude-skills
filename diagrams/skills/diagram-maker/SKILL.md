@@ -41,6 +41,8 @@ Link `board.css`, then the look's style sheet. Get each icon with `python3 icons
 
 Pick the kind from the question the reader has (`kinds.md`, Choosing); colour comes last.
 
+- A data model or an object model: use the `model-diagrams` skill, which draws both by hand on this skill's board files and checks.
+
 - Research the kind first: look up its conventions and best practices and note what defines it (a decision tree uses squares for choices, circles for chance, triangles for results). `kinds.md` has the rules for each kind drawn so far.
 - Pick an example that can be drawn well. If the subject needs a picture the icon sets can't give (a smart lock, a machine), choose a subject made of simple, recognisable shapes. Never ship a drawing that doesn't read.
 - If the kind has no reference example in `lessons.md`, say so: this is the first of its kind.
@@ -82,3 +84,4 @@ Pick the kind from the question the reader has (`kinds.md`, Choosing); colour co
 - 2026-12-04 · PNG at most 3000 px on its longer side · 8000 px was far too large.
 - 2026-12-04 · Links drawn as links, buttons as buttons, no arrows next to either · Sandy's standing rule, not yet in the skill.
 - 2026-12-04 · Fonts from @fontsource on npm · Google Fonts doesn't load in the workspace, so the board fell back to another font.
+- 2026-12-05 · Data and object models go to `model-diagrams` · Sandy wanted the hand-placed, area-grouped model boards in a separate skill.

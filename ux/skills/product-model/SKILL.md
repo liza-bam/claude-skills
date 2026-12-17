@@ -1,6 +1,6 @@
 ---
 name: product-model
-description: Builds an application's product model from the profiles, tasks and to-be journeys: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. The step between journeys and wireframes for apps.
+description: "Builds an application's product model from the profiles, tasks and to-be journeys: objects, relationships, actions by role, ranked attributes, screen templates and flows, in one JSON file with a check script and a board. The step between journeys and wireframes for apps."
 ---
 
 # Product model
@@ -78,7 +78,8 @@ Done when the script reports nothing.
 
 ## 9. Draw the board
 
-- Call `diagram-maker` with the finished model: the object map (each object with its ranked attributes, nested objects and actions), the relationship matrix and the role × action matrix, on one artboard of the project's diagrams canvas.
+- Draw the object map with `model-diagrams` (an object model: each object with its ranked attributes and actions by role, relationships as labelled lines), and a data model beside it when the fields are known.
+- Call `diagram-maker` for the relationship matrix and the role × action matrix, on the same diagrams canvas.
 - Every item marked `assumption` is shown as one; `questions` is listed beside the board.
 
 Done when the board is on the canvas and its PDF is in Drive.
@@ -132,3 +133,4 @@ Every role, object, attribute, relationship and action has a `source` (the profi
 ## Changelog
 
 - 2026-12-04 · First version, the step between journeys and wireframes for applications · the application recipe in ux-process needed it.
+- 2026-12-05 · The object map is drawn with `model-diagrams` · Sandy approved the hand-placed model boards and asked for them as a separate skill.

@@ -1,0 +1,1072 @@
+{
+ "kind": "er",
+ "title": "Data model \u00b7 accounting staff work",
+ "cardWidth": 760,
+ "caption": "Data model of accounting staff work: each record, its fields, and how records link. From a concept prototype and its rebuild.",
+ "legendNote": "Not drawn: the company each bill, invoice and entry belongs to, and the record a Feed item, Action or Ping is about.",
+ "newLabel": "To add: not in the prototype yet",
+ "oldLabel": "In the prototype today",
+ "areaNote": "Grey areas: records of one part of the work",
+ "types": [
+  {
+   "id": "setup",
+   "label": "Setup data: what the other records refer to",
+   "fill": "#e2f0e5"
+  },
+  {
+   "id": "money",
+   "label": "Transactions: money moving in the books",
+   "fill": "#fbeed6"
+  },
+  {
+   "id": "work",
+   "label": "Work items: what people and the agent act on",
+   "fill": "#ece8f8"
+  }
+ ],
+ "areas": [
+  {
+   "id": "base",
+   "title": "Companies and users"
+  },
+  {
+   "id": "bank",
+   "title": "Bank and reconciliation"
+  },
+  {
+   "id": "bills",
+   "title": "Bills: what the company owes"
+  },
+  {
+   "id": "invoices",
+   "title": "Invoices: who owes the company"
+  },
+  {
+   "id": "ic",
+   "title": "Intercompany"
+  },
+  {
+   "id": "work",
+   "title": "Work and the agent"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "person",
+   "name": "User",
+   "desc": "Someone who signs in: accounting staff, finance lead, project manager, outside accountant",
+   "type": "setup",
+   "area": "base",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "name",
+     "",
+     true
+    ],
+    [
+     "role: accounting staff, finance lead, project manager, outside accountant",
+     "",
+     false
+    ],
+    [
+     "companies they can see",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "company",
+   "name": "Company",
+   "desc": "One business in the group, with its own books",
+   "type": "setup",
+   "area": "base",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "name: Caterpillar, John Deere, Husqvarna",
+     "",
+     false
+    ],
+    [
+     "parent company",
+     "FK",
+     false
+    ],
+    [
+     "logo",
+     "",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "account",
+   "name": "Account",
+   "desc": "A line in the chart of accounts: a bank account, a card, income or an expense",
+   "type": "setup",
+   "area": "bank",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "company",
+     "FK",
+     false
+    ],
+    [
+     "name and number: Operating \u00b71102",
+     "",
+     false
+    ],
+    [
+     "type: bank, credit card, income, expense",
+     "",
+     true
+    ],
+    [
+     "bank balance and lines to review",
+     "",
+     true
+    ],
+    [
+     "shared account in the group chart",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "name": "Customer or vendor",
+   "desc": "A business the company buys from or sells to",
+   "type": "setup",
+   "area": "base",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "name: Grainger, Riverside Clinic",
+     "",
+     false
+    ],
+    [
+     "customer or vendor",
+     "",
+     true
+    ],
+    [
+     "pays late on average, in days",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "dimension",
+   "name": "Dimension value",
+   "desc": "A reporting tag on a record: a department or a project",
+   "type": "setup",
+   "area": "base",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "dimension: department, project",
+     "",
+     false
+    ],
+    [
+     "value: Field ops, Riverside Clinic",
+     "",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "rule",
+   "name": "Bank rule",
+   "desc": "A saved rule that categorises matching bank lines",
+   "type": "setup",
+   "area": "bank",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "priority",
+     "",
+     true
+    ],
+    [
+     "when the description has",
+     "",
+     false
+    ],
+    [
+     "category",
+     "",
+     false
+    ],
+    [
+     "dimension",
+     "",
+     false
+    ],
+    [
+     "companies",
+     "",
+     false
+    ],
+    [
+     "posts on its own: on or off",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "recon",
+   "name": "Reconciliation",
+   "desc": "The monthly check that an account's books match the bank statement",
+   "type": "money",
+   "area": "bank",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "account",
+     "FK",
+     false
+    ],
+    [
+     "month",
+     "",
+     false
+    ],
+    [
+     "statement balance, book balance, difference",
+     "",
+     false
+    ],
+    [
+     "status: ready, waiting for the statement",
+     "",
+     false
+    ],
+    [
+     "statement file",
+     "",
+     true
+    ],
+    [
+     "beginning and ending balance",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "line",
+   "name": "Bank line",
+   "desc": "One transaction from the bank or a connected app",
+   "type": "money",
+   "area": "bank",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "date, description, amount",
+     "",
+     false
+    ],
+    [
+     "company and category",
+     "",
+     false
+    ],
+    [
+     "dimension",
+     "FK",
+     false
+    ],
+    [
+     "status: for review, posted, excluded",
+     "",
+     false
+    ],
+    [
+     "flag, confidence and reason",
+     "",
+     false
+    ],
+    [
+     "account",
+     "FK",
+     true
+    ],
+    [
+     "source: bank, Shopify, Stripe, Procore",
+     "",
+     true
+    ],
+    [
+     "customer or vendor",
+     "FK",
+     true
+    ],
+    [
+     "bank rule",
+     "FK",
+     true
+    ],
+    [
+     "cleared in",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "receipt",
+   "name": "Receipt",
+   "desc": "A file that backs up a purchase, matched to a bank line",
+   "type": "money",
+   "area": "bank",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "file",
+     "",
+     true
+    ],
+    [
+     "date, vendor, amount",
+     "",
+     true
+    ],
+    [
+     "bank line it matches",
+     "FK",
+     true
+    ],
+    [
+     "status: for review, reviewed",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "bill",
+   "name": "Bill",
+   "desc": "A vendor's request to be paid",
+   "type": "money",
+   "area": "bills",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "company",
+     "FK",
+     false
+    ],
+    [
+     "vendor",
+     "FK",
+     false
+    ],
+    [
+     "due date and amount",
+     "",
+     false
+    ],
+    [
+     "waiting on",
+     "FK",
+     false
+    ],
+    [
+     "came in by email",
+     "",
+     false
+    ],
+    [
+     "bill number",
+     "",
+     true
+    ],
+    [
+     "allocation across companies",
+     "",
+     true
+    ],
+    [
+     "repeats",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "billpay",
+   "name": "Bill payment",
+   "desc": "Money paid out against a bill",
+   "type": "money",
+   "area": "bills",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "bill",
+     "FK",
+     true
+    ],
+    [
+     "paid from",
+     "FK",
+     true
+    ],
+    [
+     "method: ACH or check",
+     "",
+     true
+    ],
+    [
+     "date and speed: standard or instant",
+     "",
+     true
+    ],
+    [
+     "status: scheduled, in transit, paid, cancelled",
+     "",
+     true
+    ],
+    [
+     "bank line",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "payment",
+   "name": "Payment received",
+   "desc": "Money in from a customer against an invoice",
+   "type": "money",
+   "area": "invoices",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "invoice",
+     "FK",
+     true
+    ],
+    [
+     "date, amount, method",
+     "",
+     true
+    ],
+    [
+     "bank line",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "invoice",
+   "name": "Invoice",
+   "desc": "The company's request to a customer to be paid",
+   "type": "money",
+   "area": "invoices",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "company",
+     "FK",
+     false
+    ],
+    [
+     "customer",
+     "FK",
+     false
+    ],
+    [
+     "number: #1043",
+     "",
+     false
+    ],
+    [
+     "terms and due date",
+     "",
+     false
+    ],
+    [
+     "lines and total",
+     "",
+     false
+    ],
+    [
+     "status: overdue, open, draft, paid",
+     "",
+     false
+    ],
+    [
+     "opened by the customer",
+     "",
+     false
+    ],
+    [
+     "linked bill, between companies",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "alloc",
+   "name": "Allocation share",
+   "desc": "One company's part of a split cost",
+   "type": "money",
+   "area": "ic",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "entry",
+     "FK",
+     false
+    ],
+    [
+     "company",
+     "FK",
+     false
+    ],
+    [
+     "share and amount",
+     "",
+     false
+    ],
+    [
+     "category",
+     "",
+     true
+    ],
+    [
+     "project",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "entry",
+   "name": "Intercompany entry",
+   "desc": "Money or cost moved between companies in the group",
+   "type": "money",
+   "area": "ic",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "type: allocation, transfer, journal entry, linked invoice and bill",
+     "",
+     false
+    ],
+    [
+     "date and amount",
+     "",
+     false
+    ],
+    [
+     "mismatch and who it went to",
+     "",
+     false
+    ],
+    [
+     "reference number",
+     "",
+     true
+    ],
+    [
+     "status: draft, needs review, posted, error",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "jline",
+   "name": "Journal line",
+   "desc": "One debit or credit line of an entry",
+   "type": "money",
+   "area": "ic",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "entry",
+     "FK",
+     true
+    ],
+    [
+     "company",
+     "FK",
+     true
+    ],
+    [
+     "account",
+     "FK",
+     true
+    ],
+    [
+     "debit, credit, description",
+     "",
+     true
+    ],
+    [
+     "dimension",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "mapping",
+   "name": "Account mapping",
+   "desc": "Which accounts record what one company owes another",
+   "type": "setup",
+   "area": "ic",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "from and to company",
+     "FK",
+     true
+    ],
+    [
+     "due to account",
+     "FK",
+     true
+    ],
+    [
+     "due from account",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "feed",
+   "name": "Feed item",
+   "desc": "Something the agent prepared or did, in the feed",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "about: any line, bill, invoice or entry",
+     "",
+     false
+    ],
+    [
+     "flag, confidence and note",
+     "",
+     false
+    ],
+    [
+     "list: ready for review, done automatically",
+     "",
+     false
+    ],
+    [
+     "agent: Accounting AI, Payments AI",
+     "",
+     true
+    ],
+    [
+     "snoozed until",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "action",
+   "name": "Action",
+   "desc": "A to-do card in the Actions column",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "title and button",
+     "",
+     false
+    ],
+    [
+     "priority: urgent, soon, later",
+     "",
+     false
+    ],
+    [
+     "company and when",
+     "",
+     false
+    ],
+    [
+     "about: any record",
+     "",
+     false
+    ],
+    [
+     "assigned to",
+     "FK",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "message",
+   "name": "Agent message",
+   "desc": "One message in the chat with the agent",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "from: the agent or you",
+     "",
+     false
+    ],
+    [
+     "screen",
+     "",
+     false
+    ],
+    [
+     "text",
+     "",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "ping",
+   "name": "Ping",
+   "desc": "A notification",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     false
+    ],
+    [
+     "text",
+     "",
+     false
+    ],
+    [
+     "about: any record",
+     "",
+     false
+    ]
+   ]
+  },
+  {
+   "id": "report",
+   "name": "Report",
+   "desc": "A report a person runs",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "name",
+     "",
+     true
+    ],
+    [
+     "group: consolidated, business overview, who owes you, what you owe",
+     "",
+     true
+    ],
+    [
+     "companies and period",
+     "",
+     true
+    ]
+   ]
+  },
+  {
+   "id": "bookmark",
+   "name": "Bookmark",
+   "desc": "A page saved to come back to",
+   "type": "work",
+   "area": "work",
+   "rows": [
+    [
+     "id",
+     "PK",
+     true
+    ],
+    [
+     "user",
+     "FK",
+     true
+    ],
+    [
+     "page and order",
+     "",
+     true
+    ]
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "child": "account",
+   "fk": "company",
+   "parent": "company",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "line",
+   "fk": "account",
+   "parent": "account",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "line",
+   "fk": "customer or vendor",
+   "parent": "contact",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "line",
+   "fk": "dimension",
+   "parent": "dimension",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "line",
+   "fk": "bank rule",
+   "parent": "rule",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "line",
+   "fk": "cleared in",
+   "parent": "recon",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "recon",
+   "fk": "account",
+   "parent": "account",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "receipt",
+   "fk": "bank line it matches",
+   "parent": "line",
+   "childEnd": "opt",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "bill",
+   "fk": "vendor",
+   "parent": "contact",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "bill",
+   "fk": "waiting on",
+   "parent": "person",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "billpay",
+   "fk": "bill",
+   "parent": "bill",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "billpay",
+   "fk": "paid from",
+   "parent": "account",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "billpay",
+   "fk": "bank line",
+   "parent": "line",
+   "childEnd": "opt",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "payment",
+   "fk": "invoice",
+   "parent": "invoice",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "payment",
+   "fk": "bank line",
+   "parent": "line",
+   "childEnd": "opt",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "invoice",
+   "fk": "customer",
+   "parent": "contact",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "invoice",
+   "fk": "linked bill, between companies",
+   "parent": "bill",
+   "childEnd": "opt",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "alloc",
+   "fk": "entry",
+   "parent": "entry",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "jline",
+   "fk": "entry",
+   "parent": "entry",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "jline",
+   "fk": "account",
+   "parent": "account",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "jline",
+   "fk": "dimension",
+   "parent": "dimension",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "mapping",
+   "fk": "due to account",
+   "parent": "account",
+   "childEnd": "many",
+   "parentEnd": "one"
+  },
+  {
+   "child": "action",
+   "fk": "assigned to",
+   "parent": "person",
+   "childEnd": "many",
+   "parentEnd": "opt"
+  },
+  {
+   "child": "bookmark",
+   "fk": "user",
+   "parent": "person",
+   "childEnd": "many",
+   "parentEnd": "one"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 name: service-blueprint
-description: Draws service blueprints with diagram-maker: as-is ones under each journey in discovery, and to-be ones in design, compiled from the profiles, the prioritized tasks and the as-is journeys; what the person does and sees above the line of visibility, what staff, volunteers and systems do below it.
+description: "Draws service blueprints with diagram-maker: as-is ones under each journey in discovery, and to-be ones in design, compiled from the profiles, the prioritized tasks and the as-is journeys; what the person does and sees above the line of visibility, what staff, volunteers and systems do below it."
 ---
 
 # Service blueprint

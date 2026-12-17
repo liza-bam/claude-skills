@@ -1,0 +1,14 @@
+/* The page and the phone in the design system's colours and type. White words go on --p-main. */
+:root{
+ --p-page:#ffffff;      /* the page, the phone */
+ --p-ground:#f1f3f5;    /* behind the flows */
+ --p-ink:#1d2329;       /* words */
+ --p-dim:#5b656e;       /* quiet words */
+ --p-line:#1d2329;      /* lines */
+ --p-main:#1d2329;      /* the chosen key */
+ --p-arrow:#1c6fb5;     /* arrows in a flow */
+ --p-mark:#f2b705;      /* the ring round the open screen */
+ --p-round:12px;
+ --p-text:system-ui,sans-serif;
+ --p-head:system-ui,sans-serif
+}

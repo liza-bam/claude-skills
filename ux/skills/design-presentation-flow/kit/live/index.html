@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype: {{NAME}}</title>
+<meta name="claude:search" content="Clickable prototype of the {{NAME}} phone app. The flows step by step, with a working phone beside them, and a map of all the screens.">
+<link rel="stylesheet" href="ds/tokens.css">
+<link rel="stylesheet" href="ds/components/bundle.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<aside class="menu">
+ <h1><span id="logo"></span>{{NAME}}</h1>
+ <nav id="nav" aria-label="Flows"></nav>
+</aside>
+<main id="map"></main>
+<section class="play" aria-label="The app">
+ <div class="say" aria-live="polite"><b id="step"></b><span id="hint"></span></div>
+ <div class="fit" id="fit"><div id="phone"></div></div>
+ <div class="bar"><button type="button" id="back">Back</button><button type="button" id="next" class="go">Next</button></div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="ds/components/bundle.js"></script>
+<script src="flows.js"></script>
+<script src="proto.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

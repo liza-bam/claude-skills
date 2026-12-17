@@ -1,0 +1,52 @@
+/* The hand-drawn wireframes: greys and one blue */
+.ph,.hand{font-family:"Shantell Sans","Comic Sans MS",cursive}
+.ph{position:relative;box-sizing:border-box;width:390px;height:800px;padding:34px 24px 26px;background:#fff;color:#222;border:5px solid #222;border-radius:46px 52px 44px 54px/52px 44px 54px 46px;display:flex;flex-direction:column;gap:18px;overflow:hidden;font-size:23px;line-height:29px;font-weight:500}
+.ph h2{margin:0;font-size:38px;line-height:42px;font-weight:800;text-wrap:balance}
+.ph h2.xl{font-size:58px;line-height:58px}
+.ph p{margin:0;font-size:23px;line-height:29px;text-wrap:pretty}
+.ph h2+p{margin-top:8px}
+.ph .keys{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.ph .k{box-sizing:border-box;width:100%;min-height:68px;padding:10px 12px;border:3.5px solid #0b5cad;border-radius:20px 26px 18px 28px/26px 18px 28px 20px;background:#0b5cad;color:#fff;font-size:27px;line-height:32px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center}
+.ph .k.tall{min-height:92px;font-size:34px}
+.ph .k.plain{background:#fff;color:#0b5cad}
+.ph .k.done{background:#fff;color:#222;border-color:#fff}
+.ph .k:active{transform:translateY(3px)}
+.ph .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph .pair .k{font-size:25px;padding:10px 4px}
+.ph .c{text-align:center}
+.ph .pic{width:332px;margin:2px auto 0}
+.ph .f{display:block}.ph .f span{display:block;margin-bottom:6px;font-weight:700}
+.ph .f .in{box-sizing:border-box;width:100%;height:76px;padding:0 20px;border:3.5px solid #222;border-radius:22px 16px 26px 18px/16px 24px 18px 22px;background:#fff;color:#222;font-size:36px;line-height:68px;font-weight:700}
+.ph .w{margin:0 auto}
+.ph .w.big{width:270px}.ph .w.mid2{width:200px}
+.ph .lg{font-size:26px;line-height:34px}
+.ph .list.tall .li{min-height:84px}
+.ph.dark .w svg>path{stroke:#fff}
+.ph .two{display:flex;align-items:flex-end;gap:16px}
+.ph .side{flex:1;transition:flex .25s;text-align:center;color:#59626b}
+.ph .side.on{flex:2;color:#222}.ph .side b{display:block;margin-top:8px;font-size:27px}
+.ph .three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ph .chip{padding:8px 2px 10px;background:#fff;border:3px solid #222;border-radius:16px 22px 14px 20px/20px 14px 22px 16px}
+.ph .chip b{display:block;font-size:30px;line-height:34px;font-weight:800}.ph .chip span{display:block;font-size:19px;line-height:22px}
+.ph .chip.on{background:#0b5cad;border-color:#0b5cad;color:#fff}
+.ph .list{display:flex;flex-direction:column}
+.ph .li{display:flex;align-items:center;gap:10px;min-height:62px;border-bottom:2.5px solid #c3c9cf;font-size:25px}
+.ph .li:last-child{border:0}.ph .li b{flex:1;font-weight:700}.ph .li s{color:#59626b;font-size:21px}.ph .li span{font-weight:700}
+.ph .li.hot{color:#0b5cad}
+.ph .note{padding:12px 16px;background:#e8edf2;border-radius:16px 20px 14px 22px;font-weight:600}
+.ph .sw{display:flex;align-items:center;gap:12px;width:100%;padding:0;border:0;background:none;text-align:left}
+.ph .sw>span{flex:1}.ph .sw b,.ph .sw span span{display:block}.ph .sw b{font-size:25px;font-weight:700}.ph .sw span span{font-size:21px}
+.ph .t{box-sizing:border-box;width:76px;height:44px;border:3px solid #222;border-radius:24px;background:#fff;padding:4px;flex:none}
+.ph .t em{display:block;width:30px;height:30px;border-radius:50%;background:#222;transition:transform .2s}
+.ph .t.on{background:#0b5cad;border-color:#0b5cad}.ph .t.on em{background:#fff;transform:translateX(32px)}
+.ph .clock{text-align:center;font-size:64px;line-height:70px;font-weight:800}
+.ph .bell{width:230px;margin:34px auto 10px}
+.ph.dark{background:#22262d;color:#fff}
+.b{position:relative;overflow:hidden;background:#fff;color:#111}
+.b>*{position:absolute}
+.b .title{font:400 56px/64px "Figtree",sans-serif;color:#1f2d38;white-space:nowrap}
+.hand{font-size:40px;line-height:46px;font-weight:700}
+.ph .shot{display:block;box-sizing:border-box;width:104px;height:104px;margin:0 auto;border-radius:50%;background:#fff;border:8px solid #22262d;box-shadow:0 0 0 6px #fff}
+.ph.dark .k.plain{background:none;color:#fff;border-color:#fff}
+.ph .li.past b,.ph .li.past span{color:#7a838b;font-weight:500}.ph .li.past b::before{content:"✓ "}
+.grp{background:#e8f3f5;border-radius:24px}.grp .hand{padding:10px;text-align:center;font-size:29px;white-space:nowrap}

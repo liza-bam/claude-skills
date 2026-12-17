@@ -1,6 +1,6 @@
 ---
 name: navigation-sort
-description: Runs card sorts for a product's navigation: a user sort through a UXtweak link and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels.
+description: "Runs card sorts for a product's navigation: a user sort through a UXtweak link and simulated sorters built from the profiles; reads the results back and turns them into proposed categories and labels."
 ---
 
 # Navigation sort

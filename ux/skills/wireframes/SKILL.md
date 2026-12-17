@@ -1,6 +1,6 @@
 ---
 name: wireframes
-description: Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a repo deployed with GitHub Pages, then into Claude Design.
+description: "Builds a product's wireframes in code: every page of the planned site map and its pop-ups, on a scalable grid, at four breakpoints, with the site's real text; measures them for overflow and holes; ships them to a repo deployed with GitHub Pages, then into Claude Design."
 ---
 
 # Wireframes
@@ -173,7 +173,7 @@ Done when the operator has the repo, deployment and Drive folder links and the f
 
 - 2026-12-03 · First version: grid, breakpoints, content, measure script, repo and page.
 - 2026-12-03 · Content only from the live site, as it is; nothing invented; what is missing is skipped.
-- 2026-12-03 · Lessons from the Hugspace home page critique.
+- 2026-12-03 · Lessons from a nonprofit site's home page critique.
 - 2026-12-03 · Exact steps with done-when checks; Claude Design is the fixed step after publishing.
 - 2026-12-03 · Ships to a repo deployed with GitHub Pages: .nojekyll, every page checked, links in the brief and the handoff.
 - 2026-12-03 · Starts the project if there isn't one (start-design-project first).

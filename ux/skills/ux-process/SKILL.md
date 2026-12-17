@@ -1,13 +1,62 @@
 ---
 name: ux-process
-description: Runs Sandy's UX process on a project (website redesign, new site, new feature, application): picks the recipe, keeps the shared rules and files, and proposes the step skills one at a time.
+description: "Runs Sandy's UX process on a project (website redesign, new site, new feature, application): picks the recipe, keeps the shared rules and files, and proposes the step skills one at a time. Use also when someone asks what the process is: show its table of stages, methods and deliverables."
 ---
 
 # UX process
 
-The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `navigation-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`, and for applications `product-model` and `story-map`. Client input after the start goes through `client-input`. Pictures come from `diagram-maker`.
+The lead skill. It knows the whole path, holds the rules every step shares, and proposes the next step. The steps are separate skills, each usable on its own: `start-design-project`, `discovery`, `product-audit`, `site-map`, `user-profiles`, `card-sort`, `task-priorities`, `user-journeys`, `service-blueprint`, `content-table`, `process-flows`, `wireframes`, and for applications `product-model` and `story-map`. Client input after the start goes through `client-input`. Pictures come from `diagram-maker`.
 
 Talk to Sandy in the language she writes in (usually Russian). Skill files and project files stay in English.
+
+## Guiding principle: stages, methods and deliverables
+
+Every project moves through four stages, from the Design Council's Double Diamond (https://www.designcouncil.org.uk/our-resources/the-double-diamond/): Discover, Define, Develop, Deliver. Each stage has its methods of research and user involvement, testing included, and each method leaves a deliverable. When someone asks what the process is, show this table.
+
+| Stage | Method | Deliverable |
+|---|---|---|
+| **Discover** | Desk research | Desk research doc, research notes |
+| | Competitive analysis | Who else does this board |
+| | Ecosystem mapping | Ecosystem board |
+| | Product audit, content inventory | Content table, current product map |
+| | Review and forum analysis | "What users say" section |
+| | Analytics review | Analytics summary |
+| | Stakeholder mapping | Stakeholder map |
+| | Stakeholder interviews | Interview guide and notes |
+| | Stakeholder workshop | Workshop plan and results |
+| | User interviews | Interview notes and findings |
+| | Contextual inquiry, field study | Field notes |
+| | Diary study | Diary findings |
+| | Survey | Survey results |
+| **Define** | Affinity diagramming | Themes and insights |
+| | Personas | Profiles |
+| | Task analysis | User tasks |
+| | Journey mapping, as-is | As-is journeys |
+| | Service blueprinting, as-is | As-is blueprints |
+| | Open card sort | Navigation proposal |
+| | Problem framing | Problem statements |
+| **Develop** | Task prioritisation | Task priorities |
+| | Journey mapping, to-be | To-be journeys |
+| | Service blueprinting, to-be | To-be blueprints |
+| | Object modelling | Product model |
+| | Story mapping | Story map with release slices |
+| | Information architecture | Planned site map |
+| | User flows | Process flows |
+| | Content design | Content table |
+| | Co-design workshop | Concepts |
+| | Sketching | Sketches |
+| | Wireframing, prototyping | Wireframes in code |
+| **Deliver** | Tree testing | Tree test results |
+| | Closed card sort | Confirmed categories |
+| | Usability testing, moderated and unmoderated | Test plan and findings |
+| | First-click testing | Results |
+| | A/B testing | Results |
+| | Benchmark testing | Metrics baseline |
+| | Accessibility evaluation | Accessibility report |
+| | User acceptance testing | Sign-off |
+| | Post-launch survey, analytics, support review | Findings for the next round |
+
+Not every project uses every method: pick what fits, and record the skipped ones in the brief (section 2).
 
 ## 1. Start
 
@@ -21,8 +70,8 @@ Say the steps in one line.
 
 | Stage | Steps, in order |
 |---|---|
-| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
-| Design | navigation-sort (cards from the main tasks, sorters from the profiles); task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes, from the content table, the task priorities and the brief's design preferences |
+| Discovery, every project | discovery (stakeholders, competitors, the problem); product-audit with site-map of the current site, only when there is something existing to fit into (the whole site, or only the part a feature plugs into); user-profiles, then the user tasks derived from them; card-sort (cards from the main tasks, sorters from the profiles); as-is user-journeys with an as-is service-blueprint under each (for a new product: an experience map of the problem, not of a service) |
+| Design | task-priorities (the tasks on each breakpoint, on the sorted pages); to-be user-journeys, compiled from the profiles, the prioritized tasks and the as-is journeys, with a to-be service-blueprint under each; site-map of the planned site and process-flows (one per main task), made together; content-table; wireframes, from the content table, the task priorities and the brief's design preferences |
 
 Discovery documents are research people read; they live in the Discovery folder. The user tasks are derived from the profiles, and design takes them as written: no later step makes up its own tasks or rewords them.
 
@@ -40,7 +89,7 @@ An application is built from a model of its objects, not from pages. The same sk
 2. **Task priorities** (`task-priorities`): what each role needs first, on each device. Its page-by-page part is skipped: there are no pages yet; the order on each screen comes from the attribute ranks in the model.
 3. **To-be journeys and blueprints**, one per role (`user-journeys`, `service-blueprint`).
 4. **Product model** (`product-model`): objects, relationships, attributes, actions by role, screens as templates, and flows, drafted from steps 1 to 3 and corrected by Sandy.
-5. **Navigation, generated from the model**: top-level objects go in the menu, and the rest is reached through nested objects. A tree test then checks it (`navigation-sort`, tree test in UXtweak). This step replaces the site map and card sort.
+5. **Navigation, generated from the model**: top-level objects go in the menu, and the rest is reached through nested objects. A tree test then checks it (`card-sort`, tree test in UXtweak). This step replaces the site map and card sort.
 6. **Story map** (`story-map`): the PO cuts release 1 here, and the slices mark which parts of the model ship first.
 7. **Wireframes in code, built from the model** (`wireframes`): templates per object view, a role switcher, every state (empty, loading, error, no permission), and four breakpoints.
 8. **Wireflows**, rendered from the same code for each main task (`wireframes`).
@@ -64,6 +113,7 @@ Why this order: objects, relationships, calls to action and attributes before sc
 - **Think the whole chain through before changing one step**, then give the simplest version: what changes in each step it touches, in a few lines.
 - **A skill change reaches the current project at once,** unless Sandy says to leave the project as it is. When Sandy agrees a change to a skill (a folder, a file rule), apply it to the project in the same turn, without asking again.
 - **Each step ends with Sandy's yes.** Say what was made, what is needed from her or the client, and which step is next. Never start the next step on your own. Write the step's lessons before moving on.
+- **Only approved deliverables.** Within a step too, each deliverable gets Sandy's yes before anything is built from it (the profiles doc before the tasks and the board). Nothing unapproved goes on the canvas or into a later deliverable.
 - **Name tools exactly.** Canva is an app. Canvas is the artboard workspace of Claude Design. Claude Design is the Design artifact type. Code is code. Don't say "canvas" when you mean code, or the reverse.
 - **Wireframes and templates are built in code**, not on a canvas or in Figma, unless Sandy asks otherwise.
 - **Lean by default.** Lists a step makes for people (cards, form questions, options, tasks) come from the profiles' main tasks, as few as do the job; say what was left out and why.
@@ -106,17 +156,17 @@ Every step reads its input from files and writes its output to files, so any ste
 |---|---|---|
 | The brief (Brief tab of the project doc): the ten sections (the ninth, design preferences, feeds wireframes; the tenth, open questions, is the one list every step adds to), chosen diagram style, links to everything | start-design-project, extended by every step | all |
 | Content table (Claude Sheets; link in the brief) | product-audit, extended by content-table | user-profiles, content-table, wireframes |
-| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map with process-flows (planned) | navigation-sort, content-table, wireframes |
-| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, wireframes |
-| User tasks, derived from the profiles, main ones marked | user-profiles | user-journeys, navigation-sort, task-priorities, service-blueprint, process-flows, content-table, wireframes |
+| Site map, current and planned (`site-map`, drawn with diagram-maker) | product-audit (current), site-map with process-flows (planned) | card-sort, content-table, wireframes |
+| Profiles (Claude Docs) and profiles board (diagram-maker) | user-profiles | user-journeys, card-sort, task-priorities, service-blueprint, wireframes |
+| User tasks, derived from the profiles, main ones marked | user-profiles | user-journeys, card-sort, task-priorities, service-blueprint, process-flows, content-table, wireframes |
 | Task × device table | task-priorities | service-blueprint (to-be), site-map (planned), process-flows, content-table, wireframes |
-| As-is journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in discovery | service-blueprint (to-be), navigation-sort |
+| As-is journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in discovery | service-blueprint (to-be) |
 | To-be journey maps with their blueprints, one per profile (diagram-maker) | user-journeys and service-blueprint, in design | site-map (planned), process-flows, content-table, wireframes |
 | Process flows, one per main task (diagram-maker) | process-flows, with the planned site map | content-table, wireframes |
-| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs) | navigation-sort | task-priorities, site-map (planned), content-table, wireframes |
+| Card sorts: user study link (UXtweak), navigation proposal with the simulated sorts and the results (Claude Docs), with a PDF copy in the Discovery folder | card-sort | task-priorities, site-map (planned), content-table, wireframes |
 | Wireframes (code in a repo `<project>-wireframes`, deployed with GitHub Pages), built from the planned site map, the forms and pop-ups board, the task priorities, the content and the brief's design preferences | wireframes | the client |
 | Application only: product model (`model/product-model.json` in the `<project>-wireframes` repo) and its board (diagram-maker) | product-model | navigation, story-map, wireframes |
-| Application only: tree test (UXtweak link) and its results | navigation-sort | product-model (navigation), wireframes |
+| Application only: tree test (UXtweak link) and its results | card-sort | product-model (navigation), wireframes |
 | Application only: story map with release slices | story-map | wireframes |
 | Application only: wireflows, one per main task, rendered from the wireframes' code | wireframes | the client |
 
@@ -147,7 +197,7 @@ Key (field name in the template data, e.g. `group.support.intro`) · Page and bl
 
 All of a project's diagrams live as live, editable originals on ONE Claude Design canvas named "<Project> diagrams", side by side, one artboard each; each new diagram is added to that canvas, never a second canvas, a whiteboard, an image or a link card in its place. Its PDF goes into the project's Drive folder (one kind of file only; PNG, SVG or PPTX on request), and the brief links the canvas and the PDF. When a board moves onto the canvas, its stylesheet's `@import` font lines are removed whole and replaced by a font `<link>`: a broken leftover wipes the board's styles.
 
-Steps call `diagram-maker` for their pictures and pass it the finished content: site map, current and planned (`site-map`), profiles board (user-profiles), navigation and categories (navigation-sort), paths from arrival to action (task-priorities). `diagram-maker` asks for a style first: save the answer in the brief and reuse it for the rest of that project instead of asking again. A new project asks again.
+Steps call `diagram-maker` for their pictures and pass it the finished content: site map, current and planned (`site-map`), profiles board (user-profiles), navigation and categories (card-sort), paths from arrival to action (task-priorities). `diagram-maker` asks for a style first: save the answer in the brief and reuse it for the rest of that project instead of asking again. A new project asks again.
 
 ## 6. Lessons
 
@@ -184,6 +234,7 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-04 · all · Applications don't fit a page-based recipe: their screens are views of objects that change with role and state. *Ask website or application at the start; applications run the model-based recipe (section 2a).*
 - 2026-12-03 · all · Deliverables lived in Claude and in Drive with nothing checking that the Drive copies were current; the first check found 8 missing and 2 stale. *One original each, in the project's Artifacts folder; PDF copies in Drive replaced in place; a sync check after every step.*
 - 2026-12-04 · all · Sandy said she saw links Claude couldn't find; several long checks ran before anyone asked where. *Ask where she saw it first.*
+- 2026-12-04 · application · A profiles board was built from profiles nobody had approved: "you make approved deliverables". *Each deliverable is approved before the next is built from it.*
 - 2026-12-03 · all · A link went into the brief's table by counting rows and landed in the wrong row. *Find a table row by its id or its text, never by counting; read the change back.*
 - 2026-12-03 · all · A Wireframes folder in Drive muddied where the wireframes live. *Wireframes live in their repo only; Drive holds the documents.*
 
@@ -202,3 +253,6 @@ After each step, write the lesson where it applies: in the step skill it concern
 - 2026-12-04 · No Wireframes folder or Drive copy; two log lines (rows by id, wireframes in the repo) · Sandy: wireframes are in the repo, no unlinked copies.
 - 2026-12-04 · Rule: ask where before searching again · Sandy said she saw links Claude couldn't find.
 - 2026-12-04 · Changelog moved into the skill as its last section · tight-ship rule 2: every skill has a Changelog as its last section.
+- 2026-12-04 · Rule: only approved deliverables, each approved before the next is built from it · a profiles board was built on unapproved profiles.
+- 2026-12-05 · navigation-sort renamed card-sort and moved from Design to Discovery, after user-profiles; it no longer reads the as-is journeys, which come after it · Sandy: card sorting belongs in discovery.
+- 2026-12-05 · Guiding principle: the table of stages (Double Diamond), methods and deliverables, shown whenever someone asks what the process is · Sandy: "add it to the UX skill as a guiding principle".
