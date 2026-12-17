@@ -17,3 +17,4 @@ jobs:
         run: |
           gh release view skills >/dev/null 2>&1 || gh release create skills --title "Skill ZIPs" --notes "Rebuilt from main on every push. Download a skill's ZIP and upload it in Claude: Plugins > Add > Upload plugin."
           gh release upload skills dist/*.zip --clobber
+          gh release edit skills --notes "Rebuilt from main on every push. Download a skill's ZIP and upload it in Claude: Plugins > Add > Upload plugin."
