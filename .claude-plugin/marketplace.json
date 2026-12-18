@@ -19,6 +19,11 @@
       "name": "discovery",
       "source": "./discovery",
       "description": "UX discovery: vision and mission, what it does, competitors, the ecosystem, stakeholder research, interviews and a workshop."
+    },
+    {
+      "name": "others",
+      "source": "./others",
+      "description": "Skills by other people that Sandy uses: napkin, ponytail and founder-board, each under its author's MIT license."
     }
   ]
 }

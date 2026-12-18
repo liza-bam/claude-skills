@@ -64,6 +64,7 @@ Every step can be skipped, and the brief records why. Each step ends with the op
 | | [navigation-sort](ux/skills/navigation-sort/) | The card sort under its old name; use card-sort. |
 | [Diagrams](diagrams/) | [diagram-maker](diagrams/skills/diagram-maker/) | Draws explanatory diagrams with real pictures instead of boxes, and learns from every correction. |
 | [Discovery](discovery/) | [product-purpose](discovery/skills/product-purpose/), [current-state](discovery/skills/current-state/) | Drafts, not used by the process yet: what the product is and why; how it works today and where it breaks. |
+| [Others](others/) | [napkin](others/skills/napkin/), [ponytail](others/skills/ponytail/), [founder-board](others/skills/founder-board/) | Skills by other people that I use, under their authors' MIT licenses; sources in [others](others/). |
 
 Not written yet: process flows, the content table and the story map. The process names them; until they exist, those steps are done by hand.
 
@@ -93,6 +94,7 @@ Your organization may need to allow skills: if Upload is missing, ask its owner.
 /plugin install ux@sandy-tayts-skills
 /plugin install discovery@sandy-tayts-skills
 /plugin install diagrams@sandy-tayts-skills
+/plugin install others@sandy-tayts-skills
 ```
 Or copy a skill's folder into `~/.claude/skills/`.
 
